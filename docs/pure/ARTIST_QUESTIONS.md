@@ -42,7 +42,7 @@ store; the repo records only where they live and what was measured.
 
 ## New from the expanded matrix (3 Dec 2026)
 
-You kept three families. Settled: NIKA, IARA, MEI and SOL stay in EDO EDO
+You kept three families, and approved the resulting roster on 3 Dec 2026 (matrix v2.1). Settled: NIKA, IARA, MEI and SOL stay in EDO EDO
 BOY's family; KING GOD-ME and QUEEN GODDESS are E.D.O. Sovereign and White
 Sovereign under their existing names, dancers in Stuttr's world who never
 sing (now in the registry).
