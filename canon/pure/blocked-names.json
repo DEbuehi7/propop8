@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "note": "Real artists a request may mention as a reference, but whose names must never appear in a spec's title, style, lyrics or singers. A screen only: it does not prove a song is original, licensed or legally clear. Add names as they come up; requests can also add names with --ref.",
+  "names": [
+    "Nirvana",
+    "Kurt Cobain",
+    "Tupac",
+    "2Pac",
+    "Tupac Shakur",
+    "Makaveli",
+    "Biggie",
+    "Biggie Smalls",
+    "Notorious B.I.G.",
+    "The Notorious B.I.G.",
+    "Christopher Wallace",
+    "Beethoven",
+    "Fela Kuti",
+    "Bob Marley",
+    "Michael Jackson",
+    "Beyonce",
+    "Drake",
+    "Kendrick Lamar",
+    "Addison Rae"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "note": "Pure AI artist registry. Exactly three artist families; every look is a variant of a parent, never a new artist. Anything not already defined in the repo is marked TODO for Daniel to confirm.",
+  "families": [
+    {
+      "id": "teho",
+      "name": "T.E.H.O. B9",
+      "kind": "human",
+      "about": "Daniel, the human artist: original vocals, personal expression, autobiographical songs.",
+      "ensembles": { "solo": ["T.E.H.O. B9"] },
+      "voice": "TODO: Daniel to confirm",
+      "style": "TODO: Daniel to confirm",
+      "rights": "Daniel's own voice and likeness. Confirm before any voice model is trained or used.",
+      "sources": []
+    },
+    {
+      "id": "stuttr",
+      "name": "Stuttr",
+      "kind": "fictional",
+      "about": "The narrative artist: Stuttr Spies, 8th Street Bravados. A separate character from EDO EDO BOY; the two are never merged (canon D8-24).",
+      "ensembles": { "solo": ["Stuttr"] },
+      "voice": "TODO: Daniel to confirm (from the private approved voice map)",
+      "style": "Stutter-flow rap",
+      "rights": "Voices only from the private, approved voice map; no voice is cloned without consent.",
+      "sources": ["lib/canon/register.ts (D8-24)"]
+    },
+    {
+      "id": "edo",
+      "name": "EDO EDO BOY",
+      "kind": "fictional",
+      "about": "The experimental musical family: solo, the Kirtled Trio and the EDO Fusion Quad. EDO EDO BOY plays the Kirtled instrument on camera.",
+      "ensembles": {
+        "solo": ["EDO EDO BOY"],
+        "trio": ["EDO EDO BOY", "NIKA NIKA", "IARA IARA"],
+        "quad": ["EDO EDO BOY", "NIKA NIKA", "MEI MEI", "SOL SOL"],
+        "five": ["EDO EDO BOY", "NIKA NIKA", "IARA IARA", "MEI MEI", "SOL SOL"]
+      },
+      "voice": "Fictional performer roles; voices only from the private, approved voice map.",
+      "style": "Multilingual fusion, KIRTLED harmony, Dance8 performance",
+      "rights": "Fictional roles, never real people (D8-22).",
+      "sources": ["lib/canon/vocab.ts KIRTLED_TRIO (D8-22)", "lib/canon/vocab.ts KIRTLED_PLAYER (D8-24)", "docs/DANCE8_SERIES.md (Quad)"]
+    }
+  ],
+  "embodiments": [
+    { "id": "human", "label": "Human" },
+    { "id": "humanoid", "label": "Humanoid" },
+    { "id": "cybernetic", "label": "Cybernetic" },
+    { "id": "brick-built", "label": "Brick-built" },
+    { "id": "aim-b5r-facade", "label": "AIM-B5R facade (music inspires the facade; AIM-B5R still governs the building)" },
+    { "id": "seamless-threads", "label": "Seamless Threads fashion" },
+    { "id": "energy-paw", "label": "Energy / PAW" }
+  ]
+}

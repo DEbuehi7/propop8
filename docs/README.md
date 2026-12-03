@@ -72,6 +72,7 @@ Status words:
 | [DANCE8_REACTION_LAYER.md](DANCE8_REACTION_LAYER.md) | Dance8 visual reaction layer: Genome Loom, Algorithmic Cypher, Resonance Chamber overlays from Stuttr's feature track | Current (canon D8-25, SPEC) |
 | [DANCE8_SERIES.md](DANCE8_SERIES.md) | The next six music videos: slate, what every film keeps, the virtual facility, album wall packs, the four reference boards, checked against canon | Current (proposal of 13 Nov 2026, not canon) |
 | [DANCE8_OCULAR_DIRECTOR.md](DANCE8_OCULAR_DIRECTOR.md) | The Ocular Director camera grammar (one, three or nine cells on the music), checked against canon and mapped to what Dance8 has | Current (proposal of 15 Nov 2026, not canon) |
+| [PURE_AI.md](PURE_AI.md) | Pure AI v1: a plain request in, a checked song spec out (manual bridge, three API adapters off by default, spend cap) | Current (v1, 2 Dec 2026) |
 | [MEDIA_WORKFLOW.md](MEDIA_WORKFLOW.md) | Kling cards, zips, credits, CHOIR8, helper videos | Current |
 | [MEDIA_VAULT.md](MEDIA_VAULT.md) | Read-only index over the private Stuttr library | Reference |
 | [ALBUM_DESK.md](ALBUM_DESK.md) | Stuttr Album Desk: a Suno album in one command, holds, paid-voice plans, Kling clips, drafts | Current |
