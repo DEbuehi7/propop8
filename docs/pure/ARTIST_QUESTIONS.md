@@ -1,57 +1,23 @@
-# Pure AI: what the artist registry still needs
+# Pure AI: artist registry answers
 
-`canon/pure/artists.json` holds exactly three families. Three fields are still
-marked TODO, and `npm run pure -- status` lists them as "waiting for Daniel".
-Nothing below is filled in until you answer. No voice characteristic is
-guessed or locked.
+Every field in `canon/pure/artists.json` is now answered from the owner's
+own words (3 Dec 2026). `npm run pure -- status` no longer lists anything as
+"waiting for Daniel". The roster stays at three families.
 
-## Missing fields
-
-| Family | Field | Now |
+| Who | Decision (owner's words) | Recorded as |
 |---|---|---|
-| T.E.H.O. B9 | `voice` | TODO |
-| T.E.H.O. B9 | `style` | TODO |
-| Stuttr | `voice` | TODO (from the private approved voice map) |
+| T.E.H.O. B9 voice | "AI modified Zaria Nigerian American voice" | Daniel's own voice, AI-modified, Zaria Nigerian-American, from the private approved voice map |
+| T.E.H.O. B9 style | (same answer) | Zaria-rooted Nigerian-American; autobiographical |
+| Stuttr voice | "Voice from ElevenLabs" | The ElevenLabs voice named Stuttr, from the private approved voice map |
+| ZĀRIYÀ voice | "Voice for female African Zaria songs" | The female voice for African, Zaria-rooted songs, from the private approved voice map |
+| ZĀRIYÀ family and line-up | Left to Pure AI to place | **T.E.H.O. B9's family, in a new `duo` line-up (T.E.H.O. B9 + ZĀRIYÀ)**: her songs are the Zaria-rooted ones, and T.E.H.O. B9 is the artist whose songs come from Zaria. The Kirtled Trio and the Quad are canon line-ups and stay unchanged. Moving her later is a one-line change. |
+| E.D.O. Sovereign, White Sovereign | Existing names; the matrix's KING GOD-ME and QUEEN GODDESS are these two | Dancers in Stuttr's world who never sing (`dancer_cannot_sing` check) |
+| NIKA, IARA, MEI, SOL | Stay in EDO EDO BOY's family | Trio and Quad members, unchanged |
 
-Two existing values are worth confirming too: Stuttr's `style` reads
-"Stutter-flow rap", and T.E.H.O. B9 has no `sources` yet.
+## Still to measure (optional, not blocking)
 
-## Questions for T.E.H.O. B9 (you)
-
-1. **Style:** name up to three genres or traditions you perform in, and whether you rap, sing, speak, or mix them.
-2. **Languages:** which languages do you perform in yourself?
-3. **The name:** what does T.E.H.O. B9 stand for, if it's an acronym? (Used only in the `about` line.)
-4. **Voice use:** may Pure AI ever produce audio in your own voice (a voice model)? Yes, no, or decide later. Until you say yes, the answer is no.
-
-## Recordings for T.E.H.O. B9 (to measure, not to describe from memory)
-
-Dry vocals only (no music, no effects), WAV, 30 to 60 seconds each:
-
-1. A slow slide from your lowest comfortable note to your highest.
-2. One sung verse at your normal strength.
-3. One spoken passage, as you'd speak on a track.
-
-These give a measured range and register. Keep them in your private media
-store; the repo records only where they live and what was measured.
-
-## Questions for Stuttr
-
-1. **Voice:** which entry in the private approved voice map is Stuttr's? Earlier notes say it came from the lead vocal of EDO The Legacy; confirm or correct.
-2. **Reference:** which approved recording (for example the EDO The Legacy master or its vocal stem) should Stuttr's range be measured from?
-3. **Style:** is "Stutter-flow rap" the right one-line description?
-
-## New from the expanded matrix (3 Dec 2026)
-
-You kept three families, and approved the resulting roster on 3 Dec 2026 (matrix v2.1). Settled: NIKA, IARA, MEI and SOL stay in EDO EDO
-BOY's family; KING GOD-ME and QUEEN GODDESS are E.D.O. Sovereign and White
-Sovereign under their existing names, dancers in Stuttr's world who never
-sing (now in the registry).
-
-Still open, before ZĀRIYÀ goes into the registry:
-
-1. **Family:** which family does ZĀRIYÀ join: T.E.H.O. B9, Stuttr or EDO EDO BOY?
-2. **Ensemble:** which ensemble does she sing in (for example a new "support" line-up, or an existing one)?
-3. **Voice:** which approved voice is hers? (Your notes mention a female singer named Solivie. Is ZĀRIYÀ a new name for her, or someone else?)
-
-When you answer, the three fields are filled from your words and the
-measurements, and `status` stops listing them.
+The voices are named, not measured. When convenient, short dry recordings of
+each voice (a low-to-high slide, a sung verse, a spoken line; 30 to 60
+seconds each, kept in your private media store) would let the vocal ranges be
+measured instead of assumed. Nothing in the registry describes a range,
+timbre or accent beyond the words above.

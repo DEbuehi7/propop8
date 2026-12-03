@@ -1,0 +1,45 @@
+TITLE
+Marina Lanterns, 1935
+
+STYLE
+104 BPM 1930s Lagos palm-wine highlife in 12/8, two acoustic guitars in interlocking picking, agidigbo thumb-piano bass, gangan talking drum, sekere and clave in a three-against-two cross-rhythm, a soft accordion drone, warm room sound like a 78 rpm recording. Deep warm male lead, a clear German female voice in counter-melody, a bright Brazilian Portuguese female voice on the high line. Call and response, gentle sway, joyful evening by the lagoon.
+
+EXCLUDE
+explicit lyrics, profanity, heavy autotune
+
+LYRICS
+[Intro: EDO EDO BOY]
+Okan, eji, eta
+
+[Verse 1: EDO EDO BOY]
+Lanterns on the Marina, boats come home slow
+palm-wine in the calabash, the lagoon lights glow
+three voices on the jetty, one drum to lead the way
+nineteen thirty-five and the night still young today
+
+[Chorus: EDO EDO BOY, NIKA NIKA, IARA IARA]
+One voice moves, the other two stay
+that's how the music finds its way
+Lagos evening, carry us home
+three in harmony, never alone
+
+[Verse 2: NIKA NIKA]
+Eins, zwei, drei, wir singen zusammen
+die Nacht ist warm und die Lichter brennen
+
+[Bridge: IARA IARA]
+Cada voz que chega traz o seu tambor
+cada língua é uma cor
+
+[Final Chorus: EDO EDO BOY, NIKA NIKA, IARA IARA]
+One voice moves, the other two stay
+that's how the music finds its way
+Lagos evening, carry us home
+three in harmony, never alone
+
+MEANINGS (for you; don't paste into Suno)
+Intro (yo): One, two, three
+Verse 2 (de): One, two, three, we sing together / the night is warm and the lights are burning
+Bridge (pt): Every voice that arrives brings its own drum / every language is a colour
+
+Exported prompt only: the audio Suno makes is not checked against this spec.

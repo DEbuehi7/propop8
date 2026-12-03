@@ -25,7 +25,7 @@ Artist family: Stuttr (fictional). The narrative artist: Stuttr Spies, 8th Stree
 Ensemble "solo": Stuttr
 Dancers (may appear in the Dance8 cue, never sing): E.D.O. Sovereign, White Sovereign
 Embodiment: cybernetic (a look of Stuttr, not a new artist)
-Voice: not yet defined by the owner. Describe no specific voice, timbre or range; leave vocal descriptions general
+Voice: The ElevenLabs voice named Stuttr, from the private approved voice map (owner, 3 Dec 2026).
 Style notes: Stutter-flow rap
 References named in the request: none
 

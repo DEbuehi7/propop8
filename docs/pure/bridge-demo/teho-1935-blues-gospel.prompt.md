@@ -21,11 +21,11 @@ arm C: D, Bm, B, Abm, Ab, Fm, F, Dm
 7. Clean, AIM-compliant content: no explicit lyrics.
 
 Request: Reinterpret T.E.H.O. B9's music as a 1935 acoustic blues and African gospel performance
-Artist family: T.E.H.O. B9 (human). Daniel, the human artist: original vocals, personal expression, autobiographical songs.
+Artist family: T.E.H.O. B9 (human). Daniel, the human artist: original vocals, personal expression, autobiographical songs. ZĀRIYÀ sings with him on the female lines of African, Zaria-rooted songs.
 Ensemble "solo": T.E.H.O. B9
 Embodiment: human (a look of T.E.H.O. B9, not a new artist)
-Voice: not yet defined by the owner. Describe no specific voice, timbre or range; leave vocal descriptions general
-Style notes: not yet defined by the owner. Take the style from the request only
+Voice: T.E.H.O. B9: Daniel's own voice, AI-modified, Zaria Nigerian-American. ZĀRIYÀ: the female voice for African, Zaria-rooted songs. Both from the private approved voice map (owner, 3 Dec 2026).
+Style notes: Zaria-rooted Nigerian-American; autobiographical (owner, 3 Dec 2026)
 References named in the request: none
 
 Fill this JSON shape, keeping every key; set "request", "family", "ensemble" and "embodiment" to the values above:

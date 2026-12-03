@@ -123,7 +123,8 @@ test("v1 leaves Dance8's policy thresholds untouched", () => {
 
 test("prompt: an undefined artist field is never passed to a model as a placeholder", async () => {
   const { buildPrompt } = await import("../../lib/pure/engine");
-  const { user } = buildPrompt({ request: "a 1935 blues", family: "teho", ensemble: "solo", embodiment: "human", references: [] }, reg);
+  const pending = { ...reg, families: reg.families.map((f) => (f.id === "teho" ? { ...f, voice: "TODO: Daniel to confirm", style: "TODO: Daniel to confirm" } : f)) };
+  const { user } = buildPrompt({ request: "a 1935 blues", family: "teho", ensemble: "solo", embodiment: "human", references: [] }, pending);
   assert.ok(!/TODO/.test(user));
   assert.match(user, /Voice: not yet defined by the owner/);
 });

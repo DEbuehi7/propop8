@@ -6,16 +6,22 @@
       "id": "teho",
       "name": "T.E.H.O. B9",
       "kind": "human",
-      "about": "Daniel, the human artist: original vocals, personal expression, autobiographical songs.",
+      "about": "Daniel, the human artist: original vocals, personal expression, autobiographical songs. ZĀRIYÀ sings with him on the female lines of African, Zaria-rooted songs.",
       "ensembles": {
         "solo": [
           "T.E.H.O. B9"
+        ],
+        "duo": [
+          "T.E.H.O. B9",
+          "ZĀRIYÀ"
         ]
       },
-      "voice": "TODO: Daniel to confirm",
-      "style": "TODO: Daniel to confirm",
-      "rights": "Daniel's own voice and likeness. Confirm before any voice model is trained or used.",
-      "sources": [],
+      "voice": "T.E.H.O. B9: Daniel's own voice, AI-modified, Zaria Nigerian-American. ZĀRIYÀ: the female voice for African, Zaria-rooted songs. Both from the private approved voice map (owner, 3 Dec 2026).",
+      "style": "Zaria-rooted Nigerian-American; autobiographical (owner, 3 Dec 2026)",
+      "rights": "Daniel's own voice and likeness, AI-modified with his approval (3 Dec 2026). ZĀRIYÀ is a fictional performer role, never a real person.",
+      "sources": [
+        "Owner decisions, 3 Dec 2026 (docs/pure/ARTIST_QUESTIONS.md)"
+      ],
       "dancers": []
     },
     {
@@ -28,11 +34,12 @@
           "Stuttr"
         ]
       },
-      "voice": "TODO: Daniel to confirm (from the private approved voice map)",
+      "voice": "The ElevenLabs voice named Stuttr, from the private approved voice map (owner, 3 Dec 2026).",
       "style": "Stutter-flow rap",
       "rights": "Voices only from the private, approved voice map; no voice is cloned without consent.",
       "sources": [
-        "lib/canon/register.ts (D8-24)"
+        "lib/canon/register.ts (D8-24)",
+        "Owner decisions, 3 Dec 2026 (docs/pure/ARTIST_QUESTIONS.md)"
       ],
       "dancers": [
         "E.D.O. Sovereign",

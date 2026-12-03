@@ -28,7 +28,7 @@ test("cli: status runs with no keys and shows nothing secret", () => {
   assert.match(r.out, /claude +key ANTHROPIC_API_KEY: not set/);
   assert.match(r.out, /openai +key OPENAI_API_KEY: not set/);
   assert.match(r.out, /gemini +key GEMINI_API_KEY: not set/);
-  assert.match(r.out, /waiting for Daniel: T\.E\.H\.O\. B9/);
+  assert.doesNotMatch(r.out, /waiting for Daniel/, "every artist field is answered");
 });
 
 test("cli: spec is refused with no key and nothing is spent", () => {

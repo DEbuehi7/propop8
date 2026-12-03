@@ -72,7 +72,7 @@ test("registry: exactly three families; the Trio matches canon; embodiments reso
     for (const f of reg.families) assert.equal(resolveEmbodiment(reg, f.id, e.id)?.parent.id, f.id);
   }
   assert.equal(resolveEmbodiment(reg, "nobody", "cybernetic"), null, "no embodiment without a parent");
-  assert.ok(openTodos(reg).some((t) => t.startsWith("T.E.H.O. B9")), "T.E.H.O. B9's details wait for Daniel");
+  assert.deepEqual(openTodos(reg), [], "every artist field is answered (owner, 3 Dec 2026)");
 });
 
 test("rights: a referenced or blocked real artist may be in the request but never in the song", () => {
@@ -117,4 +117,16 @@ test("registry: the two Sovereigns dance in Stuttr's world and never sing; still
   const r = checkIdentity(s, reg);
   assert.deepEqual(r.codes, ["dancer_cannot_sing"]);
   assert.equal(r.detail.length, 2);
+});
+
+test("registry: ZĀRIYÀ sings in T.E.H.O. B9's duo; nobody is in two families", () => {
+  const teho = reg.families.find((f) => f.id === "teho")!;
+  assert.deepEqual(teho.ensembles.duo, ["T.E.H.O. B9", "ZĀRIYÀ"]);
+  const owner = new Map<string, string>();
+  for (const f of reg.families) for (const n of [...Object.values(f.ensembles).flat(), ...f.dancers]) {
+    assert.ok(!owner.has(n) || owner.get(n) === f.id, `${n} is in ${owner.get(n)} and ${f.id}`);
+    owner.set(n, f.id);
+  }
+  const s = { ...goodSpec(), family: "teho" as const, ensemble: "duo", voices: [{ voice: "low" as const, sungBy: ["T.E.H.O. B9"] }, { voice: "middle" as const, sungBy: ["instrument:kora"] }, { voice: "high" as const, sungBy: ["ZĀRIYÀ"] }], sections: [{ name: "Verse", singers: ["ZĀRIYÀ"], language: "en", lines: ["x"] }] };
+  assert.ok(checkIdentity(s, reg).pass);
 });
