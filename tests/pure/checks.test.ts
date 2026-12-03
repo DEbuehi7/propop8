@@ -105,3 +105,16 @@ test("registry: the atlas labels are aliases of the seven embodiments, not new l
   assert.equal(findEmbodiment(reg, "dragon"), null);
   assert.equal(resolveEmbodiment(reg, "stuttr", "brick-form")?.parent.id, "stuttr");
 });
+
+test("registry: the two Sovereigns dance in Stuttr's world and never sing; still exactly three families", () => {
+  assert.equal(reg.families.length, 3);
+  const stuttr = reg.families.find((f) => f.id === "stuttr")!;
+  assert.deepEqual(stuttr.dancers, ["E.D.O. Sovereign", "White Sovereign"]);
+  for (const f of reg.families) for (const n of f.dancers) {
+    assert.ok(!Object.values(f.ensembles).flat().includes(n), `${n} must not be in a singing ensemble`);
+  }
+  const s = { ...goodSpec(), family: "stuttr" as const, ensemble: "solo", voices: [{ voice: "low" as const, sungBy: ["Stuttr"] }, { voice: "middle" as const, sungBy: ["instrument:bass"] }, { voice: "high" as const, sungBy: ["White Sovereign"] }], sections: [{ name: "Verse", singers: ["E.D.O. Sovereign"], language: "en", lines: ["x"] }] };
+  const r = checkIdentity(s, reg);
+  assert.deepEqual(r.codes, ["dancer_cannot_sing"]);
+  assert.equal(r.detail.length, 2);
+});

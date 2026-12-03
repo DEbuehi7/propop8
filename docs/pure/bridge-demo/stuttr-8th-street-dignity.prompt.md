@@ -21,8 +21,9 @@ arm C: D, Bm, B, Abm, Ab, Fm, F, Dm
 7. Clean, AIM-compliant content: no explicit lyrics.
 
 Request: A futuristic 8th Street hip-hop song about AI, inequality, power and human dignity, performed by the cybernetic Stuttr, with original lyrics
-Artist family: Stuttr (fictional). The narrative artist: Stuttr Spies, 8th Street Bravados. A separate character from EDO EDO BOY; the two are never merged (canon D8-24).
+Artist family: Stuttr (fictional). The narrative artist: Stuttr Spies, 8th Street Bravados. A separate character from EDO EDO BOY; the two are never merged (canon D8-24). E.D.O. Sovereign and White Sovereign are dancers in Stuttr's world and never sing (owner, 3 Dec 2026: the matrix labels KING GOD-ME and QUEEN GODDESS are these two, under their existing names).
 Ensemble "solo": Stuttr
+Dancers (may appear in the Dance8 cue, never sing): E.D.O. Sovereign, White Sovereign
 Embodiment: cybernetic (a look of Stuttr, not a new artist)
 Voice: not yet defined by the owner. Describe no specific voice, timbre or range; leave vocal descriptions general
 Style notes: Stutter-flow rap

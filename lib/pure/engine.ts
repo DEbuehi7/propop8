@@ -102,6 +102,7 @@ export function buildPrompt(ctx: RequestContext, reg: Registry): { system: strin
     `Request: ${ctx.request}`,
     `Artist family: ${fam.name} (${fam.kind}). ${fam.about}`,
     `Ensemble "${ctx.ensemble}": ${members.join(", ")}`,
+    ...(fam.dancers?.length ? [`Dancers (may appear in the Dance8 cue, never sing): ${fam.dancers.join(", ")}`] : []),
     `Embodiment: ${ctx.embodiment} (a look of ${fam.name}, not a new artist)`,
     `Voice: ${/^TODO/i.test(fam.voice) ? "not yet defined by the owner. Describe no specific voice, timbre or range; leave vocal descriptions general" : fam.voice}`,
     `Style notes: ${/^TODO/i.test(fam.style) ? "not yet defined by the owner. Take the style from the request only" : fam.style}`,

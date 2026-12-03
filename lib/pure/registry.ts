@@ -14,6 +14,8 @@ export interface Family {
   kind: "human" | "fictional";
   about: string;
   ensembles: Record<string, string[]>;
+  /** Characters who dance in this family's world and never sing. */
+  dancers: string[];
   voice: string;
   style: string;
   rights: string;

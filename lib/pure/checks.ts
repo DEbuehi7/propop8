@@ -94,11 +94,14 @@ export function checkIdentity(spec: SongSpec, reg: Registry): CheckResult {
     return result("identity", problems);
   }
   const ok = (name: string) => members.includes(name) || name.startsWith(INSTRUMENT_PREFIX);
+  const dancers = fam.dancers ?? [];
   for (const s of spec.sections) for (const n of s.singers) {
-    if (!members.includes(n)) problems.push({ code: "unknown_singer", detail: `${s.name}: "${n}" is not in ${fam.name}'s ${spec.ensemble}` });
+    if (dancers.includes(n)) problems.push({ code: "dancer_cannot_sing", detail: `${s.name}: ${n} dances in ${fam.name}'s world but never sings` });
+    else if (!members.includes(n)) problems.push({ code: "unknown_singer", detail: `${s.name}: "${n}" is not in ${fam.name}'s ${spec.ensemble}` });
   }
   for (const v of spec.voices) for (const n of v.sungBy) {
-    if (!ok(n)) problems.push({ code: "unknown_singer", detail: `${v.voice} voice: "${n}" is not in the ${spec.ensemble} (instruments are written "${INSTRUMENT_PREFIX}kora")` });
+    if (dancers.includes(n)) problems.push({ code: "dancer_cannot_sing", detail: `${v.voice} voice: ${n} dances but never sings` });
+    else if (!ok(n)) problems.push({ code: "unknown_singer", detail: `${v.voice} voice: "${n}" is not in the ${spec.ensemble} (instruments are written "${INSTRUMENT_PREFIX}kora")` });
   }
   return result("identity", problems);
 }

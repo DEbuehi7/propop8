@@ -40,5 +40,18 @@ store; the repo records only where they live and what was measured.
 2. **Reference:** which approved recording (for example the EDO The Legacy master or its vocal stem) should Stuttr's range be measured from?
 3. **Style:** is "Stutter-flow rap" the right one-line description?
 
+## New from the expanded matrix (3 Dec 2026)
+
+You kept three families. Settled: NIKA, IARA, MEI and SOL stay in EDO EDO
+BOY's family; KING GOD-ME and QUEEN GODDESS are E.D.O. Sovereign and White
+Sovereign under their existing names, dancers in Stuttr's world who never
+sing (now in the registry).
+
+Still open, before ZĀRIYÀ goes into the registry:
+
+1. **Family:** which family does ZĀRIYÀ join: T.E.H.O. B9, Stuttr or EDO EDO BOY?
+2. **Ensemble:** which ensemble does she sing in (for example a new "support" line-up, or an existing one)?
+3. **Voice:** which approved voice is hers? (Your notes mention a female singer named Solivie. Is ZĀRIYÀ a new name for her, or someone else?)
+
 When you answer, the three fields are filled from your words and the
 measurements, and `status` stops listing them.

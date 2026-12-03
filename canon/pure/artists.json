@@ -15,13 +15,14 @@
       "voice": "TODO: Daniel to confirm",
       "style": "TODO: Daniel to confirm",
       "rights": "Daniel's own voice and likeness. Confirm before any voice model is trained or used.",
-      "sources": []
+      "sources": [],
+      "dancers": []
     },
     {
       "id": "stuttr",
       "name": "Stuttr",
       "kind": "fictional",
-      "about": "The narrative artist: Stuttr Spies, 8th Street Bravados. A separate character from EDO EDO BOY; the two are never merged (canon D8-24).",
+      "about": "The narrative artist: Stuttr Spies, 8th Street Bravados. A separate character from EDO EDO BOY; the two are never merged (canon D8-24). E.D.O. Sovereign and White Sovereign are dancers in Stuttr's world and never sing (owner, 3 Dec 2026: the matrix labels KING GOD-ME and QUEEN GODDESS are these two, under their existing names).",
       "ensembles": {
         "solo": [
           "Stuttr"
@@ -32,6 +33,10 @@
       "rights": "Voices only from the private, approved voice map; no voice is cloned without consent.",
       "sources": [
         "lib/canon/register.ts (D8-24)"
+      ],
+      "dancers": [
+        "E.D.O. Sovereign",
+        "White Sovereign"
       ]
     },
     {
@@ -69,7 +74,8 @@
         "lib/canon/vocab.ts KIRTLED_TRIO (D8-22)",
         "lib/canon/vocab.ts KIRTLED_PLAYER (D8-24)",
         "docs/DANCE8_SERIES.md (Quad)"
-      ]
+      ],
+      "dancers": []
     }
   ],
   "embodiments": [
