@@ -59,16 +59,17 @@ KIRTLED canon, the B5R screen, the vault rules and production behaviour.
 
 ## Concept visuals (reference only, not canon)
 
-Three concept images from the ChatGPT review of 2 Dec 2026, kept in
-`docs/pure/concepts/` as documentation. They are illustrations, not approved
-visual canon, and several labels on them are wrong. Where an image and this
-page disagree, this page and the code win.
+Three concept images (second round, 3 Dec 2026) in `docs/pure/concepts/`.
+They are illustrations, not approved visual canon. Where an image and this
+page or the code disagree, this page and the code win. The first round's
+corrections (the G.A.T.E.S. expansion, KIRTLED as an instrument, every family
+taking all seven looks) are now right in the images.
 
-| Image | Use it for | Corrections |
+| Image | Use it for | Still wrong or unconfirmed |
 |---|---|---|
-| [01 Intelligence diagram](pure/concepts/01-intelligence-diagram.jpg) | The shape of the system: three providers feed Pure AI's reduce, recombine and validate; canon constrains it; Dance8 executes | G.A.T.E.S. is **Genome, AIM, Triadic, EDO, System** (not "Governance, Access, Taxonomy, Execution"). KIRTLED is the **triangle-chord instrument and harmony rule set** (not "identity, rules, rights, lineage"). Every artist family can take **every** embodiment; the image wrongly splits them three ways |
-| [02 Canonical artist atlas](pure/concepts/02-artist-atlas.jpg) | The grid: 3 families × 7 embodiments; EDO EDO BOY as Solo, Trio and Quad | The faces are placeholders, not the approved likenesses: T.E.H.O. B9 is Daniel, Stuttr and EDO EDO BOY keep their artist-card looks, and the Trio and Quad are the canon performers. Build the real atlas from approved images. Its labels Brick-form, Fashion, Architectural and Energy are accepted as aliases of `brick-built`, `seamless-threads`, `aim-b5r-facade` and `energy-paw`. Public wording for the brick look is "brick-built", not a toy brand |
-| [03 Visual interface](pure/concepts/03-visual-interface.jpg) | The future screen. **Parked until the CLI is proven** | The "PASSED" badges, the $50 budget and $4.20 spend are mock-ups; the approved cap is $1. G.A.T.E.S. is mis-expanded again, and there is no "8-phase" Dance8 validation. Pure AI v1 checks a chord loop, not a key; a real screen shows only results the CLI actually produced |
+| [01 Artist canon atlas](pure/concepts/01-artist-canon-atlas.jpg) | The grid: 3 families × all 7 looks; the canon rules box (variants are not new artists; KIRTLED is the triadic instrument, not an identity system) | **Likenesses not yet approved.** Confirm the T.E.H.O. B9 row is you. EDO EDO BOY is drawn almost exactly like Stuttr (locs, glasses); canon D8-24 keeps them separate characters, so EDO needs a distinct look. The Trio and Quad members aren't shown. The taglines ("Vocalist · Producer · Visionary", "MC · Beat Architect · Signalist", "cultural futurism") are not in the registry; T.E.H.O. B9's style is still open (see [pure/ARTIST_QUESTIONS.md](pure/ARTIST_QUESTIONS.md)). The brick look is now voxel-style, which suits the public name "brick-built". |
+| [02 Integration system](pure/concepts/02-integration-system.jpg) | The long-term picture: Pure AI between the three providers and the domains, with human approval, the budget governor and the manual bridge | G.A.T.E.S. letters are right, but the one-line meanings under them (memory, modeling, execution, "the integrated OS") aren't defined in canon. **It is wider than v1:** v1 is a music-spec library and CLI, not an OS; there is no SBI, AIM or PropOps8 workspace, no automatic model routing (you pick the provider), no "Pure v2", and the stages are reduce, recombine, validate, not consult and deploy. KIRTLED is implemented in code (`lib/dance8/harmony`), not "conceptual". The manual bridge means pasting a prompt into a subscription app and importing the reply. |
+| [03 Command center](pure/concepts/03-command-center.jpg) | The future screen. **Parked until the CLI is proven** | The anomalies (orbs 4, 8, 12), 95% health and confidence, evidence 12, workflows 5 and items 48 are invented. GOV-01 and GOV-17 allow mock values only when each is labelled; the small "reference only" tag covers one panel. The cap is shown as $1 "per session or operation": the real default is **$0**, and the approved $1 is a **monthly total** for the one live test. Human approval is drawn switched off; paid calls need explicit approval. "Awaiting live test" is accurate. |
 
 ## The approved live test ($1 total)
 

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "note": "Pure AI artist registry. Exactly three artist families; every look is a variant of a parent, never a new artist. Anything not already defined in the repo is marked TODO for Daniel to confirm. Embodiment aliases match the labels on the Canonical Artist Atlas concept (docs/pure/concepts/02-artist-atlas.jpg).",
+  "note": "Pure AI artist registry. Exactly three artist families; every look is a variant of a parent, never a new artist. Anything not already defined in the repo is marked TODO for Daniel to confirm. Embodiment aliases match the labels on the Canonical Artist Atlas concept (docs/pure/concepts/01-artist-canon-atlas.jpg).",
   "families": [
     {
       "id": "teho",
