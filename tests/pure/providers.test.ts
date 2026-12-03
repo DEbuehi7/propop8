@@ -30,7 +30,7 @@ test("providers: each adapter sends one well-formed request with the key only in
     assert.equal(out.truncated, false);
     const sent = JSON.parse(body);
     if (name === "claude") assert.equal(sent.max_tokens, 4000);
-    if (name === "openai") { assert.equal(sent.max_output_tokens, 4000); assert.equal(sent.text.format.type, "json_object"); }
+    if (name === "openai") { assert.equal(sent.model, "gpt-6-luna"); assert.equal(sent.max_output_tokens, 4000); assert.equal(sent.text.format.type, "json_object"); assert.deepEqual(sent.reasoning, { effort: "low" }); }
     if (name === "gemini") { assert.equal(sent.generationConfig.maxOutputTokens, 4000); assert.equal(sent.generationConfig.responseMimeType, "application/json"); }
   }
 });
@@ -68,4 +68,13 @@ test("providers: worst-case cost is known only for priced models", () => {
     assert.ok(w !== null && w > 0 && w < 0.1, `${name}: ${w}`);
     assert.equal(worstCaseUsd(p, "made-up-model", "s", "u", 4000), null);
   }
+});
+
+test("providers: OpenAI defaults to gpt-6-luna; the deprecated nano stays priced only for an explicit --model", async () => {
+  const p = PROVIDERS.openai;
+  assert.equal(p.defaultModel, "gpt-6-luna");
+  assert.deepEqual(p.prices["gpt-6-luna"], { input: 0.1, output: 0.5 });
+  const { f, calls } = fakeFetch(200, replies(text).openai);
+  await callProvider(p, f, KEY, "gpt-5.4-nano", "s", "u", 100);
+  assert.equal(JSON.parse(String(calls[0].init?.body)).reasoning, undefined, "no reasoning field for a model without a set effort");
 });

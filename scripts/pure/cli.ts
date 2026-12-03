@@ -20,7 +20,7 @@
  */
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { homedir } from "node:os";
-import { basename, join, resolve } from "node:path";
+import { basename, join, relative, resolve } from "node:path";
 import { Budget, BudgetError, budgetConfig } from "../../lib/pure/budget";
 import { buildPrompt, requestHash, saveRecord, validateReply, type RequestContext, type SpecRecord } from "../../lib/pure/engine";
 import { toDance8, toSuno } from "../../lib/pure/export";
@@ -103,7 +103,7 @@ async function prompt() {
   await writeFile(promptPath, [
     `# Pure AI prompt: ${name}`, "",
     "Paste everything below the line into ChatGPT, Claude or Gemini. Save the JSON reply to a file, then run:", "",
-    `    npm run pure -- import <reply.json> --request ${ctxPath}`, "",
+    `    npm run pure -- import <reply.json> --request ${relative(process.cwd(), ctxPath)}`, "",
     "---", "", system, "", user, "",
   ].join("\n"));
   await writeFile(ctxPath, JSON.stringify({ ...ctx, requestHash: requestHash(ctx) }, null, 2) + "\n");

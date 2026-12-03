@@ -120,3 +120,10 @@ test("v1 leaves Dance8's policy thresholds untouched", () => {
   const policy = JSON.parse(readFileSync(`${__dirname}/../../fixtures/policy-v1.json`, "utf8"));
   assert.deepEqual([policy.executeMin, policy.deferMin, policy.escalateMin], [0.7, 0.45, 0.2]);
 });
+
+test("prompt: an undefined artist field is never passed to a model as a placeholder", async () => {
+  const { buildPrompt } = await import("../../lib/pure/engine");
+  const { user } = buildPrompt({ request: "a 1935 blues", family: "teho", ensemble: "solo", embodiment: "human", references: [] }, reg);
+  assert.ok(!/TODO/.test(user));
+  assert.match(user, /Voice: not yet defined by the owner/);
+});

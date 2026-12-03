@@ -4,9 +4,9 @@
 // Key: GEMINI_API_KEY, sent only in the x-goog-api-key header (never in the URL).
 // Thinking tokens are billed as output, so they are counted as output here.
 //
-// The price below is Google's published rate for the model as read on
-// 2026-12-02; confirm it on ai.google.dev/gemini-api/docs/pricing before the
-// first live call.
+// Price verified on ai.google.dev/gemini-api/docs/pricing on 2026-12-03:
+// standard paid tier, text input $0.25 and output (including thinking) $1.50
+// per million tokens; gemini-3.1-flash-lite is a stable id, not a preview.
 
 import type { Provider } from "./types";
 
@@ -19,7 +19,7 @@ export const gemini: Provider = {
   prices: {
     "gemini-3.1-flash-lite": { input: 0.25, output: 1.5 },
   },
-  priceSource: "Google Cloud Gemini pricing (global, standard), read 2026-12-02; VERIFY on ai.google.dev before a live call",
+  priceSource: "ai.google.dev/gemini-api/docs/pricing, standard paid tier, verified 2026-12-03",
   request(model, key, system, user, maxOutputTokens) {
     return {
       url: `${GEMINI_BASE}/${encodeURIComponent(model)}:generateContent`,
