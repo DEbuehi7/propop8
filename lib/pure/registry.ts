@@ -23,6 +23,8 @@ export interface Family {
 export interface Embodiment {
   id: string;
   label: string;
+  /** Other names for the same look, e.g. "brick-form" for "brick-built". */
+  aliases?: string[];
 }
 
 export interface Registry {
@@ -51,10 +53,16 @@ export function family(reg: Registry, id: string): Family | null {
   return reg.families.find((f) => f.id === id) ?? null;
 }
 
+/** An embodiment by id or alias, case-insensitive. */
+export function findEmbodiment(reg: Registry, idOrAlias: string): Embodiment | null {
+  const k = idOrAlias.trim().toLowerCase();
+  return reg.embodiments.find((e) => e.id === k || (e.aliases ?? []).includes(k)) ?? null;
+}
+
 /** An embodiment is always a variant of a parent family; there is no free-standing embodiment. */
 export function resolveEmbodiment(reg: Registry, familyId: string, embodimentId: string): { parent: Family; embodiment: Embodiment } | null {
   const parent = family(reg, familyId);
-  const embodiment = reg.embodiments.find((e) => e.id === embodimentId);
+  const embodiment = findEmbodiment(reg, embodimentId);
   return parent && embodiment ? { parent, embodiment } : null;
 }
 

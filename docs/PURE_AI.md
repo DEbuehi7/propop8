@@ -53,3 +53,38 @@ against canon (`KIRTLED_TRIO`). Fields marked TODO wait for Daniel.
 
 Dance8 contracts, runtime and thresholds (`fixtures/policy-v1.json`), the
 KIRTLED canon, the B5R screen, the vault rules and production behaviour.
+
+## Concept visuals (reference only, not canon)
+
+Three concept images from the ChatGPT review of 2 Dec 2026, kept in
+`docs/pure/concepts/` as documentation. They are illustrations, not approved
+visual canon, and several labels on them are wrong. Where an image and this
+page disagree, this page and the code win.
+
+| Image | Use it for | Corrections |
+|---|---|---|
+| [01 Intelligence diagram](pure/concepts/01-intelligence-diagram.jpg) | The shape of the system: three providers feed Pure AI's reduce, recombine and validate; canon constrains it; Dance8 executes | G.A.T.E.S. is **Genome, AIM, Triadic, EDO, System** (not "Governance, Access, Taxonomy, Execution"). KIRTLED is the **triangle-chord instrument and harmony rule set** (not "identity, rules, rights, lineage"). Every artist family can take **every** embodiment; the image wrongly splits them three ways |
+| [02 Canonical artist atlas](pure/concepts/02-artist-atlas.jpg) | The grid: 3 families × 7 embodiments; EDO EDO BOY as Solo, Trio and Quad | The faces are placeholders, not the approved likenesses: T.E.H.O. B9 is Daniel, Stuttr and EDO EDO BOY keep their artist-card looks, and the Trio and Quad are the canon performers. Build the real atlas from approved images. Its labels Brick-form, Fashion, Architectural and Energy are accepted as aliases of `brick-built`, `seamless-threads`, `aim-b5r-facade` and `energy-paw`. Public wording for the brick look is "brick-built", not a toy brand |
+| [03 Visual interface](pure/concepts/03-visual-interface.jpg) | The future screen. **Parked until the CLI is proven** | The "PASSED" badges, the $50 budget and $4.20 spend are mock-ups; the approved cap is $1. G.A.T.E.S. is mis-expanded again, and there is no "8-phase" Dance8 validation. Pure AI v1 checks a chord loop, not a key; a real screen shows only results the CLI actually produced |
+
+## The approved live test ($1 total)
+
+Approved by the owner on 2 Dec 2026: at most one live call per provider,
+$1 in total. Run it on your own machine, where your keys live. Never paste a
+key into a chat. Before you start, confirm the OpenAI and Gemini model ids and
+prices in `lib/pure/providers/` on their official pricing pages.
+
+```bash
+export PURE_ALLOW_PAID=true PURE_MONTHLY_CAP_USD=1
+# keys already set in your shell: ANTHROPIC_API_KEY, OPENAI_API_KEY, GEMINI_API_KEY
+npm run pure -- status
+npm run pure -- spec "EDO EDO BOY and the Trio in Lagos, 1935" --artist edo --ref "Fela Kuti" --provider claude
+npm run pure -- spec "EDO EDO BOY and the Trio in Lagos, 1935" --artist edo --ref "Fela Kuti" --provider openai
+npm run pure -- spec "EDO EDO BOY and the Trio in Lagos, 1935" --artist edo --ref "Fela Kuti" --provider gemini
+npm run pure -- status
+unset PURE_ALLOW_PAID PURE_MONTHLY_CAP_USD
+```
+
+The cap is enforced across the month by the ledger, so the three calls
+together cannot pass $1. Each worst case is a few cents. A failed call is not
+retried and keeps its reservation; report it rather than re-running it.

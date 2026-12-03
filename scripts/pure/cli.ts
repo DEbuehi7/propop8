@@ -26,7 +26,7 @@ import { buildPrompt, requestHash, saveRecord, validateReply, type RequestContex
 import { toDance8, toSuno } from "../../lib/pure/export";
 import { liveSpec } from "../../lib/pure/live";
 import { PROVIDERS, PROVIDER_NAMES, ProviderError, priceFor, type ProviderName } from "../../lib/pure/providers";
-import { loadBlockedNames, loadRegistry, openTodos } from "../../lib/pure/registry";
+import { findEmbodiment, loadBlockedNames, loadRegistry, openTodos } from "../../lib/pure/registry";
 import { FAMILY_IDS, type FamilyId } from "../../lib/pure/spec";
 
 const argv = process.argv.slice(2);
@@ -56,11 +56,14 @@ function contextFromFlags(request: string | undefined): RequestContext {
   const artist = flag("artist") ?? "edo";
   if (!(FAMILY_IDS as readonly string[]).includes(artist)) throw new Error(`--artist must be one of ${FAMILY_IDS.join(", ")}`);
   const fam = artist as FamilyId;
+  const asked = flag("embodiment") ?? (fam === "teho" ? "human" : "humanoid");
+  const emb = findEmbodiment(loadRegistry(), asked);
+  if (!emb) throw new Error(`unknown embodiment "${asked}"`);
   return {
     request,
     family: fam,
     ensemble: flag("ensemble") ?? (fam === "edo" ? "trio" : "solo"),
-    embodiment: flag("embodiment") ?? (fam === "teho" ? "human" : "humanoid"),
+    embodiment: emb.id,
     references: flags("ref"),
   };
 }

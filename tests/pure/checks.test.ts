@@ -6,7 +6,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { vocab } from "../../lib/canon";
 import { checkFormat, checkIdentity, checkKirtled, checkRights, loopArms, runChecks } from "../../lib/pure/checks";
-import { loadBlockedNames, loadRegistry, openTodos, resolveEmbodiment } from "../../lib/pure/registry";
+import { findEmbodiment, loadBlockedNames, loadRegistry, openTodos, resolveEmbodiment } from "../../lib/pure/registry";
 import { parseSpec, specSkeleton } from "../../lib/pure/spec";
 import { goodSpec } from "./fixtures";
 
@@ -94,4 +94,14 @@ test("format: style length, tempo range and translations of non-English lines", 
   assert.deepEqual(checkFormat({ ...s, bpm: 400 }).codes, ["bpm_out_of_range"]);
   const noMeaning = { ...s, sections: [{ ...s.sections[1], meaning: undefined }] };
   assert.deepEqual(checkFormat(noMeaning).codes, ["missing_translation"]);
+});
+
+test("registry: the atlas labels are aliases of the seven embodiments, not new looks", () => {
+  assert.equal(reg.embodiments.length, 7);
+  assert.equal(findEmbodiment(reg, "Brick-form")?.id, "brick-built");
+  assert.equal(findEmbodiment(reg, "fashion")?.id, "seamless-threads");
+  assert.equal(findEmbodiment(reg, "architectural")?.id, "aim-b5r-facade");
+  assert.equal(findEmbodiment(reg, "energy")?.id, "energy-paw");
+  assert.equal(findEmbodiment(reg, "dragon"), null);
+  assert.equal(resolveEmbodiment(reg, "stuttr", "brick-form")?.parent.id, "stuttr");
 });
