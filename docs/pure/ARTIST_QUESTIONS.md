@@ -10,7 +10,7 @@ own words (3 Dec 2026). `npm run pure -- status` no longer lists anything as
 | T.E.H.O. B9 style | (same answer) | Zaria-rooted Nigerian-American; autobiographical |
 | Stuttr voice | "Voice from ElevenLabs" | The ElevenLabs voice named Stuttr, from the private approved voice map |
 | ZĀRIYÀ voice | "Voice for female African Zaria songs" | The female voice for African, Zaria-rooted songs, from the private approved voice map |
-| ZĀRIYÀ family and line-up | Left to Pure AI to place | **T.E.H.O. B9's family, in a new `duo` line-up (T.E.H.O. B9 + ZĀRIYÀ)**: her songs are the Zaria-rooted ones, and T.E.H.O. B9 is the artist whose songs come from Zaria. The Kirtled Trio and the Quad are canon line-ups and stay unchanged. Moving her later is a one-line change. |
+| ZĀRIYÀ family and line-up | Stuttr family (owner, 3 Dec 2026, after the Beijing concert sheet) | **Stuttr's family, in a `duo` line-up (Stuttr + ZĀRIYÀ)**: she is Stuttr's support singer, including the Beijing concert album. She was first placed in T.E.H.O. B9's duo; that is withdrawn. |
 | E.D.O. Sovereign, White Sovereign | Existing names; the matrix's KING GOD-ME and QUEEN GODDESS are these two | Dancers in Stuttr's world who never sing (`dancer_cannot_sing` check) |
 | NIKA, IARA, MEI, SOL | Stay in EDO EDO BOY's family | Trio and Quad members, unchanged |
 
