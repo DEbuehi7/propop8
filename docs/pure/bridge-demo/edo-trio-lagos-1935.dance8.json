@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "kind": "pure-ai-spec-reference",
+  "title": "Marina Lanterns, 1935",
+  "family": "edo",
+  "ensemble": "trio",
+  "embodiment": "humanoid",
+  "bpm": 104,
+  "meter": "12/8",
+  "sections": [
+    {
+      "name": "Intro",
+      "singers": [
+        "EDO EDO BOY"
+      ]
+    },
+    {
+      "name": "Verse 1",
+      "singers": [
+        "EDO EDO BOY"
+      ]
+    },
+    {
+      "name": "Chorus",
+      "singers": [
+        "EDO EDO BOY",
+        "NIKA NIKA",
+        "IARA IARA"
+      ]
+    },
+    {
+      "name": "Verse 2",
+      "singers": [
+        "NIKA NIKA"
+      ]
+    },
+    {
+      "name": "Bridge",
+      "singers": [
+        "IARA IARA"
+      ]
+    },
+    {
+      "name": "Final Chorus",
+      "singers": [
+        "EDO EDO BOY",
+        "NIKA NIKA",
+        "IARA IARA"
+      ]
+    }
+  ],
+  "kirtledLoop": [
+    "Am",
+    "C",
+    "Am",
+    "A",
+    "F#m",
+    "A",
+    "Am"
+  ],
+  "kirtledArms": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+  ],
+  "voices": [
+    {
+      "voice": "low",
+      "sungBy": [
+        "EDO EDO BOY"
+      ]
+    },
+    {
+      "voice": "middle",
+      "sungBy": [
+        "NIKA NIKA",
+        "instrument:agidigbo"
+      ]
+    },
+    {
+      "voice": "high",
+      "sungBy": [
+        "IARA IARA"
+      ]
+    }
+  ],
+  "dance8Cue": "a slow side-step sway on the 12/8 pulse, with one dancer stepping forward on each chord change while the other two hold",
+  "provenance": {
+    "canonHash": "f9f084bdd283966ea7b9a64bc047378a86561ea825f098b252e7f6196717f322",
+    "requestHash": "3f80ae9a80888a5d2d97453e31fa035bda1456be0613630e9e8055e74cbc54af",
+    "rulesVersion": "1.0.0"
+  },
+  "status": "reference only: not timed to a recording, and no Dance8 performance has run"
+}

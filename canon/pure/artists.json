@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "note": "Pure AI artist registry. Exactly three artist families; every look is a variant of a parent, never a new artist. Anything not already defined in the repo is marked TODO for Daniel to confirm. Embodiment aliases match the labels on the Canonical Artist Atlas concept (docs/pure/concepts/01-artist-canon-atlas.jpg).",
+  "families": [
+    {
+      "id": "teho",
+      "name": "T.E.H.O. B9",
+      "kind": "human",
+      "about": "Daniel, the human artist: original vocals, personal expression, autobiographical songs. ZĀRIYÀ sings with him on the female lines of African, Zaria-rooted songs.",
+      "ensembles": {
+        "solo": [
+          "T.E.H.O. B9"
+        ],
+        "duo": [
+          "T.E.H.O. B9",
+          "ZĀRIYÀ"
+        ]
+      },
+      "voice": "T.E.H.O. B9: Daniel's own voice, AI-modified, Zaria Nigerian-American. ZĀRIYÀ: the female voice for African, Zaria-rooted songs. Both from the private approved voice map (owner, 3 Dec 2026).",
+      "style": "Zaria-rooted Nigerian-American; autobiographical (owner, 3 Dec 2026)",
+      "rights": "Daniel's own voice and likeness, AI-modified with his approval (3 Dec 2026). ZĀRIYÀ is a fictional performer role, never a real person.",
+      "sources": [
+        "Owner decisions, 3 Dec 2026 (docs/pure/ARTIST_QUESTIONS.md)"
+      ],
+      "dancers": []
+    },
+    {
+      "id": "stuttr",
+      "name": "Stuttr",
+      "kind": "fictional",
+      "about": "The narrative artist: Stuttr Spies, 8th Street Bravados. A separate character from EDO EDO BOY; the two are never merged (canon D8-24). E.D.O. Sovereign and White Sovereign are dancers in Stuttr's world and never sing (owner, 3 Dec 2026: the matrix labels KING GOD-ME and QUEEN GODDESS are these two, under their existing names).",
+      "ensembles": {
+        "solo": [
+          "Stuttr"
+        ]
+      },
+      "voice": "The ElevenLabs voice named Stuttr, from the private approved voice map (owner, 3 Dec 2026).",
+      "style": "Stutter-flow rap",
+      "rights": "Voices only from the private, approved voice map; no voice is cloned without consent.",
+      "sources": [
+        "lib/canon/register.ts (D8-24)",
+        "Owner decisions, 3 Dec 2026 (docs/pure/ARTIST_QUESTIONS.md)"
+      ],
+      "dancers": [
+        "E.D.O. Sovereign",
+        "White Sovereign"
+      ]
+    },
+    {
+      "id": "edo",
+      "name": "EDO EDO BOY",
+      "kind": "fictional",
+      "about": "The experimental musical family: solo, the Kirtled Trio and the EDO Fusion Quad. EDO EDO BOY plays the Kirtled instrument on camera.",
+      "ensembles": {
+        "solo": [
+          "EDO EDO BOY"
+        ],
+        "trio": [
+          "EDO EDO BOY",
+          "NIKA NIKA",
+          "IARA IARA"
+        ],
+        "quad": [
+          "EDO EDO BOY",
+          "NIKA NIKA",
+          "MEI MEI",
+          "SOL SOL"
+        ],
+        "five": [
+          "EDO EDO BOY",
+          "NIKA NIKA",
+          "IARA IARA",
+          "MEI MEI",
+          "SOL SOL"
+        ]
+      },
+      "voice": "Fictional performer roles; voices only from the private, approved voice map.",
+      "style": "Multilingual fusion, KIRTLED harmony, Dance8 performance",
+      "rights": "Fictional roles, never real people (D8-22).",
+      "sources": [
+        "lib/canon/vocab.ts KIRTLED_TRIO (D8-22)",
+        "lib/canon/vocab.ts KIRTLED_PLAYER (D8-24)",
+        "docs/DANCE8_SERIES.md (Quad)"
+      ],
+      "dancers": []
+    }
+  ],
+  "embodiments": [
+    {
+      "id": "human",
+      "label": "Human",
+      "aliases": []
+    },
+    {
+      "id": "humanoid",
+      "label": "Humanoid",
+      "aliases": []
+    },
+    {
+      "id": "cybernetic",
+      "label": "Cybernetic",
+      "aliases": []
+    },
+    {
+      "id": "brick-built",
+      "label": "Brick-built",
+      "aliases": [
+        "brick-form",
+        "lego-ish"
+      ]
+    },
+    {
+      "id": "aim-b5r-facade",
+      "label": "AIM-B5R facade (music inspires the facade; AIM-B5R still governs the building)",
+      "aliases": [
+        "architectural",
+        "facade"
+      ]
+    },
+    {
+      "id": "seamless-threads",
+      "label": "Seamless Threads fashion",
+      "aliases": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "energy-paw",
+      "label": "Energy / PAW",
+      "aliases": [
+        "energy",
+        "paw"
+      ]
+    }
+  ]
+}

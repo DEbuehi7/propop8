@@ -56,3 +56,6 @@ __pycache__/
 bundle.txt
 *.bak
 *.icloud
+
+# Pure AI local store (spend ledger, prompts, spec records)
+/.pure/

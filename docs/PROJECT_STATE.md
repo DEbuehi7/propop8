@@ -34,6 +34,7 @@ Every `export const …VERSION… = "…"` in `lib/`.
 | `WEATHERING_VERSION` | aim-weathering-0.1.0 | `lib/b5r/weathering/serviceLife.ts` |
 | `CANON_VERSION` | 1.15.0 | `lib/canon/index.ts` |
 | `ENGINE_VERSION` | 1.1.0 | `lib/engineVersion.ts` |
+| `PURE_RULES_VERSION` | 1.0.0 | `lib/pure/engine.ts` |
 
 ## Pages
 
@@ -120,6 +121,7 @@ Names only, never values (CLAUDE.md rule 2). Where each one is read:
 | `NEXT_PUBLIC_TALLY_FORM_ID` | `app/audit` |
 | `PLATE8_SUPABASE_SERVICE_ROLE_KEY` | `lib/supabaseServer.ts` |
 | `PLATE8_SUPABASE_URL` | `lib/supabaseServer.ts` |
+| `PURE_HOME` | `scripts/pure` |
 | `RESEND_API_KEY` | `lib/email.ts`, `lib/sendReport.ts` |
 | `RESEND_FROM` | `lib/email.ts`, `lib/sendReport.ts` |
 | `STATE8_SYSTEM_USER_ID` | `app/api` |
@@ -145,7 +147,7 @@ Names only, never values (CLAUDE.md rule 2). Where each one is read:
 
 ## npm scripts
 
-`b5r` · `b5r:phase1` · `build` · `dance8` · `dev` · `e2e:audit` · `helpers` · `lint` · `start` · `state` · `stuttr` · `test` · `typecheck` · `verify`
+`b5r` · `b5r:phase1` · `build` · `dance8` · `dev` · `e2e:audit` · `helpers` · `lint` · `pure` · `start` · `state` · `stuttr` · `test` · `typecheck` · `verify`
 
 ## Canon
 
