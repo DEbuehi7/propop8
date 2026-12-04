@@ -119,14 +119,15 @@ test("registry: the two Sovereigns dance in Stuttr's world and never sing; still
   assert.equal(r.detail.length, 2);
 });
 
-test("registry: ZĀRIYÀ sings in T.E.H.O. B9's duo; nobody is in two families", () => {
-  const teho = reg.families.find((f) => f.id === "teho")!;
-  assert.deepEqual(teho.ensembles.duo, ["T.E.H.O. B9", "ZĀRIYÀ"]);
+test("registry: ZĀRIYÀ sings in Stuttr's duo; nobody is in two families", () => {
+  const stuttr = reg.families.find((f) => f.id === "stuttr")!;
+  assert.deepEqual(stuttr.ensembles.duo, ["Stuttr", "ZĀRIYÀ"]);
+  assert.equal(reg.families.find((f) => f.id === "teho")!.ensembles.duo, undefined);
   const owner = new Map<string, string>();
   for (const f of reg.families) for (const n of [...Object.values(f.ensembles).flat(), ...f.dancers]) {
     assert.ok(!owner.has(n) || owner.get(n) === f.id, `${n} is in ${owner.get(n)} and ${f.id}`);
     owner.set(n, f.id);
   }
-  const s = { ...goodSpec(), family: "teho" as const, ensemble: "duo", voices: [{ voice: "low" as const, sungBy: ["T.E.H.O. B9"] }, { voice: "middle" as const, sungBy: ["instrument:kora"] }, { voice: "high" as const, sungBy: ["ZĀRIYÀ"] }], sections: [{ name: "Verse", singers: ["ZĀRIYÀ"], language: "en", lines: ["x"] }] };
+  const s = { ...goodSpec(), family: "stuttr" as const, ensemble: "duo", voices: [{ voice: "low" as const, sungBy: ["Stuttr"] }, { voice: "middle" as const, sungBy: ["instrument:kora"] }, { voice: "high" as const, sungBy: ["ZĀRIYÀ"] }], sections: [{ name: "Verse", singers: ["ZĀRIYÀ"], language: "en", lines: ["x"] }] };
   assert.ok(checkIdentity(s, reg).pass);
 });
