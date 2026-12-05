@@ -7,7 +7,7 @@ Machine-made by `lib/state/projectState.ts` (canon GOV-18). Do not edit by hand:
 
 | | |
 |---|---|
-| Next.js | 16.4.3 |
+| Next.js | 16.4.6 |
 | React | 19.2.8 |
 | TypeScript | ^5 |
 | Node on Netlify | 22 |
