@@ -35,6 +35,7 @@ Every `export const …VERSION… = "…"` in `lib/`.
 | `CANON_VERSION` | 1.15.0 | `lib/canon/index.ts` |
 | `ENGINE_VERSION` | 1.1.0 | `lib/engineVersion.ts` |
 | `PURE_RULES_VERSION` | 1.0.0 | `lib/pure/engine.ts` |
+| `RENT_ROLL_REVIEW_VERSION` | 1.0.0 | `lib/rentRoll/review.ts` |
 
 ## Pages
 
@@ -67,6 +68,7 @@ Every `export const …VERSION… = "…"` in `lib/`.
 | `/plate8/skate8` | public |
 | `/plate8/slate8` | public |
 | `/plate8/state8` | public |
+| `/sample-review` | public |
 | `/tools/[slug]` | public |
 | `/tools` | public |
 | `/tools/recert/engine` | public |
@@ -147,7 +149,7 @@ Names only, never values (CLAUDE.md rule 2). Where each one is read:
 
 ## npm scripts
 
-`b5r` · `b5r:phase1` · `build` · `dance8` · `dev` · `e2e:audit` · `helpers` · `lint` · `pure` · `start` · `state` · `stuttr` · `test` · `typecheck` · `verify`
+`b5r` · `b5r:phase1` · `build` · `dance8` · `dev` · `e2e:audit` · `helpers` · `lint` · `pure` · `rentroll` · `start` · `state` · `stuttr` · `test` · `typecheck` · `verify`
 
 ## Canon
 

@@ -59,3 +59,4 @@ bundle.txt
 
 # Pure AI local store (spend ledger, prompts, spec records)
 /.pure/
+/reviews/
