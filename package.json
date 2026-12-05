@@ -17,7 +17,8 @@
     "typecheck": "next typegen && tsc --noEmit",
     "verify": "npm run typecheck && npm run lint && npm test",
     "e2e:audit": "node scripts/e2e-audit.mjs",
-    "state": "npx --yes tsx scripts/state/projectState.ts"
+    "state": "npx --yes tsx scripts/state/projectState.ts",
+    "rentroll": "npx --yes tsx scripts/rentroll-review.ts"
   },
   "dependencies": {
     "@react-pdf/renderer": "^4.9.0",

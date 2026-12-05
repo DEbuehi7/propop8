@@ -49,6 +49,7 @@ Status words:
 |---|---|---|
 | [../TALLY-SETUP.md](../TALLY-SETUP.md) | Tally form fields the code depends on | Current |
 | [audit/PROPOPS8_PRODUCTION_AUDIT_2026-10-10.md](audit/PROPOPS8_PRODUCTION_AUDIT_2026-10-10.md) | Production audit of 10 Oct 2026 and its findings | Archive (findings tracked in security/README.md) |
+| [audit/RENT_ROLL_REVIEW_SOP.md](audit/RENT_ROLL_REVIEW_SOP.md) | Delivery procedure for the $199 Rent Roll Integrity Review (ledger P001) | Current |
 | [../LINT-TODO.md](../LINT-TODO.md) | React-compiler lint decisions | Current |
 
 ## Security and data protection (Phase 0D)
