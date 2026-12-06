@@ -1,0 +1,216 @@
+{
+  "title": "Siren on KIRTLED, EDO The Legacy",
+  "dancer": "Siren (docs/dance8/characters/siren/SIREN.md)",
+  "clips": [
+    "siren-1-neutral-lunge.mp4",
+    "siren-2-lunge-tutting.mp4",
+    "siren-3-tutting-triangle.mp4",
+    "siren-4-triangle-neutral.mp4"
+  ],
+  "song": "edo-the-legacy.mp3",
+  "drums_stem": "stems/2 Drums.wav",
+  "vocal_stem": "stems/0 Lead Vocals.wav",
+  "work": "work",
+  "output": "out/Siren_KIRTLED_EDO_The_Legacy.mp4",
+  "audio": {
+    "bpm_min": 116,
+    "bpm_max": 119,
+    "drums_from_s": 10.2,
+    "downbeat_phase": null,
+    "downbeat_note": "Taken from kick energy. Vocal phrase starts fall on beats 2-3 of those bars (pickups); set a phase here only with stronger evidence.",
+    "vocal_below_peak_db": 20,
+    "pause_min_s": 0.45
+  },
+  "render": {
+    "fps": 24,
+    "source_fps": 24,
+    "source_size": [
+      1280,
+      720
+    ],
+    "crop_x": [
+      190,
+      1090
+    ],
+    "output_size": [
+      1920,
+      1080
+    ],
+    "panel_width": 944,
+    "beats_per_clip": 10,
+    "pause_speed": 0.35,
+    "dip_prominence_px": 6,
+    "planted_max_px_per_frame": 5.0
+  },
+  "pad": {
+    "note": "Traced from the empty-pad median frame of the four clips, source pixels.",
+    "arm_divisions": 5,
+    "stem_rows": 3,
+    "left": {
+      "top_outer": [
+        302,
+        472
+      ],
+      "top_inner": [
+        637,
+        520
+      ],
+      "bottom_outer": [
+        224,
+        500
+      ],
+      "bottom_inner": [
+        562,
+        550
+      ]
+    },
+    "right": {
+      "top_outer": [
+        980,
+        472
+      ],
+      "top_inner": [
+        637,
+        520
+      ],
+      "bottom_outer": [
+        1057,
+        500
+      ],
+      "bottom_inner": [
+        705,
+        550
+      ]
+    },
+    "stem": {
+      "top_left": [
+        562,
+        550
+      ],
+      "top_right": [
+        705,
+        550
+      ],
+      "bottom_left": [
+        550,
+        676
+      ],
+      "bottom_right": [
+        732,
+        680
+      ]
+    }
+  },
+  "hand_keys": [
+    {
+      "clip": 1,
+      "frames": [
+        55,
+        120
+      ],
+      "why": "tracker crossed her right leg and arm in the deep side lunge",
+      "keys": {
+        "75": {
+          "r_elbow": [
+            595,
+            410
+          ],
+          "r_wrist": [
+            550,
+            495
+          ],
+          "r_knee": [
+            535,
+            430
+          ],
+          "r_ankle": [
+            440,
+            490
+          ]
+        },
+        "110": {
+          "r_elbow": [
+            645,
+            420
+          ],
+          "r_wrist": [
+            632,
+            505
+          ],
+          "r_knee": [
+            545,
+            430
+          ],
+          "r_ankle": [
+            430,
+            495
+          ]
+        },
+        "120": {
+          "r_elbow": [
+            645,
+            420
+          ],
+          "r_wrist": [
+            632,
+            505
+          ],
+          "r_knee": [
+            545,
+            430
+          ],
+          "r_ankle": [
+            430,
+            495
+          ]
+        }
+      }
+    },
+    {
+      "clip": 2,
+      "frames": [
+        0,
+        30
+      ],
+      "why": "tracker crossed her right leg and arm in the deep side lunge",
+      "keys": {
+        "0": {
+          "r_elbow": [
+            420,
+            370
+          ],
+          "r_wrist": [
+            425,
+            480
+          ],
+          "r_knee": [
+            350,
+            325
+          ],
+          "r_ankle": [
+            370,
+            480
+          ]
+        },
+        "18": {
+          "r_elbow": [
+            420,
+            370
+          ],
+          "r_wrist": [
+            425,
+            480
+          ],
+          "r_knee": [
+            352,
+            325
+          ],
+          "r_ankle": [
+            370,
+            480
+          ]
+        }
+      }
+    }
+  ]
+}
