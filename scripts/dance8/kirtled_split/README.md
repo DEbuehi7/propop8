@@ -6,8 +6,10 @@ It is an offline preview tool. It renders footage and decides nothing the Dance8
 
 ## How it times the dance
 
+- **Joints:** smoothed with a 9-frame Savitzky–Golay filter (`smoothing_frames`), which removes tracker jitter without lagging the movement.
+
 - **Beat:** a constant-tempo grid fitted to the drum stem's onsets. The downbeat comes from kick energy, unless the take file sets `downbeat_phase` (it must say why).
-- **Clips:** played in order and looped, each stretched to `beats_per_clip` beats. Each dip (lowest hip point in a clip) is pinned to the nearest beat. A pin that would play the clip slower than 0.6× or faster than 1.6× is dropped.
+- **Clips:** played in order and looped, each stretched to `beats_per_clip` beats. Each dip (lowest hip point in a clip) and each rise between dips is pinned to the nearest beat. A pin that would play the clip slower than 0.6× or faster than 1.6× is dropped.
 - **Pauses:** silences of at least `pause_min_s` in the lead-vocal stem slow the dancer to `pause_speed`, easing in and out over 0.12 s.
 - **Ends:** she holds her first frame until the first downbeat and her last frame after the last whole clip.
 
@@ -36,7 +38,12 @@ You also need ffmpeg and the pose model `yolo11m-pose.pt` from the ultralytics/a
    python3 -I scripts/dance8/kirtled_split/kirtled_split.py proof ~/StuttrLibrary/edo/dance8/kirtled/siren-edo-the-legacy/take.json
    ```
    Open `work/proof.jpg`. Cyan is her left side, green her right. If a limb is crossed or collapsed, add a `hand_keys` entry: the clip, the frame range to cover, the joints read off the frame (source pixels), and why. Then run `rekey` in place of `track`, which applies the keys without re-tracking.
-5. **Render:**
+5. **Trace the pad's real cells** (once per set):
+   ```bash
+   python3 -I scripts/dance8/kirtled_split/kirtled_split.py cells ~/StuttrLibrary/edo/dance8/kirtled/siren-edo-the-legacy/take.json
+   ```
+   Open `work/cells.jpg`: each coloured patch is one cell between the pad's own lines. The glow fills exactly these cells, so it never spills onto a neighbour.
+6. **Render:**
    ```bash
    python3 -I scripts/dance8/kirtled_split/kirtled_split.py render ~/StuttrLibrary/edo/dance8/kirtled/siren-edo-the-legacy/take.json
    ```
