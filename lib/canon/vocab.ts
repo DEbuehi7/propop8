@@ -619,3 +619,112 @@ export const RETIRED_EXPANSIONS = [
   "Equal Divisions of the Octave",
   "Artificial Intelligence Multifamily", // under AIM-B5R on the AIM-OCULAR board (AIMV-101), 2026-11-11
 ] as const;
+
+// ---------------------------------------------------------------- DANCE8 ATLAS (D8-26 to D8-32, owner 2026-12-07)
+
+/**
+ * The five Kirtled words read as Atlas expressions (D8-27). Same words, same
+ * move roles and wordmark colours as KIRTLED_MOVE_TABLE (D8-18); Atlas only
+ * adds a meaning. DASH carries no Atlas meaning.
+ */
+export const ATLAS_EXPRESSIONS = [
+  { word: "KA", verb: "Initiate", meaning: ["Courage", "Knowledge", "Connection"] },
+  { word: "RA", verb: "Adapt", meaning: ["Resilience", "Reach", "Renewal"] },
+  { word: "LA", verb: "Express", meaning: ["Light", "Life", "Liberation"] },
+  { word: "TI", verb: "Transition", meaning: ["Time", "Transition", "Transformation"] },
+  { word: "DO", verb: "Resolve", meaning: ["Dominion", "Discovery", "Divinity"] },
+] as const;
+
+/** IR: the recursive intelligence layer (D8-27). Not a sixth note, move or pitch. */
+export const ATLAS_IR = {
+  code: "IR",
+  meaning: ["Reflect", "Integrate", "Regenerate"],
+  role: "Evaluates the previous cycle and informs the next.",
+  colour: "violet",
+  isNote: false,
+} as const;
+
+export const ATLAS_SLOGANS = ["Five Notes. One World. Infinite Intelligence.", "Five expressions · one recursive intelligence"] as const;
+
+export type AtlasLevel = "city" | "country";
+
+/**
+ * The 18 Atlas nodes (D8-26). Point = city centre, or the capital for a
+ * country node, decimal degrees to 2 places. The identifier is geographic;
+ * the expression word is a separate association, null until the owner sets
+ * it from the canonical map. Two slots wait for the map.
+ */
+export const ATLAS_NODES = [
+  { id: "NG-BENIN-CITY", name: "Benin City", region: "Edo", country: "NG", level: "city", lat: 6.34, lon: 5.63, displayCode: "EDO", expression: "KA" },
+  { id: "BJ-BENIN", name: "Republic of Benin", region: null, country: "BJ", level: "country", lat: 6.5, lon: 2.63, displayCode: "BJ", expression: null },
+  { id: "NG-LAGOS", name: "Lagos", region: "Lagos", country: "NG", level: "city", lat: 6.52, lon: 3.38, displayCode: null, expression: null },
+  { id: "US-LOS-ANGELES", name: "Los Angeles", region: "California", country: "US", level: "city", lat: 34.05, lon: -118.24, displayCode: null, expression: null },
+  { id: "DE-DORTMUND", name: "Dortmund", region: "North Rhine-Westphalia", country: "DE", level: "city", lat: 51.51, lon: 7.47, displayCode: null, expression: null },
+  { id: "NL-ROTTERDAM", name: "Rotterdam", region: "South Holland", country: "NL", level: "city", lat: 51.92, lon: 4.48, displayCode: null, expression: null },
+  { id: "MX-TIJUANA", name: "Tijuana", region: "Baja California", country: "MX", level: "city", lat: 32.51, lon: -117.04, displayCode: null, expression: null },
+  { id: "MA-RABAT", name: "Rabat", region: null, country: "MA", level: "city", lat: 34.02, lon: -6.84, displayCode: null, expression: null },
+  { id: "IR-TEHRAN", name: "Tehran", region: null, country: "IR", level: "city", lat: 35.69, lon: 51.39, displayCode: null, expression: null },
+  { id: "AF-KABUL", name: "Kabul", region: null, country: "AF", level: "city", lat: 34.56, lon: 69.21, displayCode: null, expression: null },
+  { id: "US-KANSAS-CITY", name: "Kansas City", region: "Missouri (assumed)", country: "US", level: "city", lat: 39.1, lon: -94.58, displayCode: null, expression: null },
+  { id: "US-RALEIGH", name: "Raleigh", region: "North Carolina", country: "US", level: "city", lat: 35.78, lon: -78.64, displayCode: null, expression: null },
+  { id: "GB-LEEDS", name: "Leeds", region: "England", country: "GB", level: "city", lat: 53.8, lon: -1.55, displayCode: null, expression: null },
+  { id: "NP-KATHMANDU", name: "Kathmandu", region: null, country: "NP", level: "city", lat: 27.72, lon: 85.32, displayCode: null, expression: null },
+  { id: "TL-TIMOR-LESTE", name: "Timor-Leste", region: null, country: "TL", level: "country", lat: -8.56, lon: 125.57, displayCode: null, expression: null },
+  { id: "KI-KIRIBATI", name: "Kiribati", region: null, country: "KI", level: "country", lat: 1.33, lon: 172.98, displayCode: null, expression: null },
+] as const;
+
+/** Map slots not yet named in a source the repo holds; filled from the owner's map. */
+export const ATLAS_PENDING_SLOTS = 2;
+export const ATLAS_NODE_TOTAL = 18;
+
+/** Open questions the map must answer before they are coded (D8-26). */
+export const ATLAS_OPEN = [
+  "Two of the 18 nodes are not named in the Atlas text; read them from the map.",
+  "Expression word for every node except Benin City (KA).",
+  "Lagos: marked LA on the earlier map and DO-coloured on the revised one; the origin-triangle chart labels it LA, which clashes with the LA word and Los Angeles.",
+  "Kansas City: Missouri assumed, not stated.",
+] as const;
+
+/** Composition routes (D8-28): three nodes each; Origin is the first test cell. */
+export const ATLAS_ROUTES = [
+  { id: "origin", name: "Origin", nodes: ["NG-BENIN-CITY", "BJ-BENIN", "NG-LAGOS"], explores: "Heritage and identity", edges: ["Heritage", "Exchange", "Innovation"] },
+  { id: "liberation", name: "Liberation", nodes: ["NG-BENIN-CITY", "NG-LAGOS", "US-LOS-ANGELES"], explores: "Cultural transmission" },
+  { id: "machine", name: "Machine", nodes: ["DE-DORTMUND", "NL-ROTTERDAM", "MX-TIJUANA"], explores: "Industrial and electronic sound" },
+  { id: "resonance", name: "Resonance", nodes: ["MA-RABAT", "IR-TEHRAN", "AF-KABUL"], explores: "Modal melody and acoustic resonance" },
+  { id: "rhythm", name: "Rhythm", nodes: ["US-KANSAS-CITY", "US-RALEIGH", "GB-LEEDS"], explores: "Improvisation and rhythmic evolution" },
+  { id: "earth", name: "Earth", nodes: ["NP-KATHMANDU", "TL-TIMOR-LESTE", "KI-KIRIBATI"], explores: "Community, environment and movement" },
+] as const;
+
+/** Origin-triangle research functions (D8-28). */
+export const ATLAS_ORIGIN_FUNCTIONS = {
+  "NG-BENIN-CITY": "Edo language, historical heritage, artistic identity and cultural memory",
+  "BJ-BENIN": "Cross-cultural exchange, distinct Beninese traditions and regional rhythmic research",
+  "NG-LAGOS": "Contemporary African music, production technology, international distribution and creative fusion",
+} as const;
+
+export const ATLAS_MODES = [
+  { mode: "I", name: "Explore", does: "Select a node; see its traditions, movement vocabulary, cultural information and Pure AI compositions." },
+  { mode: "II", name: "Compose", does: "Connect three nodes into a composition brief with Kirtled-validated harmony and Dance8 choreography." },
+  { mode: "III", name: "Perform", does: "Play a composition through the Kirtled surface, human, wireframe or simulated robotic dancers, using validated events only." },
+] as const;
+
+export const ATLAS_DIMENSIONS = [
+  { n: 1, name: "Harmonic", covers: "Pitch, intervals, chords, tuning and resonance" },
+  { n: 2, name: "Temporal", covers: "Tempo, rhythm, meter, phase and syncopation" },
+  { n: 3, name: "Kinetic", covers: "Footwork, joint articulation, balance and momentum" },
+  { n: 4, name: "Geometric", covers: "Angles, rotations, symmetry, trajectories and formations" },
+  { n: 5, name: "Linguistic", covers: "Language, syllables, tonal speech and meaning" },
+  { n: 6, name: "Cultural", covers: "Tradition, history, attribution and community context" },
+  { n: 7, name: "Technological", covers: "Sensors, MIDI, AI, robotics and digital production" },
+  { n: 8, name: "Environmental", covers: "Sound propagation, daylight, energy and environmental signals" },
+] as const;
+
+/** EDO The Legacy opening storyboard (D8-32): reference only, never replaces Siren or Kirtled designs. */
+export const ATLAS_LEGACY_SCENES = [
+  { scene: 1, from: 0, to: 5, title: "The planetary network", shows: "Earth from darkness; nodes light with the rhythm" },
+  { scene: 2, from: 5, to: 10, title: "The origin", shows: "West Africa; Benin City, Benin and Lagos form the first triangle" },
+  { scene: 3, from: 10, to: 15, title: "Atomic reduction", shows: "Connections dissolve into particles that become the three-arm Kirtled instrument" },
+  { scene: 4, from: 15, to: 28, title: "Embodied intelligence", shows: "Siren on Kirtled; validated hand and foot contacts light single triangles" },
+  { scene: 5, from: 28, to: 41, title: "Computational intelligence", shows: "The wireframe dancer shows the geometry and timing of the same performance" },
+  { scene: 6, from: 41, to: 46, title: "Global regeneration", shows: "Validated signals return to the network; IR starts the next cycle" },
+] as const;
