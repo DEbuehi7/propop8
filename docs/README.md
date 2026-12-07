@@ -73,6 +73,7 @@ Status words:
 | [DANCE8_REACTION_LAYER.md](DANCE8_REACTION_LAYER.md) | Dance8 visual reaction layer: Genome Loom, Algorithmic Cypher, Resonance Chamber overlays from Stuttr's feature track | Current (canon D8-25, SPEC) |
 | [DANCE8_SERIES.md](DANCE8_SERIES.md) | The next six music videos: slate, what every film keeps, the virtual facility, album wall packs, the four reference boards, checked against canon | Current (proposal of 13 Nov 2026, not canon) |
 | [DANCE8_OCULAR_DIRECTOR.md](DANCE8_OCULAR_DIRECTOR.md) | The Ocular Director camera grammar (one, three or nine cells on the music), checked against canon and mapped to what Dance8 has | Current (proposal of 15 Nov 2026, not canon) |
+| [../scripts/dance8/kirtled_split/README.md](../scripts/dance8/kirtled_split/README.md) | KIRTLED split screen: a dancer's Kling clips retimed to a song beside a wireframe from her tracked joints, with pad cells lit on contact (offline preview tool) | Current |
 | [dance8/characters/siren/SIREN.md](dance8/characters/siren/SIREN.md) | Siren's locked look: the one reference image and the prompt line for every Siren board and Kling take | Current (locked by the owner, 5 Dec 2026) |
 | [PURE_AI.md](PURE_AI.md) | Pure AI v1: a plain request in, a checked song spec out (manual bridge, three API adapters off by default, spend cap) | Current (v1, 2 Dec 2026) |
 | [pure/ARTIST_QUESTIONS.md](pure/ARTIST_QUESTIONS.md) | Pure AI: the owner's artist decisions (voices, style, ZĀRIYÀ's place, the Sovereigns) | Answered (3 Dec 2026) |

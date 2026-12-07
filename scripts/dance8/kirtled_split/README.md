@@ -1,0 +1,61 @@
+# KIRTLED split screen
+
+Turns one dancer's four Kling clips and a song into a split-screen video: the clips on the left, retimed to the song; on the right, a wireframe dancer drawn from her tracked joints; pad triangles lit only where a foot or hand is planted.
+
+It is an offline preview tool. It renders footage and decides nothing the Dance8 engine owns. Every timing number comes from the stems, and every joint comes from the tracker or from a hand key written in the take file. The render report lists every hand key that was used.
+
+## How it times the dance
+
+- **Joints:** smoothed with a 9-frame Savitzky–Golay filter (`smoothing_frames`), which removes tracker jitter without lagging the movement.
+
+- **Beat:** a constant-tempo grid fitted to the drum stem's onsets. The downbeat comes from kick energy, unless the take file sets `downbeat_phase` (it must say why).
+- **Clips:** played in order and looped, each stretched to `beats_per_clip` beats. Each dip (lowest hip point in a clip) and each rise between dips is pinned to the nearest beat. A pin that would play the clip slower than 0.6× or faster than 1.6× is dropped.
+- **Pauses:** silences of at least `pause_min_s` in the lead-vocal stem slow the dancer to `pause_speed`, easing in and out over 0.12 s.
+- **Ends:** she holds her first frame until the first downbeat and her last frame after the last whole clip.
+
+## Setup (once)
+
+```bash
+python3 -m pip install numpy scipy opencv-python librosa ultralytics
+```
+
+You also need ffmpeg and the pose model `yolo11m-pose.pt` from the ultralytics/assets GitHub release v8.3.0. Check its sha256 is `29b17eaf3a3117cbea906090dbedf9159f7c6a49db58ec8b99ed2dfde1cf6eb2`. Keep it in `~/StuttrLibrary/models/`, not in the repo.
+
+## One dancer, one song
+
+1. **Folder.** Copy `takes/siren-edo-the-legacy.json` into the take folder as `take.json`. Put the clips, the song and a `stems/` folder beside it, named as the take file says. Paths in the take file are relative to it.
+2. **Analyse the song:**
+   ```bash
+   python3 -I scripts/dance8/kirtled_split/kirtled_split.py analyse ~/StuttrLibrary/edo/dance8/kirtled/siren-edo-the-legacy/take.json
+   ```
+   It prints the BPM, the downbeat and the number of vocal pauses.
+3. **Track her joints:**
+   ```bash
+   python3 -I scripts/dance8/kirtled_split/kirtled_split.py track ~/StuttrLibrary/edo/dance8/kirtled/siren-edo-the-legacy/take.json ~/StuttrLibrary/models/yolo11m-pose.pt
+   ```
+4. **Proof the tracking:**
+   ```bash
+   python3 -I scripts/dance8/kirtled_split/kirtled_split.py proof ~/StuttrLibrary/edo/dance8/kirtled/siren-edo-the-legacy/take.json
+   ```
+   Open `work/proof.jpg`. Cyan is her left side, green her right. If a limb is crossed or collapsed, add a `hand_keys` entry: the clip, the frame range to cover, the joints read off the frame (source pixels), and why. Then run `rekey` in place of `track`, which applies the keys without re-tracking.
+5. **Trace the pad's real cells** (once per set):
+   ```bash
+   python3 -I scripts/dance8/kirtled_split/kirtled_split.py cells ~/StuttrLibrary/edo/dance8/kirtled/siren-edo-the-legacy/take.json
+   ```
+   Open `work/cells.jpg`: each coloured patch is one cell between the pad's own lines. The glow fills exactly these cells, so it never spills onto a neighbour.
+6. **Render:**
+   ```bash
+   python3 -I scripts/dance8/kirtled_split/kirtled_split.py render ~/StuttrLibrary/edo/dance8/kirtled/siren-edo-the-legacy/take.json
+   ```
+   Add a start and end time in seconds (for example `0 24`) for a quick test. The finished run writes `work/render_report.json`: how many dips there are, how close they land to the beat, and the hand keys used.
+
+## A new dancer or a new pad
+
+- **Same set and camera:** copy the take file, change the clips, song, stems and hand keys.
+- **New pad or camera:** retrace the pad corners from an empty-pad frame (median of a few frames from each clip). `pad_cells` builds the triangles from the corners.
+
+## Limits
+
+- Four clips of 121 frames at 24 fps (5 s each) and one dancer per clip.
+- The tracker struggles with deep side lunges and crossed limbs. That is what hand keys are for; never hide a wrong joint.
+- Kling decides what the pad and lighting do in the clips. This tool only adds the glow.
