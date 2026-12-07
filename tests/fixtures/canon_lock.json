@@ -1,9 +1,9 @@
 {
-  "version": "1.15.0",
-  "sha256": "bc9de59801af3c19ab9e260171be83dbc34699ba2be74ae327a1141f379f3392",
-  "entries": 218,
+  "version": "1.16.0",
+  "sha256": "f233da7ade78caecd0176c733b39a95a349f33610209cc494d5f8fafa3fcea69",
+  "entries": 225,
   "byStatus": {
-    "LOCKED": 148,
+    "LOCKED": 155,
     "SPEC": 24,
     "PROPOSED": 14,
     "CONCEPT": 9,

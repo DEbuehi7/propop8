@@ -40,8 +40,8 @@ test("canon: every source cites a known study and a page inside it", () => {
 });
 
 test("canon: every study is integrated (at least three entries each)", () => {
-  assert.equal(STUDIES.length, 22, "the twenty studies of 18 Oct, the façade study of 4 Nov (1.7.0) and the context study of 6 Nov (1.8.0)");
-  assert.equal(new Set(STUDIES.map((s) => s.fileKey)).size, 22, "duplicate study file key");
+  assert.equal(STUDIES.length, 23, "the twenty studies of 18 Oct, the façade study of 4 Nov (1.7.0), the context study of 6 Nov (1.8.0) and the Dance8 Atlas proposal of 7 Dec (1.16.0)");
+  assert.equal(new Set(STUDIES.map((s) => s.fileKey)).size, 23, "duplicate study file key");
   for (const s of STUDIES) {
     const n = CANON_REGISTER.filter((e) => e.sources.some((x) => x.study === s.id)).length;
     assert.ok(n >= 3, `${s.id} has only ${n} canon entries`);
