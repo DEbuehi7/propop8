@@ -1,6 +1,6 @@
 # Dance8 Atlas — KIRTLED Global Resonance Network
 
-Locked by the owner on 7 Dec 2026, canon **1.16.0**, entries **D8-26 to D8-32**. Source: the ChatGPT Atlas proposal (study `dance8-atlas`). Data lives in `lib/canon/vocab.ts` (`ATLAS_*`); checks in `lib/dance8/atlas.ts`; tests in `tests/dance8/atlas.test.ts`.
+Locked by the owner on 7 Dec 2026, canon **1.16.0**; registry completed in **1.17.0**, entries **D8-26 to D8-32**. Source: the ChatGPT Atlas proposal (study `dance8-atlas`). Data lives in `lib/canon/vocab.ts` (`ATLAS_*`); checks in `lib/dance8/atlas.ts`; tests in `tests/dance8/atlas.test.ts`.
 
 > From geography to geometry. From geometry to harmony. From harmony to movement. From movement to intelligence.
 
@@ -28,32 +28,37 @@ Locked by the owner on 7 Dec 2026, canon **1.16.0**, entries **D8-26 to D8-32**.
 
 ## The 18 nodes
 
-16 are registered. Points are city centres, or the capital for a country node, to 2 decimal places.
+All 18 are registered. Points are city centres, or the capital for a country node, to 2 decimal places.
 
 | ID | Node | Level | Expression |
 |---|---|---|---|
 | NG-BENIN-CITY | Benin City (EDO) | city | KA |
-| BJ-BENIN | Republic of Benin (BJ) | country | pending |
-| NG-LAGOS | Lagos | city | pending |
-| US-LOS-ANGELES | Los Angeles | city | pending |
-| DE-DORTMUND | Dortmund | city | pending |
-| NL-ROTTERDAM | Rotterdam | city | pending |
-| MX-TIJUANA | Tijuana | city | pending |
-| MA-RABAT | Rabat | city | pending |
-| IR-TEHRAN | Tehran | city | pending |
-| AF-KABUL | Kabul | city | pending |
-| US-KANSAS-CITY | Kansas City | city | pending |
-| US-RALEIGH | Raleigh | city | pending |
-| GB-LEEDS | Leeds | city | pending |
-| NP-KATHMANDU | Kathmandu | city | pending |
-| TL-TIMOR-LESTE | Timor-Leste | country | pending |
-| KI-KIRIBATI | Kiribati | country | pending |
+| BJ-BENIN | Republic of Benin (BJ) | country | LA |
+| NG-LAGOS | Lagos | city | DO |
+| US-LOS-ANGELES | Los Angeles | city | LA |
+| DE-DORTMUND | Dortmund | city | DO |
+| NL-ROTTERDAM | Rotterdam | city | none |
+| MX-TIJUANA | Tijuana | city | TI |
+| MA-RABAT | Rabat | city | RA |
+| IR-TEHRAN | Tehran | city | none |
+| AF-KABUL | Kabul | city | KA |
+| US-KANSAS-CITY | Kansas City | city | KA |
+| US-RALEIGH | Raleigh | city | RA |
+| GB-LEEDS | Leeds | city | none |
+| NP-KATHMANDU | Kathmandu | city | KA |
+| TL-TIMOR-LESTE | Timor-Leste | country | none |
+| KI-KIRIBATI | Kiribati | country | none |
+| CA-EDMONTON | Edmonton | city | none |
+| QA-DOHA | Doha | city | DO |
 
-## Open until the owner's map arrives
+## Open
 
-- Two node slots are not named in the source.
-- The expression word for every node except Benin City.
-- Lagos is LA on the earlier map and DO-coloured on the revised one; the origin chart labels it LA, which clashes with the LA word and Los Angeles.
+- Edmonton, Rotterdam, Leeds, Tehran, Timor-Leste and Kiribati have no expression word: their map codes are not note words.
 - Kansas City: Missouri assumed.
+- Edmonton and Doha are in none of the six routes.
 
-Nothing here is guessed: each gap stays `null` or pending until the owner fills it, with a canon version bump.
+## The map art
+
+The map images are concept art. Where one differs from this registry, the registry wins. Known differences: a sixth "IR" legend entry ("Insight" instead of Reflect), the unused red and green palette, and Lagos drawn east of Benin City (west to east is Republic of Benin, Lagos, Benin City).
+
+Nothing here is guessed: each gap stays empty until the owner fills it, with a canon version bump.

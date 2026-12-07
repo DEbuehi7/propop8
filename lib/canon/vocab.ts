@@ -652,37 +652,38 @@ export type AtlasLevel = "city" | "country";
  * The 18 Atlas nodes (D8-26). Point = city centre, or the capital for a
  * country node, decimal degrees to 2 places. The identifier is geographic;
  * the expression word is a separate association, null until the owner sets
- * it from the canonical map. Two slots wait for the map.
+ * it from the map.
  */
 export const ATLAS_NODES = [
   { id: "NG-BENIN-CITY", name: "Benin City", region: "Edo", country: "NG", level: "city", lat: 6.34, lon: 5.63, displayCode: "EDO", expression: "KA" },
-  { id: "BJ-BENIN", name: "Republic of Benin", region: null, country: "BJ", level: "country", lat: 6.5, lon: 2.63, displayCode: "BJ", expression: null },
-  { id: "NG-LAGOS", name: "Lagos", region: "Lagos", country: "NG", level: "city", lat: 6.52, lon: 3.38, displayCode: null, expression: null },
-  { id: "US-LOS-ANGELES", name: "Los Angeles", region: "California", country: "US", level: "city", lat: 34.05, lon: -118.24, displayCode: null, expression: null },
-  { id: "DE-DORTMUND", name: "Dortmund", region: "North Rhine-Westphalia", country: "DE", level: "city", lat: 51.51, lon: 7.47, displayCode: null, expression: null },
+  { id: "BJ-BENIN", name: "Republic of Benin", region: null, country: "BJ", level: "country", lat: 6.5, lon: 2.63, displayCode: "BJ", expression: "LA" },
+  { id: "NG-LAGOS", name: "Lagos", region: "Lagos", country: "NG", level: "city", lat: 6.52, lon: 3.38, displayCode: null, expression: "DO" },
+  { id: "US-LOS-ANGELES", name: "Los Angeles", region: "California", country: "US", level: "city", lat: 34.05, lon: -118.24, displayCode: null, expression: "LA" },
+  { id: "DE-DORTMUND", name: "Dortmund", region: "North Rhine-Westphalia", country: "DE", level: "city", lat: 51.51, lon: 7.47, displayCode: null, expression: "DO" },
   { id: "NL-ROTTERDAM", name: "Rotterdam", region: "South Holland", country: "NL", level: "city", lat: 51.92, lon: 4.48, displayCode: null, expression: null },
-  { id: "MX-TIJUANA", name: "Tijuana", region: "Baja California", country: "MX", level: "city", lat: 32.51, lon: -117.04, displayCode: null, expression: null },
-  { id: "MA-RABAT", name: "Rabat", region: null, country: "MA", level: "city", lat: 34.02, lon: -6.84, displayCode: null, expression: null },
+  { id: "MX-TIJUANA", name: "Tijuana", region: "Baja California", country: "MX", level: "city", lat: 32.51, lon: -117.04, displayCode: null, expression: "TI" },
+  { id: "MA-RABAT", name: "Rabat", region: null, country: "MA", level: "city", lat: 34.02, lon: -6.84, displayCode: null, expression: "RA" },
   { id: "IR-TEHRAN", name: "Tehran", region: null, country: "IR", level: "city", lat: 35.69, lon: 51.39, displayCode: null, expression: null },
-  { id: "AF-KABUL", name: "Kabul", region: null, country: "AF", level: "city", lat: 34.56, lon: 69.21, displayCode: null, expression: null },
-  { id: "US-KANSAS-CITY", name: "Kansas City", region: "Missouri (assumed)", country: "US", level: "city", lat: 39.1, lon: -94.58, displayCode: null, expression: null },
-  { id: "US-RALEIGH", name: "Raleigh", region: "North Carolina", country: "US", level: "city", lat: 35.78, lon: -78.64, displayCode: null, expression: null },
+  { id: "AF-KABUL", name: "Kabul", region: null, country: "AF", level: "city", lat: 34.56, lon: 69.21, displayCode: null, expression: "KA" },
+  { id: "US-KANSAS-CITY", name: "Kansas City", region: "Missouri (assumed)", country: "US", level: "city", lat: 39.1, lon: -94.58, displayCode: null, expression: "KA" },
+  { id: "US-RALEIGH", name: "Raleigh", region: "North Carolina", country: "US", level: "city", lat: 35.78, lon: -78.64, displayCode: null, expression: "RA" },
   { id: "GB-LEEDS", name: "Leeds", region: "England", country: "GB", level: "city", lat: 53.8, lon: -1.55, displayCode: null, expression: null },
-  { id: "NP-KATHMANDU", name: "Kathmandu", region: null, country: "NP", level: "city", lat: 27.72, lon: 85.32, displayCode: null, expression: null },
+  { id: "NP-KATHMANDU", name: "Kathmandu", region: null, country: "NP", level: "city", lat: 27.72, lon: 85.32, displayCode: null, expression: "KA" },
   { id: "TL-TIMOR-LESTE", name: "Timor-Leste", region: null, country: "TL", level: "country", lat: -8.56, lon: 125.57, displayCode: null, expression: null },
   { id: "KI-KIRIBATI", name: "Kiribati", region: null, country: "KI", level: "country", lat: 1.33, lon: 172.98, displayCode: null, expression: null },
+  { id: "CA-EDMONTON", name: "Edmonton", region: "Alberta", country: "CA", level: "city", lat: 53.55, lon: -113.49, displayCode: null, expression: null },
+  { id: "QA-DOHA", name: "Doha", region: null, country: "QA", level: "city", lat: 25.29, lon: 51.53, displayCode: null, expression: "DO" },
 ] as const;
 
-/** Map slots not yet named in a source the repo holds; filled from the owner's map. */
-export const ATLAS_PENDING_SLOTS = 2;
+/** All 18 slots are named from the owner's map (7 Dec 2026). */
+export const ATLAS_PENDING_SLOTS = 0;
 export const ATLAS_NODE_TOTAL = 18;
 
-/** Open questions the map must answer before they are coded (D8-26). */
+/** Open questions, recorded rather than guessed (D8-26). */
 export const ATLAS_OPEN = [
-  "Two of the 18 nodes are not named in the Atlas text; read them from the map.",
-  "Expression word for every node except Benin City (KA).",
-  "Lagos: marked LA on the earlier map and DO-coloured on the revised one; the origin-triangle chart labels it LA, which clashes with the LA word and Los Angeles.",
+  "Edmonton, Rotterdam, Leeds, Tehran, Timor-Leste and Kiribati have no expression word: their map codes are not note words.",
   "Kansas City: Missouri assumed, not stated.",
+  "Edmonton and Doha are in none of the six routes.",
 ] as const;
 
 /** Composition routes (D8-28): three nodes each; Origin is the first test cell. */

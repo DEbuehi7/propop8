@@ -76,7 +76,7 @@ Status words:
 | [../scripts/dance8/kirtled_split/README.md](../scripts/dance8/kirtled_split/README.md) | KIRTLED split screen: a dancer's Kling clips retimed to a song beside a wireframe from her tracked joints, with pad cells lit on contact (offline preview tool) | Current |
 | [dance8/characters/siren/SIREN.md](dance8/characters/siren/SIREN.md) | Siren's locked look: the one reference image and the prompt line for every Siren board and Kling take | Current (locked by the owner, 5 Dec 2026) |
 | [dance8/STUDIO.md](dance8/STUDIO.md) | Dance8 studio: the local-only page for songs, clips (approve/retire), renders and KIRTLED previews | Current |
-| [dance8/ATLAS.md](dance8/ATLAS.md) | Dance8 Atlas (KIRTLED Global Resonance Network): the locked node registry, five expressions plus IR, routes, modes and open questions (canon D8-26 to D8-32) | Current (locked, 1.16.0) |
+| [dance8/ATLAS.md](dance8/ATLAS.md) | Dance8 Atlas (KIRTLED Global Resonance Network): the locked node registry, five expressions plus IR, routes, modes and open questions (canon D8-26 to D8-32) | Current (locked, 1.17.0) |
 | [handoff/CLAUDE_NEXT_SESSION.md](handoff/CLAUDE_NEXT_SESSION.md) | Handoff prompt to start the next Claude session up to date | Current (7 Dec 2026) |
 | [handoff/CHATGPT_UPDATE.md](handoff/CHATGPT_UPDATE.md) | Update prompt for ChatGPT: Atlas decisions and current facts | Current (7 Dec 2026) |
 | [handoff/GEMINI_UPDATE.md](handoff/GEMINI_UPDATE.md) | Update prompt for Gemini: Atlas, Siren video rules, research rules | Current (7 Dec 2026) |
