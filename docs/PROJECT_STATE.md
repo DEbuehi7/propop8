@@ -44,6 +44,8 @@ Every `export const …VERSION… = "…"` in `lib/`.
 | `/about` | public |
 | `/admin/b5r/facade` | admin login |
 | `/admin/b5r` | admin login |
+| `/admin/dance8/[song]` | admin login |
+| `/admin/dance8` | admin login |
 | `/admin/intakes` | admin login |
 | `/admin/let/eon` | admin login |
 | `/admin/let/lumen` | admin login |
@@ -93,6 +95,7 @@ Denied by default: a route is public only if `tests/routeAuth.test.ts` lists it,
 | `/api/admin/pending-intakes` | admin session |
 | `/api/admin/reports/retry` | admin session |
 | `/api/admin/reviews` | admin session |
+| `/api/dance8/media` | admin session |
 | `/api/health` | public by decision |
 | `/api/late8/audiobook` | public by decision |
 | `/api/plate8/state8/monitoring` | admin session |
