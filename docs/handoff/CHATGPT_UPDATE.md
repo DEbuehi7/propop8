@@ -10,8 +10,8 @@ Update your working knowledge of my AIM system. This replaces anything older tha
 1. **Expressions:** KA, RA, LA, TI and DO keep their locked Kirtled move roles (KA SPIN, RA ROLL, LA FLIP, TI JUMP, DO STOMP) and their wordmark colours: KA, RA and LA magenta, TI gold, DO teal. Atlas adds meanings only: KA Initiate (courage, knowledge, connection), RA Adapt (resilience, reach, renewal), LA Express (light, life, liberation), TI Transition (time, transition, transformation), DO Resolve (dominion, discovery, divinity). Do **not** use the red/green/yellow/blue/orange palette you proposed.
 2. **IR:** reflect, integrate, regenerate. The recursive intelligence layer, violet, never a sixth note, move or pitch. Slogan: "Five Notes. One World. Infinite Intelligence." DASH (FREEZE) has no Atlas meaning.
 3. **Registry over art:** a node's geographic ID, level (city, or country plotted at its capital), coordinates and expression word are separate fields. The map art is the visual concept; the registry is the truth.
-4. **Nodes:** all 18 registered. KA: Benin City, Kansas City, Kabul, Kathmandu. RA: Rabat, Raleigh. LA: Republic of Benin, Los Angeles. TI: Tijuana. DO: Lagos, Dortmund, Doha. No word: Edmonton, Rotterdam, Leeds, Tehran, Timor-Leste, Kiribati.
-   - **Still open:** Kansas City's state (Missouri assumed); Edmonton and Doha are in no route.
+4. **Nodes:** all 18 registered. KA: Benin City, Kansas City (Kansas), Kabul, Kathmandu. RA: Rabat, Raleigh. LA: Republic of Benin, Los Angeles. TI: Tijuana. DO: Lagos, Dortmund, Doha. No word: Edmonton, Rotterdam, Leeds, Tehran, Timor-Leste, Kiribati.
+   - **Still open:** Edmonton and Doha are in no route.
 5. **Routes:** three nodes each. Origin = Benin City → Republic of Benin → Lagos (Heritage, Exchange, Innovation), the first test cell. Then Liberation, Machine, Resonance, Rhythm, Earth as you proposed.
 6. **Modes and build order:**
    - Three modes: Explore, Compose, Perform. Perform uses only events the existing Kirtled and Dance8 validators passed.

@@ -1,13 +1,13 @@
 {
-  "version": "1.17.0",
-  "sha256": "71da8988255f3b3c0a766c301157e1b3d8ddfd823000360e10dfd29db33f8a37",
-  "entries": 225,
+  "version": "1.18.0",
+  "sha256": "5a9083fd126baf538a9907b57f70fc6ea3e1cf9b875baca341baa58cb3cdb70f",
+  "entries": 229,
   "byStatus": {
     "LOCKED": 155,
     "SPEC": 24,
-    "PROPOSED": 14,
-    "CONCEPT": 9,
-    "OPEN": 8,
-    "RESEARCH": 15
+    "PROPOSED": 15,
+    "CONCEPT": 10,
+    "OPEN": 9,
+    "RESEARCH": 16
   }
 }

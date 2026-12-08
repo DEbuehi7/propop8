@@ -42,7 +42,7 @@ All 18 are registered. Points are city centres, or the capital for a country nod
 | MA-RABAT | Rabat | city | RA |
 | IR-TEHRAN | Tehran | city | none |
 | AF-KABUL | Kabul | city | KA |
-| US-KANSAS-CITY | Kansas City | city | KA |
+| US-KANSAS-CITY | Kansas City, Kansas | city | KA |
 | US-RALEIGH | Raleigh | city | RA |
 | GB-LEEDS | Leeds | city | none |
 | NP-KATHMANDU | Kathmandu | city | KA |
@@ -54,7 +54,6 @@ All 18 are registered. Points are city centres, or the capital for a country nod
 ## Open
 
 - Edmonton, Rotterdam, Leeds, Tehran, Timor-Leste and Kiribati have no expression word: their map codes are not note words.
-- Kansas City: Missouri assumed.
 - Edmonton and Doha are in none of the six routes.
 
 ## The map art

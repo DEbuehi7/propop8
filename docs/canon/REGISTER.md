@@ -1,8 +1,8 @@
-# AIM canon register (v1.17.0)
+# AIM canon register (v1.18.0)
 
 Generated from `lib/canon/` by `npx tsx scripts/canon/report.ts`. Do not edit by hand; edit the register and regenerate.
 
-225 entries from 23 studies: CONFLICT 0 · OPEN 8 · LOCKED 155 · SPEC 24 · PROPOSED 14 · RESEARCH 15 · CONCEPT 9.
+229 entries from 24 studies: CONFLICT 0 · OPEN 9 · LOCKED 155 · SPEC 24 · PROPOSED 15 · RESEARCH 16 · CONCEPT 10.
 
 ## Coverage by study
 
@@ -30,6 +30,7 @@ Generated from `lib/canon/` by `npx tsx scripts/canon/report.ts`. Do not edit by
 | Kirtled and Dance8 Spatial Music Integration (`kirtled`) | fece7f38 | 6 | D8-06, D8-07, D8-08, D8-09, D8-10, D8-16, D8-17, D8-18, D8-20, D8-21, D8-22, D8-23, D8-24, D8-25 |
 | AIM-B5R Façade Intelligence System Complete Study v1.0 (`facade-fis`) | 6837f7a2 | 13 | GOV-31, B5R-38, B5R-39, B5R-40, B5R-41, B5R-42, B5R-43, B5R-44, B5R-45, B5R-55 |
 | Dance8 Atlas: KIRTLED Global Resonance Network (ChatGPT proposal, 12 sections) (`dance8-atlas`) | d217d261 | 12 | D8-26, D8-27, D8-28, D8-29, D8-30, D8-31, D8-32 |
+| KIRTLED Cybernetic Player: Deep Engineering, Market, Safety, Cost, and Production Study (`kirtled-player`) | 7a60516d | 20 | D8-33, D8-34, D8-35, D8-36 |
 | AIM-B5R Context & Dignity Engine: Locational Intelligence, Sensitive Design & Measurable Outcomes (Design Strategy v1.0) (`context-dignity`) | 75bf0861 | 15 | GOV-29, GOV-30, GOV-31, B5R-46, B5R-47, B5R-48, B5R-49, B5R-50, B5R-51, B5R-52, B5R-53, B5R-54 |
 
 ## OPEN
@@ -39,6 +40,7 @@ Generated from `lib/canon/` by `npx tsx scripts/canon/report.ts`. Do not edit by
 | P8O-08 | PROPOPS8 | Recert per-packet price, set from the measured time saving against the manual baseline. | n/a |  | propops8-reliability p9 |
 | P8O-09 | PROPOPS8 | Exact content brief for the Lumen, Eon and Transect L.E.T. node pages. | n/a |  | propops8-reliability p9 |
 | B5R-31 | AIM_B5R | Owner decisions: the PropOps8 revenue threshold that funds B5R compute and storage; authorized data sources for the pilot; binding underwriting fields, scenario tests and go/no-go thresholds; production thresholds that trigger Phase 5 expansion. | n/a |  | system-architecture p10; propops8-reliability p9 |
+| D8-34 | DANCE8 | Pad interface of a physical Kirtled instrument: what one triangle triggers, its dimensions and positions, trigger force and travel, safe impact speed, electrical interface, simultaneous contacts, and whether the surface carries a person. No actuator is chosen before these are set. | n/a | docs/dance8/CYBERNETIC_PLAYER.md | kirtled-player p2; kirtled-player p16; kirtled-player p17 |
 | STU-04 | STUTTR | Where Stuttr assets are stored, and the track-by-track rights and provenance chain. | n/a |  | propops8-reliability p9 |
 | PL8-07 | PLATE8 | Whether Plate8 stays admin-only or gets a public route. | n/a |  | propops8-reliability p9 |
 | VIS-03 | VISUAL | Amber (maintenance) and green (verified/complete) have no canonical hex value yet. | n/a |  | propops8-reliability p6; system-architecture p9 |
@@ -243,6 +245,7 @@ Generated from `lib/canon/` by `npx tsx scripts/canon/report.ts`. Do not edit by
 | LET-05 | LET | L.E.T./short-stay operating loop feeding AIM-B5R recalibration, with guest UI separate from PropOps8 operations, no guest surveillance, minimum data, offline check-in fallback and human vendor escalation. Poster metrics are simulated. | n/a |  | let-homes-threads p7 |
 | LET-06 | LET | Smallest useful node kits: Eon and Lumen get one 43-55 in screen, a wall tablet, a local hub, site sensors and offline control; Transect uses laptop, phone, tablet, portable power and modular cameras. | n/a |  | fast-slow-portfolio p7 |
 | D8-04 | DANCE8 | 1D-8D tiers (pulse, pattern, space, time, branching narrative, multisensory coupling, semantics, adaptive orchestration) as an interface taxonomy, not physical dimensions. | n/a | lib/canon/vocab.ts#DANCE8_TIERS | chronolayer p11; let-homes-threads p9 |
+| D8-33 | DANCE8 | A physical Kirtled player is built instrument first: a stationary core with one contact actuator for each of the 24 triangles, driven by a validated, precompiled event file on a local clock, with an independent hardware stop. The body, shell and Dance8 motion are a separate layer outside the music and safety loop. Only a sensor or trusted pad event certifies a contact. It is proved one pad, then one arm, then all 24. | not_built | docs/dance8/CYBERNETIC_PLAYER.md | kirtled-player p1; kirtled-player p2; kirtled-player p6; kirtled-player p18 |
 | D8-15 | DANCE8 | BeatLens music-video UI (audio segments, pattern library, performers, camera and stage controls, budget-aware export) with an editable style recipe: pattern family, layer, location, performer count, intensity, camera grammar, lighting, palette, timing, aspect ratio, quality. | n/a |  | chronolayer p12; chronolayer p15 |
 | STU-03 | STUTTR | Store WAV stems, align time zero, annotate BPM, tempo changes and cue points; separate musical source assets from show-control commands. | unchecked |  | suno-stems p4 |
 | ST8-01 | STATE8 | State8 STUTTR Spies audiobook information architecture: missions and episodes, characters and voices, locations and vehicles, sound cues and decision traces, timeline and evidence clips. Fictional labels are never operational records. *Owner 2026-11-01: the audiobook lives wherever costs least. The owner chose the recommendation on 2026-11-02: it plays on Late8, with its audio in Cloudflare R2 (PL8-09). These categories stay the proposed information architecture.* | n/a | lib/canon/vocab.ts#STATE8_STUTTR_CATEGORIES | chronolayer p10 |
@@ -271,6 +274,7 @@ Generated from `lib/canon/` by `npx tsx scripts/canon/report.ts`. Do not edit by
 | ROB-07 | ROBOTICS | Adopt the 37-test readiness suite after code review; the original six tests passed with nine of twelve safety prerequisites deleted. Neither certifies physical stopping. | n/a |  | five-market-vault p13 |
 | MOB-01 | MOBILITY | AIM-T3 BloomWing direction: single occupant, low-speed private-site rover with two lifting wings, eight separated rotors, a roof-docked scout and three battery modules. It is not a validated aircraft. | n/a |  | bloomwing p2; bloomwing p14 |
 | MOB-06 | MOBILITY | Endurance estimates (45/60/75 kWh giving about 28/37/46 minutes) and phase allowances ($3-10k geometry, $8-25k mechanism, $15-60k site rover and scout) are unvalidated discussion figures, not quotes. | n/a |  | bloomwing p4; bloomwing p12 |
+| D8-35 | DANCE8 | Player trade study, supplier prices, cost tiers, failure modes, acceptance targets and safety standards. Prices and standards are the study's, not checked here; none is a quote, a purchase list or a certification finding. | n/a | docs/dance8/CYBERNETIC_PLAYER.md | kirtled-player p3; kirtled-player p4; kirtled-player p7; kirtled-player p9; kirtled-player p13; kirtled-player p15 |
 | WAR-01 | WARDROBE | Seamless Threads: body-mapped garments, passive first, then modular, then experimental. Garments work with batteries removed and offline; body data needs consent; no medical, self-healing or climate-control claims without tests. | n/a |  | let-homes-threads p8; fast-slow-portfolio p5 |
 
 ## CONCEPT
@@ -284,5 +288,6 @@ Generated from `lib/canon/` by `npx tsx scripts/canon/report.ts`. Do not edit by
 | B5R-36 | AIM_B5R | Mural-fronted adaptive-reuse node: existing mural as a conservation constraint, Stuttr chapters mapped around windows, green street, robot service lane and transit threshold. The building's identity is unverified; the poster label 'Rosslyn Hotel Apartments' is not established. | n/a |  | mural-transit p5; mural-transit p6; mural-transit p10 |
 | B5R-52 | AIM_B5R | Four site archetypes, as concept renders and not site photos: DTLA adaptive reuse (historic commercial fabric, SRO operations, walkable street), Huntington Beach coastal (shaded circulation, durable finishes, corrosion and drainage), Crestline / Lumen Labs mountain (wildfire, evacuation, slope, thermal envelope) and Twentynine Palms / Eon Labs desert (shade, thermal mass, low water, modular panels before kinetics). Each lists P1 to P3 priorities, stop conditions and an outcome hypothesis to verify. No parcel, zoning, hazard, cost or dimension fact comes from them. *The board is AIMV-090 in the visual archive; the façade study's own four-context render is AIMV-096.* | n/a | docs/aim-b5r/visual-archive/image_register.csv | context-dignity p6; context-dignity p7; context-dignity p8; context-dignity p9 |
 | D8-11 | DANCE8 | Eight cybernetic dancers; skate-dance fusion (board-assisted freeze, handplant roll, kickflip sweep, floor carve) as one hybrid choreography; the Tri-Mop as a separate nonhuman three-strand dancer; six sets (EDO Breakyard Plaza, Waterway Halfpipe, Root-Column Forest, Macro Lattice Tunnel, Rooftop Canopy, Night Festival Arena). | n/a |  | triadic-dance8 p10; triadic-dance8 p11; chronolayer p10; let-homes-threads p9 |
+| D8-36 | DANCE8 | Cybernetic dancer boards (museum, music school, residence, performance building, cutaway, exploded assembly, production unit). Their dimensions, masses, battery, noise and rating figures are illustrative art and never specifications (GOV-17). | n/a | docs/dance8/CYBERNETIC_PLAYER.md | kirtled-player p17 |
 | WLD-01 | WORLD | Triadic Planet is fiction: realms SOL, AQUA and UMBRA; Earth's 118 elements; a fictional dry-air mix of N2 76.50%, O2 22.00%, Ar 1.10%, CO2 0.06%, Ne 0.30%, traces 0.04%. | n/a |  | let-homes-threads p5 |
 | WLD-03 | WORLD | TRIA / Zero Seam (an AI act whose fashion changes with climate and music) and the triadic skateboard are concepts, not releases or rideable specifications. | n/a |  | let-homes-threads p9 |

@@ -665,7 +665,7 @@ export const ATLAS_NODES = [
   { id: "MA-RABAT", name: "Rabat", region: null, country: "MA", level: "city", lat: 34.02, lon: -6.84, displayCode: null, expression: "RA" },
   { id: "IR-TEHRAN", name: "Tehran", region: null, country: "IR", level: "city", lat: 35.69, lon: 51.39, displayCode: null, expression: null },
   { id: "AF-KABUL", name: "Kabul", region: null, country: "AF", level: "city", lat: 34.56, lon: 69.21, displayCode: null, expression: "KA" },
-  { id: "US-KANSAS-CITY", name: "Kansas City", region: "Missouri (assumed)", country: "US", level: "city", lat: 39.1, lon: -94.58, displayCode: null, expression: "KA" },
+  { id: "US-KANSAS-CITY", name: "Kansas City", region: "Kansas", country: "US", level: "city", lat: 39.11, lon: -94.63, displayCode: null, expression: "KA" },
   { id: "US-RALEIGH", name: "Raleigh", region: "North Carolina", country: "US", level: "city", lat: 35.78, lon: -78.64, displayCode: null, expression: "RA" },
   { id: "GB-LEEDS", name: "Leeds", region: "England", country: "GB", level: "city", lat: 53.8, lon: -1.55, displayCode: null, expression: null },
   { id: "NP-KATHMANDU", name: "Kathmandu", region: null, country: "NP", level: "city", lat: 27.72, lon: 85.32, displayCode: null, expression: "KA" },
@@ -682,7 +682,6 @@ export const ATLAS_NODE_TOTAL = 18;
 /** Open questions, recorded rather than guessed (D8-26). */
 export const ATLAS_OPEN = [
   "Edmonton, Rotterdam, Leeds, Tehran, Timor-Leste and Kiribati have no expression word: their map codes are not note words.",
-  "Kansas City: Missouri assumed, not stated.",
   "Edmonton and Doha are in none of the six routes.",
 ] as const;
 
