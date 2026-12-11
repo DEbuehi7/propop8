@@ -111,3 +111,67 @@ export function framesPerBeat(bpm: number, fps: number): number {
 export function framesPerBar(bpm: number, fps: number, beatsPerBar: number): number {
   return framesPerBeat(bpm, fps) * beatsPerBar;
 }
+
+// ---------------------------------------------------------------------------
+// Promotion gate (GOV-35): a candidate is judged against the last approved
+// version on the same fixed cases. Hard constraints veto; averages never do.
+// ---------------------------------------------------------------------------
+
+export interface PromotionRun {
+  /** Fixed cases the candidate was replayed against. */
+  casesRun: number;
+  /** Cases where the candidate matches the approved result or has a justified change. */
+  casesPassed: number;
+  /** Hard-constraint failures (compliance, tenant protection, safety, identity, canon). */
+  hardConstraintFailures: string[];
+  /** Versions of model, prompt, dataset, configuration and code commit; all must be recorded. */
+  versions: { model: string; prompt: string; dataset: string; config: string; commit: string };
+}
+
+export type PromotionVerdict = "reject" | "hold_for_human_review" | "ready_to_deploy";
+
+export interface PromotionDecision {
+  verdict: PromotionVerdict;
+  reasons: string[];
+}
+
+/**
+ * Deterministic. Never repairs missing information: a run without recorded
+ * versions or without cases is rejected, a hard-constraint failure rejects, a
+ * case failure rejects, and a clean run still needs human review before it can
+ * be deployed.
+ */
+export function promotionDecision(run: PromotionRun, humanApproved: boolean): PromotionDecision {
+  const reasons: string[] = [];
+  if (run.casesRun <= 0) reasons.push("no cases were replayed");
+  if (run.casesPassed > run.casesRun) reasons.push("passed cases exceed cases run");
+  for (const [k, v] of Object.entries(run.versions)) if (!v) reasons.push(`version not recorded: ${k}`);
+  for (const f of run.hardConstraintFailures) reasons.push(`hard constraint failed: ${f}`);
+  if (run.casesPassed < run.casesRun) reasons.push(`${run.casesRun - run.casesPassed} of ${run.casesRun} cases differ without a justification`);
+  if (reasons.length > 0) return { verdict: "reject", reasons };
+  return humanApproved
+    ? { verdict: "ready_to_deploy", reasons: [] }
+    : { verdict: "hold_for_human_review", reasons: ["a clean run still needs human review (GOV-35)"] };
+}
+
+// ---------------------------------------------------------------------------
+// G.A.T.E.S. expansion check (TRI/GOV canon: Genome, AIM, Triadic, EDO, System).
+// ---------------------------------------------------------------------------
+
+export const GATES_WORDS = ["Genome", "AIM", "Triadic", "EDO", "System"] as const;
+
+/**
+ * Finds every "G.A.T.E.S. = ..." / "G.A.T.E.S.: ..." / "G.A.T.E.S. stands for ..."
+ * in a text and reports each expansion that is not exactly the five canonical
+ * words in order. Text that never expands the acronym passes.
+ */
+export function checkGatesExpansion(text: string): string[] {
+  const issues: string[] = [];
+  const re = /G\.A\.T\.E\.S\.?\s*(?:=|:|stands for|is short for)\s*([^\n.]*)/gi;
+  for (const m of text.matchAll(re)) {
+    const words = m[1].split(/\s*,\s*|\s+and\s+/i).map((w) => w.trim()).filter(Boolean);
+    const ok = words.length === GATES_WORDS.length && words.every((w, i) => w === GATES_WORDS[i]);
+    if (!ok) issues.push(`G.A.T.E.S. expanded as "${m[1].trim()}"; the canonical expansion is ${GATES_WORDS.join(", ")}`);
+  }
+  return issues;
+}

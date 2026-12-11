@@ -1,0 +1,37 @@
+# AI drift and the deterministic boundary (canon 1.19.0)
+
+Made canon by the owner on 11 Dec 2026 from the study "Why AI Drifts, and What
+AlphaZero and Stockfish Can Teach AIM" (study id `ai-drift`, file key
+`1bd6ab45`). Entries **GOV-32 to GOV-37**.
+
+## What is locked
+
+| Entry | Decision |
+|---|---|
+| GOV-32 | Intelligence may find better solutions but may not redefine the problem, the evidence or the rules. AI proposes; the registry, deterministic validation and authorized controllers decide. |
+| GOV-33 | Seven kinds of drift are told apart (`DRIFT_TYPES`). Drift is detected and gated, never declared eliminated. Validated learning keeps the old prediction, new evidence, correction and reason. |
+| GOV-34 | Five protections (`ANTI_DRIFT_PROTECTIONS`): canonical lock, state validation, action constraints, regression testing, continuous calibration. |
+| GOV-35 | Promotion gate (`PROMOTION_STEPS`). A hard-constraint failure rejects a candidate whatever its average. Human review before Deploy. Versions recorded. |
+
+## What is a spec, and what is research
+
+- **GOV-36 (SPEC, not built):** AIM-DIB v0.1, a proposed name for five layers. The first build is the registry plus a regression gate in the existing repo, not a new app. 20 to 30 reviewed cases per mature workflow is a proposed starting target, not a guarantee.
+- **GOV-37 (RESEARCH):** the chess-engine comparison and the hardware discussion. They are analogies and were not re-checked here.
+
+## What is built
+
+- The canon register and its hash lock already are the canonical registry for what they cover (GOV-20).
+- `promotionDecision` in `lib/canon/rules.ts` is the deterministic decision rule of GOV-35: no cases, missing versions, any hard-constraint failure or any unjustified case difference rejects; a clean run still holds for human review. Tests: `tests/canon.test.ts`.
+- `checkGatesExpansion` in `lib/canon/rules.ts` rejects any text that expands G.A.T.E.S. as anything but Genome, AIM, Triadic, EDO, System.
+
+## What is not built
+
+The replay harness and fixtures for any workflow, drift alerts, outcome tracking,
+JSON schemas for the registry, and any link from these rules into a live
+workflow. Nothing was deployed, no migration or vendor was added.
+
+## Unchanged
+
+ROB-04 (robot safety: no cloud-dependent stop, independent local stop) and
+GOV-14 (Claude is a lens, not a control loop). Early Tello flights stay
+supervised with flight-control safety independent of any AI planner.

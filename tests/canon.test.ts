@@ -14,7 +14,7 @@ import { createHash } from "node:crypto";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import {
-  CANON_REGISTER, CANON_VERSION, STUDIES, canonSnapshot, checkGenomeRecord, checkTriadicUnit, framesPerBar,
+  CANON_REGISTER, CANON_VERSION, STUDIES, canonSnapshot, checkGatesExpansion, checkGenomeRecord, checkTriadicUnit, framesPerBar, promotionDecision,
   framesPerBeat, GUILD_NAVIGATION_EXAMPLE, stableStringify, triadicAngles, vocab,
 } from "../lib/canon";
 import { renderRegisterMarkdown } from "../lib/canon/report";
@@ -40,8 +40,8 @@ test("canon: every source cites a known study and a page inside it", () => {
 });
 
 test("canon: every study is integrated (at least three entries each)", () => {
-  assert.equal(STUDIES.length, 24, "the twenty studies of 18 Oct, the façade study of 4 Nov (1.7.0), the context study of 6 Nov (1.8.0) and the Dance8 Atlas proposal of 7 Dec (1.16.0) and the Kirtled player study of 7 Dec (1.18.0)");
-  assert.equal(new Set(STUDIES.map((s) => s.fileKey)).size, 24, "duplicate study file key");
+  assert.equal(STUDIES.length, 25, "the twenty studies of 18 Oct, the façade study of 4 Nov (1.7.0), the context study of 6 Nov (1.8.0) and the Dance8 Atlas proposal of 7 Dec (1.16.0) and the Kirtled player study of 7 Dec (1.18.0) and the AI-drift study of 11 Dec (1.19.0)");
+  assert.equal(new Set(STUDIES.map((s) => s.fileKey)).size, 25, "duplicate study file key");
   for (const s of STUDIES) {
     const n = CANON_REGISTER.filter((e) => e.sources.some((x) => x.study === s.id)).length;
     assert.ok(n >= 3, `${s.id} has only ${n} canon entries`);
@@ -154,6 +154,40 @@ test("canon rules: sync grid (120 BPM at 24 fps = 12 frames per beat, 48 per 4/4
   assert.equal(framesPerBeat(r.bpm, r.fps), 12);
   assert.equal(framesPerBar(r.bpm, r.fps, r.beatsPerBar), 48);
   assert.throws(() => framesPerBeat(0, 24));
+});
+
+test("canon: the AI-drift doctrine (GOV-32 to GOV-37) has its vocabularies", () => {
+  assert.equal(vocab.DRIFT_TYPES.length, 7);
+  assert.equal(vocab.ANTI_DRIFT_PROTECTIONS.length, 5);
+  assert.deepEqual([...vocab.PROMOTION_STEPS], ["Candidate", "Replay", "Compare", "Check hard constraints", "Human review", "Deploy", "Monitor", "Roll back"]);
+  assert.equal(vocab.DIB_LAYERS.length, 5);
+  const byId = new Map(CANON_REGISTER.map((e) => [e.id, e]));
+  for (const id of ["GOV-32", "GOV-33", "GOV-34", "GOV-35"]) assert.equal(byId.get(id)?.status, "LOCKED", id);
+  assert.equal(byId.get("GOV-36")?.status, "SPEC");
+  assert.equal(byId.get("GOV-36")?.impl, "not_built", "AIM-DIB is not built");
+  assert.equal(byId.get("ROB-04")?.status, "LOCKED", "robot safety is unchanged");
+});
+
+test("canon rules: promotion gate (GOV-35) lets a hard constraint veto any average", () => {
+  const versions = { model: "m1", prompt: "p1", dataset: "d1", config: "c1", commit: "abc123" };
+  const clean = { casesRun: 25, casesPassed: 25, hardConstraintFailures: [], versions };
+  assert.equal(promotionDecision(clean, false).verdict, "hold_for_human_review");
+  assert.equal(promotionDecision(clean, true).verdict, "ready_to_deploy");
+  const vetoed = { ...clean, hardConstraintFailures: ["tenant protection regression"] };
+  assert.equal(promotionDecision(vetoed, true).verdict, "reject", "human approval cannot override a failed hard constraint");
+  assert.equal(promotionDecision({ ...clean, casesPassed: 24 }, true).verdict, "reject");
+  assert.equal(promotionDecision({ ...clean, casesRun: 0, casesPassed: 0 }, true).verdict, "reject");
+  assert.equal(promotionDecision({ ...clean, casesPassed: 26 }, true).verdict, "reject");
+  assert.ok(promotionDecision({ ...clean, versions: { ...versions, prompt: "" } }, true).reasons.some((r) => r.includes("prompt")));
+});
+
+test("canon rules: G.A.T.E.S. expansion check accepts the canon and flags anything else", () => {
+  assert.deepEqual(checkGatesExpansion("G.A.T.E.S. = Genome, AIM, Triadic, EDO, System."), []);
+  assert.deepEqual(checkGatesExpansion("G.A.T.E.S. stands for Genome, AIM, Triadic, EDO and System"), []);
+  assert.deepEqual(checkGatesExpansion("No expansion here: G.A.T.E.S. governs the design."), []);
+  assert.equal(checkGatesExpansion("G.A.T.E.S. = Geometry, AIM, Triadic, EDO, System").length, 1);
+  assert.equal(checkGatesExpansion("G.A.T.E.S.: Genome, AIM, Triadic, System, EDO").length, 1);
+  assert.equal(checkGatesExpansion("G.A.T.E.S. = Genome, AIM, Triadic, EDO").length, 1);
 });
 
 test("canon doc: docs/canon/REGISTER.md matches the register", () => {

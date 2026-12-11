@@ -24,6 +24,7 @@ Status words:
 | Document | What it is | Status |
 |---|---|---|
 | [canon/README.md](canon/README.md) | What the canon is, decisions by version, what is still open, change log | Current |
+| [canon/AI_DRIFT.md](canon/AI_DRIFT.md) | AI drift and the deterministic boundary: GOV-32 to GOV-37, what is locked, spec, research and built | Current (canon 1.19.0) |
 | [canon/REGISTER.md](canon/REGISTER.md) | Every canon entry with its sources and where it lives | Generated (canon tests) |
 | [canon/CHATGPT_PROMPT.md](canon/CHATGPT_PROMPT.md) | The brief to paste into ChatGPT for studies and canon updates, with the site-fit check | Current (checked by tests/b5rSite.test.ts) |
 

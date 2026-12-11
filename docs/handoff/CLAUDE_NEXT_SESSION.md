@@ -10,7 +10,7 @@ You're picking up my AIM / PropOps8 / Dance8 work. Before doing anything, clone 
 
 ## Where things stand
 
-**Canon 1.18.0** (check PR #90 is merged). The Kirtled Cybernetic Player study is filed as research (`docs/dance8/CYBERNETIC_PLAYER.md`, D8-33 to D8-36); nothing is built. Latest addition: **Dance8 Atlas** (D8-26 to D8-32, `docs/dance8/ATLAS.md`).
+**Canon 1.19.0** (stacked on PR #90: check #90 is merged first). The AI-drift doctrine is canon (GOV-32 to GOV-37, `docs/canon/AI_DRIFT.md`); the replay harness is not built. Before that, 1.18.0: The Kirtled Cybernetic Player study is filed as research (`docs/dance8/CYBERNETIC_PLAYER.md`, D8-33 to D8-36); nothing is built. Latest addition: **Dance8 Atlas** (D8-26 to D8-32, `docs/dance8/ATLAS.md`).
 - Five Kirtled words gain Atlas meanings (KA Initiate, RA Adapt, LA Express, TI Transition, DO Resolve), keeping their move roles and wordmark colours (RA/LA/KA magenta, TI gold, DO teal). IR (reflect, integrate, regenerate) is the violet recursive layer, never a note.
 - All 18 nodes registered in `ATLAS_NODES`; origin triangle Benin City → Republic of Benin → Lagos. LOD-0 built; LOD-1 (one origin-triangle composition) is next.
 - **Open:** Kansas City is in Kansas; Edmonton and Doha are in no route; six nodes have no expression word.
