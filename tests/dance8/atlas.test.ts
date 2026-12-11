@@ -6,13 +6,19 @@ import { checkProfileEntry, checkRoute, performable, registryIntegrity, usableAs
 
 test("atlas: registry is whole and every route is three registered nodes", () => {
   assert.deepEqual(registryIntegrity(), { ok: true, problems: [] });
-  assert.equal(ATLAS_NODES.length, 16);
+  assert.equal(ATLAS_NODES.length, 18);
   assert.equal(ATLAS_ROUTES.length, 6);
   assert.deepEqual(ATLAS_ROUTES[0].nodes, ["NG-BENIN-CITY", "BJ-BENIN", "NG-LAGOS"]);
 });
 
-test("atlas: only Benin City carries an expression until the map sets the rest", () => {
-  assert.deepEqual(ATLAS_NODES.filter((n) => n.expression).map((n) => [n.id, n.expression]), [["NG-BENIN-CITY", "KA"]]);
+test("atlas: expression words are the ones the owner set from the map", () => {
+  const byWord = (w: string) => ATLAS_NODES.filter((n) => n.expression === w).map((n) => n.name).sort();
+  assert.deepEqual(byWord("KA"), ["Benin City", "Kabul", "Kansas City", "Kathmandu"]);
+  assert.deepEqual(byWord("RA"), ["Rabat", "Raleigh"]);
+  assert.deepEqual(byWord("LA"), ["Los Angeles", "Republic of Benin"]);
+  assert.deepEqual(byWord("TI"), ["Tijuana"]);
+  assert.deepEqual(byWord("DO"), ["Doha", "Dortmund", "Lagos"]);
+  assert.deepEqual(ATLAS_NODES.filter((n) => !n.expression).map((n) => n.name).sort(), ["Edmonton", "Kiribati", "Leeds", "Rotterdam", "Tehran", "Timor-Leste"]);
   assert.equal(ATLAS_NODES.find((n) => n.id === "BJ-BENIN")!.level, "country");
 });
 

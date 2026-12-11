@@ -10,10 +10,10 @@ You're picking up my AIM / PropOps8 / Dance8 work. Before doing anything, clone 
 
 ## Where things stand
 
-**Canon 1.16.0.** Latest addition: **Dance8 Atlas** (D8-26 to D8-32, `docs/dance8/ATLAS.md`).
+**Canon 1.18.0** (check PR #90 is merged). The Kirtled Cybernetic Player study is filed as research (`docs/dance8/CYBERNETIC_PLAYER.md`, D8-33 to D8-36); nothing is built. Latest addition: **Dance8 Atlas** (D8-26 to D8-32, `docs/dance8/ATLAS.md`).
 - Five Kirtled words gain Atlas meanings (KA Initiate, RA Adapt, LA Express, TI Transition, DO Resolve), keeping their move roles and wordmark colours (RA/LA/KA magenta, TI gold, DO teal). IR (reflect, integrate, regenerate) is the violet recursive layer, never a note.
-- 16 of 18 nodes registered in `ATLAS_NODES`; origin triangle Benin City → Republic of Benin → Lagos. LOD-0 built; LOD-1 (one origin-triangle composition) is next.
-- **Open:** I owe you the map image: two unnamed nodes, each node's expression word (only Benin City = KA), the Lagos label clash, Kansas City state.
+- All 18 nodes registered in `ATLAS_NODES`; origin triangle Benin City → Republic of Benin → Lagos. LOD-0 built; LOD-1 (one origin-triangle composition) is next.
+- **Open:** Kansas City is in Kansas; Edmonton and Doha are in no route; six nodes have no expression word.
 
 **Merged recently**
 - #82–83 Pure AI v1 (`npm run pure`). ZĀRIYÀ sings in Stuttr's duo; T.E.H.O. B9 is solo. Artist matrix v2.5 approved. Pure monthly cap is $0; the $1 live test has never been run (my laptop, my keys).
