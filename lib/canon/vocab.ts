@@ -728,3 +728,33 @@ export const ATLAS_LEGACY_SCENES = [
   { scene: 5, from: 28, to: 41, title: "Computational intelligence", shows: "The wireframe dancer shows the geometry and timing of the same performance" },
   { scene: 6, from: 41, to: 46, title: "Global regeneration", shows: "Validated signals return to the network; IR starts the next cycle" },
 ] as const;
+
+/** The seven kinds of drift the canon tells apart (GOV-33). Each has its own remedy. */
+export const DRIFT_TYPES = [
+  { id: "context", what: "Earlier requirements are lost or outranked by newer, conflicting information" },
+  { id: "goal", what: "An agent pursues a proxy objective instead of the real one" },
+  { id: "data", what: "Real-world inputs differ from the data a model was built on" },
+  { id: "concept", what: "The relationship between inputs and outcomes changes" },
+  { id: "version", what: "Software, schemas, prompts or models change without synchronized updates" },
+  { id: "perception", what: "A machine's estimate of its position or surroundings becomes inaccurate" },
+  { id: "output_variability", what: "A generative model answers similar requests inconsistently" },
+] as const;
+
+/** The five protections against uncontrolled drift (GOV-34). */
+export const ANTI_DRIFT_PROTECTIONS = [
+  { id: "canonical_lock", prevents: "AI redefining approved concepts", how: "Version-controlled schemas and specifications" },
+  { id: "state_validation", prevents: "Actions on invalid or incomplete information", how: "Typed state, freshness checks and stated uncertainty" },
+  { id: "action_constraints", prevents: "An unauthorized operation", how: "Rules engine, capability permissions and approval gates" },
+  { id: "regression_testing", prevents: "New changes breaking existing behaviour", how: "Fixed cases plus independent edge cases" },
+  { id: "continuous_calibration", prevents: "Performance degrading unnoticed", how: "Outcome tracking, drift alerts and controlled updates" },
+] as const;
+
+/** Promotion gate order (GOV-35). */
+export const PROMOTION_STEPS = [
+  "Candidate", "Replay", "Compare", "Check hard constraints", "Human review", "Deploy", "Monitor", "Roll back",
+] as const;
+
+/** AIM-DIB v0.1 layers (GOV-36, name proposed), in the order a request passes through them. */
+export const DIB_LAYERS = [
+  "Canonical Registry", "AI Interpretation", "Deterministic Validation", "Execution Gate", "Evidence and Regression Testing",
+] as const;

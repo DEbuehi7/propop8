@@ -17,7 +17,7 @@ status and where it lives in this repo. The full table is
 
 | File | Holds |
 |---|---|
-| `lib/canon/studies.ts` | The 22 studies: id, upload file key, title, dates, page count, the study's own status line |
+| `lib/canon/studies.ts` | The 25 studies: id, upload file key, title, dates, page count, the study's own status line |
 | `lib/canon/register.ts` | 180-plus entries: rules, specs, research, concepts, conflicts and open questions, each with sources |
 | `lib/canon/vocab.ts` | Canonical names and fixed values: EDO genes, families, scales and densities; triadic seed; namespaces; palette and semantic states; evidence axes; build phases; B5R cycle, decision contract and software gates; infrastructure systems; L.E.T. nodes; robot IDs; Plate8 shell; clocks; Kirtled vocabulary |
 | `lib/canon/rules.ts` | The checks the studies asked to be executable: triadic seed test, EDO genome record check, music-to-frame sync grid |
@@ -195,3 +195,4 @@ condition for robotics hardware; EDO-M0 still waits on the H14 approval.
 - 1.16.0, 2026-12-07: Dance8 Atlas made canon by the owner: D8-26 to D8-32 added and locked, study `dance8-atlas` added, `ATLAS_*` vocabulary added, LOD-0 registry built in `lib/dance8/atlas.ts` (see `docs/dance8/ATLAS.md`). The five Kirtled words gain Atlas meanings and keep their move roles and colours (D8-10, D8-18 unchanged); IR is the recursive layer, not a note. No existing rule changed.
 - 1.17.0, 2026-12-07: Atlas registry completed from the owner's map, approved by the owner: Edmonton and Doha added (18 of 18), twelve nodes given expression words (Lagos DO), six left without one; Kansas City set to Kansas; D8-26's note and `ATLAS_OPEN` updated. No rule changed.
 - 1.18.0, 2026-12-07: the Kirtled Cybernetic Player study added as the 24th source: D8-33 (proposed), D8-34 (open), D8-35 (research), D8-36 (concept boards). No LOCKED entry changed; nothing built.
+- 1.19.0, 2026-12-11: the AI-drift study made canon by the owner as the 25th source (`docs/canon/AI_DRIFT.md`): GOV-32 to GOV-35 locked, GOV-36 (AIM-DIB v0.1, proposed name) as SPEC, GOV-37 as research. `DRIFT_TYPES`, `ANTI_DRIFT_PROTECTIONS`, `PROMOTION_STEPS` and `DIB_LAYERS` added to the vocabulary; `promotionDecision` and `checkGatesExpansion` added to the rules. ROB-04 and GOV-14 unchanged; the replay harness is not built.
