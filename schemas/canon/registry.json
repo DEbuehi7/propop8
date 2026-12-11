@@ -1,0 +1,6347 @@
+{
+ "registry": "AIM_CANON",
+ "canon_version": "1.19.0",
+ "count": 235,
+ "records": [
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-01",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Visuals render truth; they never create it. The EDO renderer never decides a financial result, a chart never changes a calculation, and cyan means high confidence only when the state object says so.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 4
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-02",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Five layers with one-way dependencies: Source/Input, Contract + Validation, Deterministic Domain Core, View Model/State, UI + EDO Expression. Software sequence: source, classify, normalize, validate, compute, present, verify, log, calibrate.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 4
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#ARCHITECTURE_LAYERS"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-03",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Every change follows Observe, Classify, Validate, Plan, Mutate, Verify: prove the environment, read the contract, make one bounded change, test that layer, then end to end, then inspect the diff.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 3
+    }
+   ],
+   "where": [
+    "CLAUDE.md"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-04",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "HTTP 200 proves transport, not the business event. Customer-critical writes, sends and persistence are awaited and recorded.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 3
+    }
+   ],
+   "where": [
+    "app/api/plate8/state8/session/route.ts",
+    "lib/sendReport.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-05",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "not_built",
+   "statement": "No data is not failure: when the denominator is zero, a dashboard shows 'Awaiting activity', not a red error.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 3
+    }
+   ],
+   "where": [
+    "app/plate8/monitoring/page.tsx"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-06",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "unchecked",
+   "statement": "Synthetic and debug traffic is recognizable and resettable, so test events never count as adoption.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 3
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-07",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "A syntactically valid UUID is not a valid foreign key: the referenced row must exist and mean the right thing. Unauthenticated writes run as a deliberate system actor from config; a missing STATE8_SYSTEM_USER_ID fails loudly.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 3
+    },
+    {
+     "study": "propops8-reliability",
+     "page": 9
+    }
+   ],
+   "where": [
+    "app/api/plate8/state8/session/route.ts",
+    "migrations/002_seed_state8_system_user.sql"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-08",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "partial",
+   "statement": "No secrets in Git, chat, logs or screenshots. Check variable names and presence only; scan for secrets automatically and rotate credentials.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 7
+    }
+   ],
+   "where": [
+    "tests/secretScan.test.ts",
+    "scripts/security/scanSecrets.ts",
+    "docs/security/README.md",
+    "PR #13 (removed committed .env.local)"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-09",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Default deny and least privilege. Human users, system actors, test fixtures and public sessions are distinct. RLS stays as defence in depth; never disable a security control to make a test pass.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 7
+    }
+   ],
+   "where": [
+    "docs/security/ROLES.md",
+    "tests/routeAuth.test.ts",
+    "tests/securityGuards.test.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-10",
+   "domain": "GOVERNANCE",
+   "status": "SPEC",
+   "impl": "partial",
+   "statement": "Phase 0D Defensibility Gate: secret scanning, credential-rotation confirmation, identity/role model, privacy classes, source/version registry, incident runbook, vendor register and a restore test.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 8
+    },
+    {
+     "study": "propops8-reliability",
+     "page": 10
+    }
+   ],
+   "where": [
+    "docs/security/README.md",
+    "lib/canon/vocab.ts#BUILD_PHASES"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-11",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "not_built",
+   "statement": "Backups are not enough: perform an actual restore test and record the result.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 7
+    }
+   ],
+   "where": [
+    "docs/security/RESTORE_TEST.md"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-12",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Housing and compliance boundary: AI may extract, classify, summarize, flag, simulate and explain; deterministic code calculates, validates, populates and routes; authorized humans close eligibility, adverse housing actions, regulatory submissions and material interpretations. Recert stays a document-preparation workflow.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 7
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-13",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Tenant documents are not sent to AI by default; sensitive workflows run local-first or with minimum network.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 7
+    }
+   ],
+   "where": [
+    "app/tools/recert/engine/RecertEngineClient.tsx"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-14",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Claude is a lens, not a control loop. Scoring, chess calculation, physics, playback timing, dictionaries, controllers, underwriting and compliance checks stay deterministic; Claude explains, explores, creates and compares above validated data.",
+   "sources": [
+    {
+     "study": "plate8-suite",
+     "page": 3
+    },
+    {
+     "study": "design-engine",
+     "page": 2
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-15",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Media and property data never merge. AIM-B5R tenant, property and underwriting records stay isolated from Stuttr, Late8, State8 and Dance8 data; systems share design conventions and reviewed financial allocations only. Revenue activity is not permission to merge.",
+   "sources": [
+    {
+     "study": "system-architecture",
+     "page": 2
+    },
+    {
+     "study": "system-architecture",
+     "page": 3
+    },
+    {
+     "study": "system-architecture",
+     "page": 10
+    },
+    {
+     "study": "fast-slow-portfolio",
+     "page": 11
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-16",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "No current or former employer's data, worksite, residents, network, imagery or branded work is used without written clearance.",
+   "sources": [
+    {
+     "study": "system-architecture",
+     "page": 10
+    },
+    {
+     "study": "five-market-vault",
+     "page": 13
+    },
+    {
+     "study": "design-engine",
+     "page": 7
+    }
+   ],
+   "where": [
+    "docs/aim-dataset/CONTRACT.md#evidence-rules"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-17",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "partial",
+   "statement": "Concept data is never presented as live. Mock values carry MOCK, SYNTHETIC or ILLUSTRATIVE; poster metrics, progress percentages and dashboard values in generated art are never financial or operational data.",
+   "sources": [
+    {
+     "study": "system-architecture",
+     "page": 6
+    },
+    {
+     "study": "plate8-suite",
+     "page": 6
+    },
+    {
+     "study": "design-engine",
+     "page": 7
+    },
+    {
+     "study": "kern-fresno-phase1",
+     "page": 3
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-18",
+   "domain": "GOVERNANCE",
+   "status": "SPEC",
+   "impl": "built",
+   "statement": "A machine-derived PROJECT_STATE artifact reports framework version, branch conventions, migration level, required env var names, major routes, deploy targets and verification status, so agents never act on stale prompt text.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 9
+    }
+   ],
+   "where": [
+    "lib/state/projectState.ts",
+    "docs/PROJECT_STATE.md",
+    "tests/projectState.test.ts"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-19",
+   "domain": "GOVERNANCE",
+   "status": "SPEC",
+   "impl": "partial",
+   "statement": "Repository enforcement: CLAUDE.md stop rules; a preflight that proves repo root, branch, framework, env names, routes and migrations before mutation; verify with route smoke tests, secret checks and build; contract fixtures; visual regression; EDO pattern provenance.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 9
+    },
+    {
+     "study": "propops8-reliability",
+     "page": 10
+    }
+   ],
+   "where": [
+    "scripts/preflight.sh",
+    "package.json#verify",
+    "CLAUDE.md",
+    ".github/workflows/verify.yml"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-20",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Long-lived doctrine lives in canon; changing runtime facts are generated from the repo. Once committed, the repository is the source of truth; chat history preserves intent but never overrides it.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 9
+    },
+    {
+     "study": "design-engine",
+     "page": 12
+    }
+   ],
+   "where": [
+    "lib/canon/"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-21",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Cultural provenance: Edo/Benin sources are attributed (Likam Kyanzaire, 'Edo City-State & Fractal Design', The Metropole, 2023). AIM owns its authored grammar, code, parameter taxonomy, seeds, datasets and outputs, never Edo cultural principles themselves.",
+   "sources": [
+    {
+     "study": "edo-surface",
+     "page": 12
+    },
+    {
+     "study": "edo-surface",
+     "page": 13
+    },
+    {
+     "study": "triadic-pavilion",
+     "page": 5
+    },
+    {
+     "study": "propops8-reliability",
+     "page": 8
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-22",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Evidence outranks spectacle. The expressive image is the hypothesis; plans, sections, elevations, details, dimensions and source records are the control layer.",
+   "sources": [
+    {
+     "study": "chronolayer",
+     "page": 2
+    },
+    {
+     "study": "chronolayer",
+     "page": 3
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-23",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Generate imagery, not authoritative labels. Titles, dates, metrics, citations, phase tags and warnings are a separate editable vector layer with human approval.",
+   "sources": [
+    {
+     "study": "chronolayer",
+     "page": 8
+    },
+    {
+     "study": "chronolayer",
+     "page": 13
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-24",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Autonomy stays bounded: contracts, escrow, high-capital actions, compliance sign-offs and unresolved agent conflicts remain manual. Prove the first property decision before optimizing for 99% autonomy.",
+   "sources": [
+    {
+     "study": "system-architecture",
+     "page": 5
+    },
+    {
+     "study": "system-architecture",
+     "page": 10
+    },
+    {
+     "study": "system-architecture",
+     "page": 11
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-25",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Keep a vendor and subprocessor register covering Supabase, Stripe, Tally, Resend, hosting/CDN providers and AI services.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 7
+    }
+   ],
+   "where": [
+    "docs/security/VENDORS.md",
+    "lib/canon/vocab.ts#VENDOR_REGISTER_SEED"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-26",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Life safety, egress, essential signage and building controls never depend on media, cloud AI or a performance track. Buildings keep working when screens, network or models fail.",
+   "sources": [
+    {
+     "study": "suno-stems",
+     "page": 4
+    },
+    {
+     "study": "design-engine",
+     "page": 5
+    },
+    {
+     "study": "ca-infrastructure",
+     "page": 9
+    },
+    {
+     "study": "sears-la",
+     "page": 10
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-27",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Sensors before cameras. No routine in-unit surveillance; any imaging is narrow, disclosed and minimally retained. Phone-building pairing is optional, revocable and purpose-limited.",
+   "sources": [
+    {
+     "study": "design-engine",
+     "page": 5
+    },
+    {
+     "study": "chronolayer",
+     "page": 6
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-28",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "partial",
+   "statement": "A published retention promise is enforced by code, not by intention: uploaded source files are deleted 30 days after upload and immediately on a refund, and the purge window must equal the window the privacy policy states.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 7
+    }
+   ],
+   "where": [
+    "lib/security/retention.ts",
+    "scripts/security/purgeUploads.ts",
+    "tests/retention.test.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-29",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "AIM-B5R evaluates buildings, services and measured outcomes, never people. Protected characteristics and their proxies are never used in eligibility, tenant scores or ad delivery. Nothing infers race from faces or names, or stress, trauma, identity, sexuality or immigration status; there are no live views into occupied units and no covert cross-property resident scores. Resident feedback is voluntary, minimal and aggregated. Introducing protected-characteristic inference stops the project.",
+   "sources": [
+    {
+     "study": "context-dignity",
+     "page": 2
+    },
+    {
+     "study": "context-dignity",
+     "page": 10
+    },
+    {
+     "study": "context-dignity",
+     "page": 11
+    },
+    {
+     "study": "context-dignity",
+     "page": 14
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-30",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "A site program is checked against its lot before it goes into any study, spec or budget: lot area from measured dimensions or the parcel record, with the acre conversion shown (43,560 sq ft per acre); maximum coverage, setbacks, homes allowed, height and parking from a written zoning source. A program that does not fit is reported as not fitting and is never drawn or budgeted as the plan. A rule not yet known stays unknown; an area read off a poster or render is never a measurement.",
+   "sources": [
+    {
+     "study": "sears-la",
+     "page": 13
+    },
+    {
+     "study": "sears-la",
+     "page": 14
+    },
+    {
+     "study": "context-dignity",
+     "page": 14
+    }
+   ],
+   "where": [
+    "lib/b5r/site/envelope.ts",
+    "tests/b5rSite.test.ts",
+    "docs/canon/CHATGPT_PROMPT.md"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-31",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Design continuity: every AIM-B5R design proposal answers each canon rule that applies to its scope as included, modified, deferred (with what it waits for), excluded or unresolved, each with a reason. No undocumented omissions, no silent substitutions between versions, no performance or cost claim without its proof tag and source, and no irreversible design decision without evidence and a named approval. A project approval records a decision and never changes canon. The check is deterministic (GOV-14); EXECUTE means the next design stage, never construction or publication.",
+   "sources": [
+    {
+     "study": "facade-fis",
+     "page": 9
+    },
+    {
+     "study": "facade-fis",
+     "page": 12
+    },
+    {
+     "study": "context-dignity",
+     "page": 11
+    },
+    {
+     "study": "propops8-reliability",
+     "page": 3
+    }
+   ],
+   "where": [
+    "lib/b5r/continuity/check.ts",
+    "lib/b5r/continuity/map.ts",
+    "tests/b5rContinuity.test.ts",
+    "docs/aim-b5r/DESIGN_CONTINUITY.md"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-32",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "partial",
+   "statement": "Constitution rule: intelligence may discover better solutions but may not redefine the problem, the evidence or the rules that govern its actions. AI proposes; the canonical registry, deterministic validation and authorized controllers decide whether anything runs. Approved definitions live in version-controlled files and never in a model's recall, and they change only with the owner's approval and a version bump (GOV-20). Built so far: the canon register and its hash lock; the wider boundary is GOV-36.",
+   "sources": [
+    {
+     "study": "ai-drift",
+     "page": 5
+    },
+    {
+     "study": "ai-drift",
+     "page": 9
+    },
+    {
+     "study": "ai-drift",
+     "page": 10
+    }
+   ],
+   "where": [
+    "lib/canon/",
+    "tests/canon.test.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-33",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Seven kinds of drift are told apart because each has its own remedy: context, goal, data, concept, version, perception and output variability. Drift is detected, bounded and gated, never declared eliminated. An ordinary conversation does not retrain a model, so apparent drift is traced to context, retrieval, instructions, sources or sampling first. Validated learning is allowed: when evidence shows an estimate was wrong, the old prediction, the new evidence, the correction and the reason are all kept.",
+   "sources": [
+    {
+     "study": "ai-drift",
+     "page": 1
+    },
+    {
+     "study": "ai-drift",
+     "page": 9
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#DRIFT_TYPES"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-34",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "partial",
+   "statement": "Five protections against uncontrolled drift: canonical lock (version-controlled definitions), state validation (typed state, freshness, stated uncertainty), action constraints (rules, capability permissions, approval gates), regression testing (fixed cases plus independent edge cases) and continuous calibration (outcome tracking, drift alerts, controlled updates). The first is built; the rest are built workflow by workflow.",
+   "sources": [
+    {
+     "study": "ai-drift",
+     "page": 5
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#ANTI_DRIFT_PROTECTIONS",
+    "lib/state/projectState.ts",
+    "tests/canon.test.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-35",
+   "domain": "GOVERNANCE",
+   "status": "LOCKED",
+   "impl": "partial",
+   "statement": "Promotion gate: Candidate, Replay, Compare, Check hard constraints, Human review, Deploy, Monitor, Roll back. A candidate runs against the same fixed cases as the last approved version. Any hard-constraint failure (compliance, tenant protection, safety, identity, canon) rejects it however much the average improves, and no candidate reaches Deploy without human review. Model, prompt, dataset, configuration, test-result and code-commit versions are recorded with every run. The decision rule is built; the replay harness is not.",
+   "sources": [
+    {
+     "study": "ai-drift",
+     "page": 3
+    },
+    {
+     "study": "ai-drift",
+     "page": 8
+    }
+   ],
+   "where": [
+    "lib/canon/rules.ts#promotionDecision",
+    "lib/canon/vocab.ts#PROMOTION_STEPS",
+    "tests/canon.test.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-36",
+   "domain": "GOVERNANCE",
+   "status": "SPEC",
+   "impl": "not_built",
+   "statement": "AIM-DIB v0.1 (the name is proposed): Canonical Registry, AI Interpretation, Deterministic Validation, Execution Gate, then Evidence and Regression Testing. The first build is the registry plus a regression gate inside the existing repository, tests and database as version-controlled configuration, JSON schemas and tests, with no new app. Start with 20 to 30 reviewed cases per mature workflow, including cases where the system must refuse, defer or escalate; that count is a proposed starting target, not a statistical guarantee. Robot safety stays ROB-04; early Tello flights stay supervised with flight-control safety independent of any AI planner.",
+   "sources": [
+    {
+     "study": "ai-drift",
+     "page": 5
+    },
+    {
+     "study": "ai-drift",
+     "page": 7
+    },
+    {
+     "study": "ai-drift",
+     "page": 8
+    },
+    {
+     "study": "ai-drift",
+     "page": 10
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "GOV-37",
+   "domain": "GOVERNANCE",
+   "status": "RESEARCH",
+   "impl": "n/a",
+   "statement": "Chess engines are an analogy, not a template: their rules sit outside the learned part, their state is complete, their objective is measurable and their changes are tested statistically before acceptance (the Fishtest idea). A building is incompletely observed with many objectives, so AIM borrows the separation of rules, intelligence, search, execution and verification and not the learning setup. Faster hardware makes a flawed model fail faster; software architecture comes first, then measurement, then any hardware decision. The study's descriptions of AlphaZero, Stockfish and processors are not re-checked here.",
+   "sources": [
+    {
+     "study": "ai-drift",
+     "page": 2
+    },
+    {
+     "study": "ai-drift",
+     "page": 3
+    },
+    {
+     "study": "ai-drift",
+     "page": 4
+    },
+    {
+     "study": "ai-drift",
+     "page": 6
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "P8O-01",
+   "domain": "PROPOPS8",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Revenue and compliance paths ship first; the visual kernel comes after reliability; entertainment and experimental surfaces come after deterministic engines and product gates are proven. Functionally boring infrastructure, simplified interface, intelligent expression.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 2
+    },
+    {
+     "study": "propops8-reliability",
+     "page": 8
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "P8O-02",
+   "domain": "PROPOPS8",
+   "status": "SPEC",
+   "impl": "partial",
+   "statement": "Build sequence 0A Housekeeping, 0D Defensibility, 1 Revenue path, 2 Recert, 3 Visual kernel + admin, 4 Plate8/Dance8, 5 AIM-B5R gate. Each phase passes its gate before the next.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 8
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#BUILD_PHASES"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "P8O-03",
+   "domain": "PROPOPS8",
+   "status": "SPEC",
+   "impl": "not_built",
+   "statement": "EDO visual kernel: a tiny deterministic, seeded SVG/CSS renderer with typed genome metadata, three families (Guild Mesh, Uzama Network, Earthwork Boundary), semantic state tokens and one PatternSurface component. WebGL waits until a use case proves it.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 5
+    },
+    {
+     "study": "propops8-reliability",
+     "page": 10
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#EDO_KERNEL_FIRST_FAMILIES"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "P8O-04",
+   "domain": "PROPOPS8",
+   "status": "SPEC",
+   "impl": "not_built",
+   "statement": "The first EDO refactor is the Phase 2C monitoring page: quiet numbers, cyan for Supabase-first success, amber for meaningful fallback, magenta for real errors, a faint Guild Mesh field only around the read-distribution region.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 6
+    }
+   ],
+   "where": [
+    "app/plate8/monitoring/page.tsx"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "P8O-05",
+   "domain": "PROPOPS8",
+   "status": "PROPOSED",
+   "impl": "not_built",
+   "statement": "Add a Robot-Ready Building section to the Audit Engine (door clearances, travel paths, elevators, connectivity, power, docks; sourced cost only; reviewer), exported as a machine-readable record for AIM-B5R.",
+   "sources": [
+    {
+     "study": "robotic-ecology",
+     "page": 7
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "P8O-06",
+   "domain": "PROPOPS8",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "The Plate8 entertainment lane (State8, Mate8, Skate8, Plate8, Slate8, Late8) never inherits compliance privileges.",
+   "sources": [
+    {
+     "study": "fast-slow-portfolio",
+     "page": 9
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "P8O-07",
+   "domain": "PROPOPS8",
+   "status": "CONCEPT",
+   "impl": "n/a",
+   "statement": "The illustrative steady-month service model ($14,750 gross: audits at $600, recert help at $160, templates at $45, retainers at $350) is hypothetical, not sales or pricing.",
+   "sources": [
+    {
+     "study": "fast-slow-portfolio",
+     "page": 9
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "P8O-08",
+   "domain": "PROPOPS8",
+   "status": "OPEN",
+   "impl": "n/a",
+   "statement": "Recert per-packet price, set from the measured time saving against the manual baseline.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 9
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "P8O-09",
+   "domain": "PROPOPS8",
+   "status": "OPEN",
+   "impl": "n/a",
+   "statement": "Exact content brief for the Lumen, Eon and Transect L.E.T. node pages.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 9
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-01",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Investment cycle: Assess, Instrument, Model, Buy, Rehab, Rent, Recalibrate, Refinance, Repeat. The first three happen before acquisition; Recalibrate returns actual costs, durations, lease-up and NOI to future underwriting.",
+   "sources": [
+    {
+     "study": "chronolayer",
+     "page": 5
+    },
+    {
+     "study": "five-market-vault",
+     "page": 8
+    },
+    {
+     "study": "sears-la",
+     "page": 13
+    },
+    {
+     "study": "fast-slow-portfolio",
+     "page": 10
+    }
+   ],
+   "where": [
+    "docs/aim-b5r/RESEARCH.md",
+    "lib/canon/vocab.ts#B5R_LIFECYCLE"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-02",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "partial",
+   "statement": "Every buy decision states: buy/conditional/no-buy, maximum price, intervention, P10/P50/P90 all-in basis, exposure duration, stabilized NOI range, DSCR, refinance probability and amount, unrecovered equity, a mandatory no-refinance downside, top risks and the next highest-value diligence.",
+   "sources": [
+    {
+     "study": "kern-fresno-phase1",
+     "page": 1
+    },
+    {
+     "study": "kern-fresno-phase1",
+     "page": 2
+    },
+    {
+     "study": "chronolayer",
+     "page": 5
+    },
+    {
+     "study": "fast-slow-portfolio",
+     "page": 10
+    },
+    {
+     "study": "sears-la",
+     "page": 13
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#B5R_DECISION_CONTRACT",
+    "app/admin/b5r/page.tsx"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-03",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Investment stages and software release gates are separate progressions. Software depth unlocks only at its evidence gate (single-property screen; calibration after 20 screens; offer-ready scope; ownership ledger at close; refinancing after seasoning; portfolio view at a second contract; variance bridge with closed loops).",
+   "sources": [
+    {
+     "study": "chronolayer",
+     "page": 4
+    },
+    {
+     "study": "chronolayer",
+     "page": 5
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#B5R_SOFTWARE_GATES"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-04",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "AIM-B5R keeps an explicit phase gate even when the call is defer: no map, simulation or living-building depth until a real deal, an evidence contract or a calibration need justifies it.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 2
+    },
+    {
+     "study": "propops8-reliability",
+     "page": 8
+    },
+    {
+     "study": "propops8-reliability",
+     "page": 10
+    },
+    {
+     "study": "design-engine",
+     "page": 10
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-05",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Slow compounding is evidence- and cash-gated, not poster-driven. Go/no-go and capital commitment stay with the authorized human; a visual score without traceable inputs is not underwriting evidence.",
+   "sources": [
+    {
+     "study": "system-architecture",
+     "page": 4
+    },
+    {
+     "study": "system-architecture",
+     "page": 6
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-06",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Phase 1 identity gate: official APN, jurisdiction and parcel geometry before anything else. Legal, physical and advertised units stay separate. Missing blocking evidence is HOLD; FAIL needs an affirmative identity conflict. GIS is screening geometry, not a survey; title evidence is separate from assessor data.",
+   "sources": [
+    {
+     "study": "kern-fresno-phase1",
+     "page": 1
+    },
+    {
+     "study": "kern-fresno-phase1",
+     "page": 2
+    }
+   ],
+   "where": [
+    "lib/b5r/phase1/gate.ts",
+    "lib/b5r/phase1/contracts.ts",
+    "data/aim-b5r/phase1/"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-07",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Ten-property Kern/Fresno pilot: K1 2207 River Blvd, K2 2208 Lake St, K3 1316 E California Ave, K4 1010 Beale Ave, K5 2126 O St (Bakersfield); F1 3449 N Marks Ave, F2 6075 N Poplar Ave, F3 435 N Valeria St, F4 3940 E Burns Ave, F5 1262 N Marks Ave (Fresno). K5's placeholder-like APN is discarded; K3 and F3 conflicts must be resolved.",
+   "sources": [
+    {
+     "study": "kern-fresno-phase1",
+     "page": 1
+    },
+    {
+     "study": "kern-fresno-phase1",
+     "page": 2
+    },
+    {
+     "study": "five-market-vault",
+     "page": 4
+    }
+   ],
+   "where": [
+    "data/aim-b5r/phase1/out/properties.csv",
+    "data/aim-b5r/phase1/out/gate_decisions.csv",
+    "data/aim-b5r/phase1/signoffs.csv"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-08",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Gate set G0-G6 v0.2 in the dataset contract is canonical. It supersedes the studies' G0-G5 and Phase 1-5 screening names, which stay as history.",
+   "sources": [
+    {
+     "study": "five-market-vault",
+     "page": 3
+    },
+    {
+     "study": "kern-fresno-phase1",
+     "page": 2
+    }
+   ],
+   "where": [
+    "docs/aim-dataset/CONTRACT.md#gate-set-aim-b5r-gates-v02-g0g6-d"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-09",
+   "domain": "AIM_B5R",
+   "status": "RESEARCH",
+   "impl": "n/a",
+   "statement": "The 100-point screen (80+ pursue diligence, 70-79 conditional, 60-69 watch) is a research framework, not a production rule. Unknown hard gates override any score.",
+   "sources": [
+    {
+     "study": "five-market-vault",
+     "page": 3
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-10",
+   "domain": "AIM_B5R",
+   "status": "RESEARCH",
+   "impl": "n/a",
+   "statement": "Third-party flood screens for the ten leads (K5 6/10, F2 6/10, F3 7/10, others 1/10) are screening prompts, not FEMA zones or flood depths.",
+   "sources": [
+    {
+     "study": "five-market-vault",
+     "page": 4
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-11",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "not_built",
+   "statement": "Hazard evidence: FEMA layers are saved with effective date and polygon query; CAL FIRE and CGS evidence stay separate; CapEx P10/P50/P90 only after measured or quoted scope. Water hierarchy: source control, pretreatment, infiltration/detention, controlled discharge. Pervious paving is never a stand-alone flood barrier.",
+   "sources": [
+    {
+     "study": "five-market-vault",
+     "page": 5
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-12",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Five-market research scope (Bakersfield, Fresno, Twentynine Palms, Crestline, Skid Row SRO) is policy v0.2 for research only. Adding a market needs owner approval.",
+   "sources": [
+    {
+     "study": "five-market-vault",
+     "page": 3
+    }
+   ],
+   "where": [
+    "docs/aim-dataset/CONTRACT.md#markets-policy-v02-d"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-13",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "HOLD_SRO: no SRO scenario reaches the engine until title, affordability and tenant protections, lawful unit count, condition, subsidy terms and a fundable rehab plan are documented. Hotel rooms are not dwelling units; historic room counts are not current units.",
+   "sources": [
+    {
+     "study": "five-market-vault",
+     "page": 6
+    },
+    {
+     "study": "five-market-vault",
+     "page": 7
+    }
+   ],
+   "where": [
+    "docs/aim-dataset/CONTRACT.md"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-14",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Twentynine Palms and Crestline have no verified 10-20 unit lead. 101 Desert Trail is a priority entitlement and infrastructure research lead, not the 'highest-value' lead. Source APN strings are stored verbatim.",
+   "sources": [
+    {
+     "study": "five-market-vault",
+     "page": 6
+    },
+    {
+     "study": "five-market-vault",
+     "page": 10
+    }
+   ],
+   "where": [
+    "docs/aim-dataset/CONTRACT.md",
+    "docs/aim-b5r/RESEARCH.md#register"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-15",
+   "domain": "AIM_B5R",
+   "status": "RESEARCH",
+   "impl": "partial",
+   "statement": "The Fresno green-rehab synthetic fixture (15 units, seed 8, 5,000 draws) is reusable only once its model reproduces. Its suggested offer and NOI lift are scenario outputs, not a bid.",
+   "sources": [
+    {
+     "study": "five-market-vault",
+     "page": 8
+    }
+   ],
+   "where": [
+    "docs/aim-b5r/RESEARCH.md#register (RD-001)"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-16",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "partial",
+   "statement": "Underwriting identities: all-in basis without double counting; NOI excludes debt service; refinance sized by the lesser of value x LTV and NOI / (min DSCR x debt constant); equity left in is funded equity minus permitted net refinance proceeds; Monte Carlo records inputs, distributions, code version, seed and draws, with shared draws for intervention comparisons.",
+   "sources": [
+    {
+     "study": "five-market-vault",
+     "page": 8
+    }
+   ],
+   "where": [
+    "aim-b5r-engine/"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-17",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Design identity: 'Quiet architecture. Active intelligence.' Physical complexity must justify itself; digital complexity must be replaceable; intelligence must improve measurable building performance or the simpler component wins.",
+   "sources": [
+    {
+     "study": "design-engine",
+     "page": 2
+    },
+    {
+     "study": "design-engine",
+     "page": 3
+    },
+    {
+     "study": "design-engine",
+     "page": 12
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-18",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "not_built",
+   "statement": "Adaptive reuse is the default branch: the least intervention that meets the decision contract. Reuse scenarios carry unknown-condition risk and wider uncertainty bands until field verification.",
+   "sources": [
+    {
+     "study": "design-engine",
+     "page": 6
+    },
+    {
+     "study": "design-engine",
+     "page": 12
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#INTERVENTION_LADDER"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-19",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "partial",
+   "statement": "Every important object exposes Evidence, State and Confidence, and drawing status is explicit. A design that fails a hard constraint fails the gate rather than scoring low.",
+   "sources": [
+    {
+     "study": "design-engine",
+     "page": 7
+    },
+    {
+     "study": "design-engine",
+     "page": 12
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#EVIDENCE_AXES"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-20",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "partial",
+   "statement": "Asset classes never mix: portfolio evidence, operational UI, concept, third-party reference, AIM brand. Each asset carries data_status, rights_status, public_use_allowed, source, owner and approved_use.",
+   "sources": [
+    {
+     "study": "design-engine",
+     "page": 7
+    }
+   ],
+   "where": [
+    "docs/aim-b5r/visual-archive/image_register.csv"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-21",
+   "domain": "AIM_B5R",
+   "status": "SPEC",
+   "impl": "not_built",
+   "statement": "Stage 1 MVP is five items: core contracts; one geography; the adaptive-reuse ladder in underwriting; a ~20-part sourced Kit of Parts seed; scenario comparison only when a real deal needs it. Modules inside the app, not microservices.",
+   "sources": [
+    {
+     "study": "design-engine",
+     "page": 8
+    },
+    {
+     "study": "design-engine",
+     "page": 9
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-22",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "not_built",
+   "statement": "Stage 1 geography is Kern/Fresno: the first location adapters, the adaptive-reuse ladder and the Kit of Parts seed are built for the Kern/Fresno pilot. DTLA/Pershing Square stays a reference district, not Stage 1.",
+   "sources": [
+    {
+     "study": "design-engine",
+     "page": 6
+    },
+    {
+     "study": "design-engine",
+     "page": 8
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-23",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "not_built",
+   "statement": "Kit of Parts cost, lead-time and labour values carry region, source, effective date, confidence and freshness. No automated supplier ingestion until usage and revenue justify it.",
+   "sources": [
+    {
+     "study": "design-engine",
+     "page": 6
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-24",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "not_built",
+   "statement": "Location is a hard design input (Location Fingerprint). Each external source is a versioned adapter with provenance, normalization, snapshots, freshness, missing-data behaviour and conflict handling.",
+   "sources": [
+    {
+     "study": "design-engine",
+     "page": 6
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-25",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Synaptic Residences is a future concept family, not the name of the platform.",
+   "sources": [
+    {
+     "study": "design-engine",
+     "page": 7
+    },
+    {
+     "study": "design-engine",
+     "page": 12
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-26",
+   "domain": "AIM_B5R",
+   "status": "SPEC",
+   "impl": "not_built",
+   "statement": "Nine-layer design stack, run as a constrained design compiler: candidates, deterministic validation, scoring, human + AI selection, DesignBundle, professional development, as-built twin, recalibration. Not an 'AI architect'.",
+   "sources": [
+    {
+     "study": "design-engine",
+     "page": 4
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#DESIGN_STACK"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-27",
+   "domain": "AIM_B5R",
+   "status": "RESEARCH",
+   "impl": "n/a",
+   "statement": "Digital-screen multifamily (surface tiers 0-4; room modes such as GAME_DAY, QUIET, ACCESSIBILITY, EMERGENCY, VENDOR_ROUTE, SHOWING), procedural plans, Three.js-heavy views and robotics stay behind revenue and ROI gates.",
+   "sources": [
+    {
+     "study": "design-engine",
+     "page": 5
+    },
+    {
+     "study": "design-engine",
+     "page": 8
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#DIGITAL_SURFACE_TIERS"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-28",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "AI Fast / RE Slow: PropOps8 supplies reusable process intelligence; only aggregated, de-identified, licensed or consented data crosses into AIM-B5R. Data improves decisions; it does not create investable earnings.",
+   "sources": [
+    {
+     "study": "fast-slow-portfolio",
+     "page": 2
+    },
+    {
+     "study": "fast-slow-portfolio",
+     "page": 11
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-29",
+   "domain": "AIM_B5R",
+   "status": "CONCEPT",
+   "impl": "n/a",
+   "statement": "The four-asset, 21-unit example (NOI $280,116; about $5.29M at a 5.30% cap) is a reconciled illustration, not a valuation or portfolio.",
+   "sources": [
+    {
+     "study": "fast-slow-portfolio",
+     "page": 12
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-30",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "not_built",
+   "statement": "Monthly falsifiable scorecard for both engines, and a no-go rule: stop expansion when margin, QA reliability, reserves, evidence quality or compliance is insufficient.",
+   "sources": [
+    {
+     "study": "fast-slow-portfolio",
+     "page": 13
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-31",
+   "domain": "AIM_B5R",
+   "status": "OPEN",
+   "impl": "n/a",
+   "statement": "Owner decisions: the PropOps8 revenue threshold that funds B5R compute and storage; authorized data sources for the pilot; binding underwriting fields, scenario tests and go/no-go thresholds; production thresholds that trigger Phase 5 expansion.",
+   "sources": [
+    {
+     "study": "system-architecture",
+     "page": 10
+    },
+    {
+     "study": "propops8-reliability",
+     "page": 9
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-32",
+   "domain": "AIM_B5R",
+   "status": "PROPOSED",
+   "impl": "n/a",
+   "statement": "Three acquisition archetypes: distressed multifamily rehab, adaptive reuse and AIModular infill.",
+   "sources": [
+    {
+     "study": "fast-slow-portfolio",
+     "page": 10
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-33",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "AIM-B5R stays residential-only. The mixed-use programs in the Sears, mural-building and Rosslyn studies (retail, food hall, co-working) stay in the concept archive and never enter underwriting.",
+   "sources": [
+    {
+     "study": "sears-la",
+     "page": 2
+    },
+    {
+     "study": "sears-la",
+     "page": 12
+    },
+    {
+     "study": "mural-transit",
+     "page": 2
+    },
+    {
+     "study": "rosslyn-eon-lumen",
+     "page": 3
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-34",
+   "domain": "AIM_B5R",
+   "status": "CONCEPT",
+   "impl": "n/a",
+   "statement": "Sears Los Angeles adaptive reuse: preserve the tower and Art Deco identity; lofts, market hall and AIM OS layers. Site identity, designation and ownership are unverified; roadmap P0 source lock to P4 pilot.",
+   "sources": [
+    {
+     "study": "sears-la",
+     "page": 2
+    },
+    {
+     "study": "sears-la",
+     "page": 14
+    },
+    {
+     "study": "sears-la",
+     "page": 15
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-35",
+   "domain": "AIM_B5R",
+   "status": "CONCEPT",
+   "impl": "n/a",
+   "statement": "Rosslyn Hotel Apartments: a concept urban pilot that preserves massing, masonry and rooftop-sign silhouette. Keep the designs as a concept archive; promote an intervention only after spatial, regulatory, safety and financial evidence.",
+   "sources": [
+    {
+     "study": "rosslyn-eon-lumen",
+     "page": 3
+    },
+    {
+     "study": "rosslyn-eon-lumen",
+     "page": 10
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-36",
+   "domain": "AIM_B5R",
+   "status": "CONCEPT",
+   "impl": "n/a",
+   "statement": "Mural-fronted adaptive-reuse node: existing mural as a conservation constraint, Stuttr chapters mapped around windows, green street, robot service lane and transit threshold. The building's identity is unverified; the poster label 'Rosslyn Hotel Apartments' is not established.",
+   "sources": [
+    {
+     "study": "mural-transit",
+     "page": 5
+    },
+    {
+     "study": "mural-transit",
+     "page": 6
+    },
+    {
+     "study": "mural-transit",
+     "page": 10
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-37",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "For any landmark reuse, first establish identity and authority, historic and code status, measured existing conditions, program feasibility, energy and life cycle, and market and finance. Only then decide atriums, conversion, additions or towers.",
+   "sources": [
+    {
+     "study": "sears-la",
+     "page": 13
+    },
+    {
+     "study": "sears-la",
+     "page": 14
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-38",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Façade design runs Program, Constraints, Performance, Geometry, Material, Expression. Each elevation is cut into cells (one bay on one floor) that carry their room use, survey state (UNMEASURED, FIELD_OBSERVED, SURVEY_VERIFIED), sources and the twelve design drivers. An unmeasured cell takes only retain-and-repair (F0) until it is surveyed.",
+   "sources": [
+    {
+     "study": "facade-fis",
+     "page": 1
+    },
+    {
+     "study": "facade-fis",
+     "page": 3
+    },
+    {
+     "study": "facade-fis",
+     "page": 4
+    },
+    {
+     "study": "facade-fis",
+     "page": 10
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#FIS_DESIGN_RULE",
+    "lib/b5r/facade/contracts.ts",
+    "docs/aim-b5r/FACADE_INTELLIGENCE.md"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-39",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Windows, egress, utilities, historic fabric and maintenance access are protected masks. Nothing covers egress or historic fabric. Only an F3 screen covers a window, with a written justification and a source on a resident-room or stair window. Only a removable F5 door covers a utility or access point. Finishes, panels and signs may sit on the opaque wall beside a mask when at least 30% of the cell stays opaque wall (paint and signs beside exits and historic fabric; panels too beside windows, utilities and access points), and the gate for that mask reviews them. An obstruction fails its gate; it is never a low score.",
+   "sources": [
+    {
+     "study": "facade-fis",
+     "page": 3
+    },
+    {
+     "study": "facade-fis",
+     "page": 4
+    },
+    {
+     "study": "facade-fis",
+     "page": 5
+    },
+    {
+     "study": "facade-fis",
+     "page": 12
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#FIS_MASK_KINDS",
+    "lib/b5r/facade/masks.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-40",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Seven hard façade gates: FG1 fire / life safety, FG2 structure, FG3 envelope, FG4 habitability, FG5 regulatory / context, FG6 operations, FG7 capital (FG, because G0-G6 are the dataset gates). Each is PASS, FAIL, UNKNOWN or NOT_APPLICABLE with a reason, date, source and reviewer. No review is UNKNOWN, which is HOLD and blocks EXECUTE. PASS and FAIL need a named reviewer, and PASS a source that is not a concept image. NOT_APPLICABLE needs a reason and is never allowed on FG1, FG7 or a gate the option brings in. Attached modules need survey-verified cells (FG2).",
+   "sources": [
+    {
+     "study": "facade-fis",
+     "page": 6
+    },
+    {
+     "study": "facade-fis",
+     "page": 10
+    },
+    {
+     "study": "facade-fis",
+     "page": 13
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#FIS_GATES",
+    "lib/b5r/facade/gates.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-41",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Façade modules are flat first: F0 retain / repair, F1 flat finish / graphic, F2 flat opaque panel, F3 perforated planar screen, F4 wayfinding, F5 service access, F6 planar fins / folds (a later pilot) and F7 curved, LED, kinetic or planted (disabled until it has its own decision contract). A module's specification and price stay unknown until a product is chosen, and unknown is never zero.",
+   "sources": [
+    {
+     "study": "facade-fis",
+     "page": 4
+    },
+    {
+     "study": "facade-fis",
+     "page": 5
+    },
+    {
+     "study": "facade-fis",
+     "page": 11
+    },
+    {
+     "study": "facade-fis",
+     "page": 12
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#FIS_MODULES",
+    "lib/b5r/facade/catalogue.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-42",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Façade capital uses C_total, B_optional = max(0, B_approved - required work - contingency), a verified-only annual net benefit and NPV. One unpriced line leaves C_total unknown, never zero. Figures from concept boards are UNVERIFIED_VISUAL_PLACEHOLDER and never enter a sum. There is no rent, cap-rate or value line, and decoration that would displace required repair fails FG7.",
+   "sources": [
+    {
+     "study": "facade-fis",
+     "page": 1
+    },
+    {
+     "study": "facade-fis",
+     "page": 9
+    }
+   ],
+   "where": [
+    "lib/b5r/facade/capital.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-43",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Façade options are scored only after the gates, and a score never changes a call. Default weights: resident comfort, views and privacy 25; evidence-backed lifecycle value 20; environmental / energy 25; constructability and maintenance 15; context, history and wayfinding 10; future adaptability 5. A project may change them, naming who chose them. Lifecycle value counts 0 until a benefit is verified, and each weight is moved 5 points either way to test the leader.",
+   "sources": [
+    {
+     "study": "facade-fis",
+     "page": 9
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#FIS_WEIGHTS",
+    "lib/b5r/facade/score.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-44",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Every façade decision is a versioned, SHA-256-sealed contract with a required, named human review recorded beside the calls. A gate FAIL is KILL; an unknown FG1-FG3 is ESCALATE; any other unknown is DEFER; synthetic data never gives EXECUTE; EXECUTE means licensed design next, never construction approval. The façade system never adjusts underwriting, refinance or value.",
+   "sources": [
+    {
+     "study": "facade-fis",
+     "page": 9
+    },
+    {
+     "study": "facade-fis",
+     "page": 10
+    },
+    {
+     "study": "facade-fis",
+     "page": 12
+    },
+    {
+     "study": "facade-fis",
+     "page": 13
+    }
+   ],
+   "where": [
+    "lib/b5r/facade/decision.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-45",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "partial",
+   "statement": "The first façade pilot is in Fresno (Stage 1, B5R-22), on a residential building the owner controls or has written clearance for, never a current or former employer's building (GOV-16). Until that building is chosen, the façade system runs on a labelled synthetic fixture.",
+   "sources": [
+    {
+     "study": "facade-fis",
+     "page": 2
+    },
+    {
+     "study": "facade-fis",
+     "page": 10
+    }
+   ],
+   "where": [
+    "lib/b5r/facade/fixture.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-46",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "not_built",
+   "statement": "Three universal spatial rights, offered to every resident: Darkness (inner sovereignty: dim and bright lighting scenes, acoustic separation, private windows, blinds and entries, quiet retreats), Light (self-definition: clear entrances and emergency paths, daylight with glare control, plain-language work-order statuses, accessible service and rent screens) and Spectrum (integrated belonging: mixed seating and adaptable rooms, universal-access circulation, opt-in resident-led local art, room for different household routines). They are design metaphors, never racial, ethnic or neurological personality types: no race has a unique psychological ability.",
+   "sources": [
+    {
+     "study": "context-dignity",
+     "page": 2
+    },
+    {
+     "study": "context-dignity",
+     "page": 4
+    },
+    {
+     "study": "context-dignity",
+     "page": 15
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-47",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "not_built",
+   "statement": "The Context & Dignity Engine is a context layer inside the AIM-B5R lifecycle (assess, instrument, model, decide, operate, recalibrate), never a replacement for engineering, underwriting or human approval. Its hard gates are fair housing, preservation, accessibility, fire and life safety, privacy, budget, resident choice and conflict-of-interest review; a failed gate blocks deployment. Every recommendation carries a decision contract: objective, alternative designs, capex, recurring opex, assumptions, confidence, protected-data exclusions, approvals and measurable stop conditions. Software gathers evidence, models options A/B/C, explains and escalates; named people approve consequential actions.",
+   "sources": [
+    {
+     "study": "context-dignity",
+     "page": 3
+    },
+    {
+     "study": "context-dignity",
+     "page": 11
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-48",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "not_built",
+   "statement": "Façade expression starts from the flat-wall kit before exotic geometry (B5R-41): colour and code for navigation and contrast; time and shadow (solar response, chronology); modular, replaceable material; G.A.T.E.S. and documented place history; negative space; typography and silhouettes; perforation and gradients for privacy, ventilation and daylight. LED or moiré networks come only when power and upkeep justify them (F7, disabled). Storefront or digital windows show model or consented interiors, never live occupied units.",
+   "sources": [
+    {
+     "study": "context-dignity",
+     "page": 5
+    },
+    {
+     "study": "context-dignity",
+     "page": 6
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-49",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "not_built",
+   "statement": "Outcomes are measured, not assumed: 6 to 12 months of baseline before an intervention where feasible, comparable building cohorts or phased roll-outs, normalized for weather, occupancy and unrelated capital work, and DOE measurement-and-verification options A to D for energy and water. Resolved complaints are counted apart from suppressed ones. Resident measures (privacy complaints, service clarity, access barriers, comfort) are opt-in and aggregated, and are kept apart from building measures (energy, water, response time, drills, façade glare, heat and failures) and value measures (NOI, turnover cost, rent and utility burden, fair-housing review).",
+   "sources": [
+    {
+     "study": "context-dignity",
+     "page": 13
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-50",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "not_built",
+   "statement": "Context work runs as a staged pilot with no-go gates: LOD-0 district baseline (days 0-30: exact parcels, public GIS and archives, protected-data exclusions, three alternatives and a budget), LOD-1 small district (31-60: walkability, heat and barriers, voluntary interviews, façade and route prototypes, preservation and permit diligence), LOD-2 three archetypes (61-90: A/B/C capex and risk, finance and climate stress tests, one measurable pilot), LOD-3 a reference building after the gate. Stop if protected-characteristic inference appears, consent is coerced, historic fabric is harmed, access or egress gets worse, or finance and climate assumptions cannot be verified. Proceed only with a named sign-off, a measurable hypothesis and a rollback plan.",
+   "sources": [
+    {
+     "study": "context-dignity",
+     "page": 14
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-51",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "The context pilot starts in Fresno, like the façade pilot (B5R-45) and Stage 1 (B5R-22). DTLA is desk research only: public records and archives, no building work and no employer's building (GOV-16).",
+   "sources": [
+    {
+     "study": "context-dignity",
+     "page": 6
+    },
+    {
+     "study": "context-dignity",
+     "page": 14
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-52",
+   "domain": "AIM_B5R",
+   "status": "CONCEPT",
+   "impl": "n/a",
+   "statement": "Four site archetypes, as concept renders and not site photos: DTLA adaptive reuse (historic commercial fabric, SRO operations, walkable street), Huntington Beach coastal (shaded circulation, durable finishes, corrosion and drainage), Crestline / Lumen Labs mountain (wildfire, evacuation, slope, thermal envelope) and Twentynine Palms / Eon Labs desert (shade, thermal mass, low water, modular panels before kinetics). Each lists P1 to P3 priorities, stop conditions and an outcome hypothesis to verify. No parcel, zoning, hazard, cost or dimension fact comes from them.",
+   "sources": [
+    {
+     "study": "context-dignity",
+     "page": 6
+    },
+    {
+     "study": "context-dignity",
+     "page": 7
+    },
+    {
+     "study": "context-dignity",
+     "page": 8
+    },
+    {
+     "study": "context-dignity",
+     "page": 9
+    }
+   ],
+   "where": [
+    "docs/aim-b5r/visual-archive/image_register.csv"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-53",
+   "domain": "AIM_B5R",
+   "status": "RESEARCH",
+   "impl": "built",
+   "statement": "The study's underwriting page is hypothetical: a 30-unit building, $60,000 of design capex, and annual NOI changes of -$1,000 (conservative), $7,000 (base) and $13,000 (upside). Ten years at 8% with no terminal value gives NPVs of about -$66,710, -$13,029 and $27,231, so even the base case loses money without verified savings, a longer horizon or other defensible benefits. A test re-runs these figures with the façade NPV formula. They are never an underwriting input, and the 6% cap-rate value lines stay research (façade capital has no value line, B5R-42).",
+   "sources": [
+    {
+     "study": "context-dignity",
+     "page": 12
+    }
+   ],
+   "where": [
+    "lib/b5r/facade/capital.ts#npvOf",
+    "tests/b5rContext.test.ts"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-54",
+   "domain": "AIM_B5R",
+   "status": "RESEARCH",
+   "impl": "n/a",
+   "statement": "The Atlantic Relationship Atlas (1450-2026) is historical context, never an input. It is a schematic, source-linked, qualitative model: group labels are social categories, not biological types; coercion and consent are never equated; route lines carry no volumes. Nothing from it reaches eligibility, tenant scores, ad delivery or any resident record.",
+   "sources": [
+    {
+     "study": "context-dignity",
+     "page": 1
+    },
+    {
+     "study": "context-dignity",
+     "page": 2
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "B5R-55",
+   "domain": "AIM_B5R",
+   "status": "LOCKED",
+   "impl": "partial",
+   "statement": "Weathering layer: AIM-B5R tracks how building and street elements wear over time. Each element names its shearing layer (site, structure, skin, services, space plan, stuff), who can fix it and how it wears. Material wear gets an estimated service life: a sourced reference service life times the seven ISO 15686 factors set for the place (INF-04); a missing input leaves the estimate unknown, never a default. Condition is graded 1 (as new) to 5 (failed or unsafe) by a named person from dated photos taken from a registered viewpoint (capture clock, VIS-10). A grade at the element's intervention grade makes work due; otherwise work falls due at the earlier of the condition trend and the age estimate, and a better latest grade only calls for a re-inspection: the software never moves a date later on its own. Graffiti, vandalism and litter are social and operational cycles, logged as report-to-clear times, never as decay. Wear describes materials and streets, never the people who live there (GOV-29, B5R-54); measured avoided maintenance from it is how façade lifecycle value gets verified (B5R-43).",
+   "sources": [
+    {
+     "study": "ca-infrastructure",
+     "page": 3
+    },
+    {
+     "study": "ca-infrastructure",
+     "page": 5
+    },
+    {
+     "study": "ca-infrastructure",
+     "page": 8
+    },
+    {
+     "study": "system-architecture",
+     "page": 7
+    },
+    {
+     "study": "chronolayer",
+     "page": 4
+    },
+    {
+     "study": "facade-fis",
+     "page": 9
+    }
+   ],
+   "where": [
+    "lib/b5r/weathering/serviceLife.ts",
+    "docs/aim-b5r/WEATHERING.md"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "INF-01",
+   "domain": "INFRA",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Safety and compliance first, passive durability second, monitoring third, automation last. The revenue gate applies to optional upgrades only, never to legally required work or essential repairs.",
+   "sources": [
+    {
+     "study": "ca-infrastructure",
+     "page": 2
+    },
+    {
+     "study": "ca-infrastructure",
+     "page": 7
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#INFRA_PRIORITY"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "INF-02",
+   "domain": "INFRA",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Infrastructure enters underwriting only as a verified required cost, as an optional intervention twin with a benefit ledger on the same seed, or not at all (research). One manual register holds every option with scope, owner, trigger, payback, service life, maintenance, benefit and approval.",
+   "sources": [
+    {
+     "study": "ca-infrastructure",
+     "page": 3
+    },
+    {
+     "study": "ca-infrastructure",
+     "page": 8
+    }
+   ],
+   "where": [
+    "docs/aim-b5r/infrastructure_register.csv"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "INF-03",
+   "domain": "INFRA",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Ten systems (walkability, local materials, water + soil, energy, human access, last-mile, wayfinding, lighting, mobility, ecology), four environments (DTLA, Kern/Fresno, Crestline/Lumen, Twentynine Palms/Eon) and six phases (assess, baseline, pilot at Eon/Lumen, replicate, public realm, regional research).",
+   "sources": [
+    {
+     "study": "ca-infrastructure",
+     "page": 3
+    },
+    {
+     "study": "ca-infrastructure",
+     "page": 5
+    },
+    {
+     "study": "ca-infrastructure",
+     "page": 7
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#INFRA_SYSTEMS"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "INF-04",
+   "domain": "INFRA",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "A feature proven in one climate or node does not transfer automatically. Re-evaluate cost, weathering, code, labour, insurance and resident use for each place.",
+   "sources": [
+    {
+     "study": "ca-infrastructure",
+     "page": 5
+    },
+    {
+     "study": "system-architecture",
+     "page": 7
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "INF-05",
+   "domain": "INFRA",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Research cautions: not all solar or battery equipment is mandatory under California code; adaptive-reuse eligibility does not override building, fire, accessibility or local approval; Measure ULA is not a blanket union-labour mandate; Fresno-specific phasing is not countywide.",
+   "sources": [
+    {
+     "study": "ca-infrastructure",
+     "page": 2
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "INF-06",
+   "domain": "INFRA",
+   "status": "RESEARCH",
+   "impl": "n/a",
+   "statement": "The $65M DTLA conversion pro forma fails basic economics: value about $25M below basis at 100 units and about $11M below at 150 units and $2,800 rent; DSCR 0.70x on recomputed debt. Stress test call: KILL.",
+   "sources": [
+    {
+     "study": "ca-infrastructure",
+     "page": 6
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "INF-07",
+   "domain": "INFRA",
+   "status": "RESEARCH",
+   "impl": "n/a",
+   "statement": "Futures lab (regional electric mobility, dynamic roads, wildlife urbanism, circular material recovery, building twin + rovers, passive deployables) stays in the archive until an owner, pilot site, performance target, safety plan, operator and funding exist.",
+   "sources": [
+    {
+     "study": "ca-infrastructure",
+     "page": 8
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "INF-08",
+   "domain": "INFRA",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Fire access, step-free routes, tactile wayfinding, load capacity and maintainable drainage are never traded for robots, kinetic facades or spectacular lighting. Street changes need public-owner approval.",
+   "sources": [
+    {
+     "study": "ca-infrastructure",
+     "page": 4
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "EDO-01",
+   "domain": "EDO_PATTERN",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "The pattern is not the identity; the rules that generate it are. Pattern follows intelligence: it appears where a surface has identity, hierarchy, state, function or information to communicate, never because a surface is empty.",
+   "sources": [
+    {
+     "study": "edo-surface",
+     "page": 1
+    },
+    {
+     "study": "edo-surface",
+     "page": 3
+    },
+    {
+     "study": "edo-surface",
+     "page": 4
+    },
+    {
+     "study": "propops8-reliability",
+     "page": 5
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "EDO-02",
+   "domain": "EDO_PATTERN",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Six genes: G1 Recursion, G2 Self-similarity, G3 Center + satellites, G4 Autonomous cells, G5 Interdependence, G6 Boundary intelligence.",
+   "sources": [
+    {
+     "study": "edo-surface",
+     "page": 3
+    },
+    {
+     "study": "triadic-pavilion",
+     "page": 5
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#EDO_GENES"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "EDO-03",
+   "domain": "EDO_PATTERN",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Eight families: Palace Node, Uzama Network, Guild Mesh, Earthwork Boundary, Recursive Tree, Braided Exchange, Cellular Field, Living Fractal.",
+   "sources": [
+    {
+     "study": "edo-surface",
+     "page": 5
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#EDO_FAMILIES"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "EDO-04",
+   "domain": "EDO_PATTERN",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Scales S0 Micro, S1 Component, S2 Room, S3 Building, S4 Urban; self-similarity keeps a family recognizable across them.",
+   "sources": [
+    {
+     "study": "edo-surface",
+     "page": 5
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#EDO_SCALES"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "EDO-05",
+   "domain": "EDO_PATTERN",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Expression levels: Signal about 1-8% visible pattern, Field about 10-30%, Ceremonial about 35-100%. Ordinary interface and architecture default to 80% quiet surface, 15% pattern, 5% signal.",
+   "sources": [
+    {
+     "study": "edo-surface",
+     "page": 6
+    },
+    {
+     "study": "triadic-pavilion",
+     "page": 6
+    },
+    {
+     "study": "propops8-reliability",
+     "page": 5
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#EDO_EXPRESSION_LEVELS"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "EDO-06",
+   "domain": "EDO_PATTERN",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Locked genes (recursion, self-similarity, node hierarchy, guild autonomy, interdependence, boundary logic) never vary; palette, material, density, rotation, branch factor, recursion depth, cell size, symmetry, noise and signal colour may. AIM DNA + seed = unique but related.",
+   "sources": [
+    {
+     "study": "edo-surface",
+     "page": 6
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#EDO_LOCKED_GENES"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "EDO-07",
+   "domain": "EDO_PATTERN",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Genotype vs phenotype: every approved output traces to a family, genome parameters, seed and version. Reference record AIM-EDO-GM-014 (Guild Mesh, seed 48172) defines the shape.",
+   "sources": [
+    {
+     "study": "edo-surface",
+     "page": 4
+    },
+    {
+     "study": "edo-surface",
+     "page": 11
+    }
+   ],
+   "where": [
+    "lib/canon/rules.ts#checkGenomeRecord"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "EDO-08",
+   "domain": "EDO_PATTERN",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "The AIM logo stays invariant; the genome is the wider material and information language, recognizable without the logo.",
+   "sources": [
+    {
+     "study": "edo-surface",
+     "page": 7
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "EDO-09",
+   "domain": "EDO_PATTERN",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "In decision interfaces, pattern is a stateful signal: focused, high confidence, uncertain, maintenance, critical and resolved each change structure, not only colour.",
+   "sources": [
+    {
+     "study": "edo-surface",
+     "page": 8
+    },
+    {
+     "study": "propops8-reliability",
+     "page": 6
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#PATTERN_STATE_RESPONSE"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "EDO-10",
+   "domain": "EDO_PATTERN",
+   "status": "SPEC",
+   "impl": "not_built",
+   "statement": "One surface, five readers (human, robot, camera, AR, digital twin). Machine-readable navigation is designed in, not added later, but safety-critical robot markers and compliance labels stay separate from expressive pattern, with their own operational legend and fallback.",
+   "sources": [
+    {
+     "study": "edo-surface",
+     "page": 9
+    },
+    {
+     "study": "let-homes-threads",
+     "page": 3
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "EDO-11",
+   "domain": "EDO_PATTERN",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Reject a pattern that loses grammar fidelity, has no clear AIM computational layer, competes with data or life-safety information, breaks across scales, has an unreliable machine layer, or implies ownership of Edo principles.",
+   "sources": [
+    {
+     "study": "edo-surface",
+     "page": 12
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "EDO-12",
+   "domain": "EDO_PATTERN",
+   "status": "SPEC",
+   "impl": "not_built",
+   "statement": "Next production proof: one Guild Mesh genome rendered from one ID as an SVG/UI field, an architectural wall panel, a machine-readable robot tag and a live digital-twin layer, then added to a versioned texture library.",
+   "sources": [
+    {
+     "study": "edo-surface",
+     "page": 12
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "EDO-13",
+   "domain": "EDO_PATTERN",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Workflow: reference, genome definition, seeded generation, selection, library and versioning, application export, deploy and observe, recalibrate. Recalibration updates rules, not just images.",
+   "sources": [
+    {
+     "study": "edo-surface",
+     "page": 10
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "EDO-14",
+   "domain": "EDO_PATTERN",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "'Responsive' or 'robot-readable' stays a design goal until recognition, visibility, material and durability tests prove it.",
+   "sources": [
+    {
+     "study": "system-architecture",
+     "page": 8
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "TRI-01",
+   "domain": "TRIADIC",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Triadic seed: three single strands (black, white, brown) joined at one top node, 120 degrees apart in plan, bending through a quarter circle into straight legs, no handle. theta(i) = theta0 + 120 x i. No fourth primary member, no severed junction; every transformation traces back to it.",
+   "sources": [
+    {
+     "study": "triadic-pavilion",
+     "page": 2
+    },
+    {
+     "study": "triadic-pavilion",
+     "page": 3
+    },
+    {
+     "study": "triadic-dance8",
+     "page": 3
+    }
+   ],
+   "where": [
+    "lib/canon/rules.ts#checkTriadicUnit",
+    "lib/canon/vocab.ts#TRIADIC_SEED"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "TRI-02",
+   "domain": "TRIADIC",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "TRIADIC.FORM roles: X1 Structure (cyan), X2 Signal (gold), X3 Adaptation (magenta). The three strand colours are identity markers; cyan, gold and magenta are accents, not obligatory materials.",
+   "sources": [
+    {
+     "study": "let-homes-threads",
+     "page": 4
+    },
+    {
+     "study": "triadic-dance8",
+     "page": 3
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#TRIADIC_MEANINGS"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "TRI-03",
+   "domain": "TRIADIC",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Namespaces stay distinct: TRIADIC.FORM (Structure/Signal/Adaptation), TRIADIC.SYSTEMS (Body/Mind/Habitat) and Dance8's Signal/Movement/Environment; likewise EDO.PATTERN, EDO.ROBOTICS and EDO.DECISION.",
+   "sources": [
+    {
+     "study": "chronolayer",
+     "page": 7
+    },
+    {
+     "study": "chronolayer",
+     "page": 10
+    },
+    {
+     "study": "robotic-ecology",
+     "page": 4
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#TRIADIC_MEANINGS",
+    "lib/canon/vocab.ts#EDO_MEANINGS"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "TRI-04",
+   "domain": "TRIADIC",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "The three-symbol genome is a speculative design grammar, not biology and not a replacement for DNA. 3^3 = 27 sequences vs 4^3 = 64; fewer symbols prove nothing; 120-degree arrangements need load-case testing.",
+   "sources": [
+    {
+     "study": "let-homes-threads",
+     "page": 4
+    },
+    {
+     "study": "let-homes-threads",
+     "page": 12
+    },
+    {
+     "study": "triadic-dance8",
+     "page": 3
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "TRI-05",
+   "domain": "TRIADIC",
+   "status": "SPEC",
+   "impl": "not_built",
+   "statement": "M1 Geometry Benchmark: three parameterized lattice families compared with matched triangular, honeycomb, gyroid and Voronoi baselines; identical inputs recreate identical geometry; a source/evidence register; one facade or shade prototype.",
+   "sources": [
+    {
+     "study": "let-homes-threads",
+     "page": 4
+    },
+    {
+     "study": "let-homes-threads",
+     "page": 11
+    },
+    {
+     "study": "let-homes-threads",
+     "page": 12
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "TRI-06",
+   "domain": "TRIADIC",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Every triadic claim carries CONCEPTUAL, SIMULATED, EXPERIMENTALLY TESTED or INDEPENDENTLY VALIDATED. A feature advances only when it improves a stated objective, meets constraints, has credible cost and records unknowns.",
+   "sources": [
+    {
+     "study": "let-homes-threads",
+     "page": 11
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#EVIDENCE_AXES.proofTag"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "TRI-07",
+   "domain": "TRIADIC",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Colour is a material triad (anchor, structure, emphasis), not hues 120 degrees apart. Node triads: Origin, Edo Earth, Eon Desert, Lumen Alpine, Transect, AIM OS, Pulse8, Stuttr Spies.",
+   "sources": [
+    {
+     "study": "triadic-pavilion",
+     "page": 7
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#NODE_COLOR_TRIADS"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "TRI-08",
+   "domain": "TRIADIC",
+   "status": "RESEARCH",
+   "impl": "n/a",
+   "statement": "Adaptive desert pavilion for Eon: three 120-degree sectors, porous membrane, open and parked states. Rendered claims (70-90% solar blocking, 20-40F lower radiant temperature, 30-40 mph retraction, self-actuation) are unverified. Next: freeze the genome, one parametric model, structural tests, a 1:5 mock-up, AIM OS only after safety.",
+   "sources": [
+    {
+     "study": "triadic-pavilion",
+     "page": 9
+    },
+    {
+     "study": "triadic-pavilion",
+     "page": 11
+    },
+    {
+     "study": "triadic-pavilion",
+     "page": 12
+    },
+    {
+     "study": "triadic-dance8",
+     "page": 4
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "TRI-09",
+   "domain": "TRIADIC",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Environmental response is not a musical command. A climate controller decides whether a mechanism may safely move; Dance8 may only visualize the permitted movement.",
+   "sources": [
+    {
+     "study": "triadic-dance8",
+     "page": 5
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "TRI-10",
+   "domain": "TRIADIC",
+   "status": "RESEARCH",
+   "impl": "n/a",
+   "statement": "Pharma-adjacent and material research (scaffolds, organ-on-chip channels, drug-delivery geometry, wearable interfaces, microstructures) stays nonclinical, with qualified collaborators and regulatory review. No efficacy claims.",
+   "sources": [
+    {
+     "study": "let-homes-threads",
+     "page": 10
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "TRI-11",
+   "domain": "TRIADIC",
+   "status": "RESEARCH",
+   "impl": "n/a",
+   "statement": "Six typologies (tri-lattice tower, porous shell, root-column forest, self-assembling bridge, adaptive canopy, cellular reef) are analogies; the adaptive canopy is the near-term demonstrator.",
+   "sources": [
+    {
+     "study": "let-homes-threads",
+     "page": 4
+    },
+    {
+     "study": "triadic-dance8",
+     "page": 6
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "TRI-12",
+   "domain": "TRIADIC",
+   "status": "SPEC",
+   "impl": "not_built",
+   "statement": "First two prototypes: the three-strand topology rig and the environment-responsive canopy state model, through gates G0 source lock to G5 field tests.",
+   "sources": [
+    {
+     "study": "triadic-dance8",
+     "page": 13
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "TRI-13",
+   "domain": "TRIADIC",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "G.A.T.E.S. stands for Genome, AIM, Triadic, EDO, System. No other expansion is used, and 'Genome' keeps its TRI-04 meaning: a design grammar, not biology.",
+   "sources": [
+    {
+     "study": "let-homes-threads",
+     "page": 4
+    },
+    {
+     "study": "let-homes-threads",
+     "page": 8
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "TRI-14",
+   "domain": "TRIADIC",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "AIM and EDO are never expanded in art, copy or interfaces. EDO keeps its namespaces (TRI-03), and EDO.PATTERN keeps its Edo and Benin attribution (GOV-21). The expansions seen on concept boards (vocab RETIRED_EXPANSIONS) are not used; G.A.T.E.S. keeps its one expansion (TRI-13).",
+   "sources": [
+    {
+     "study": "chronolayer",
+     "page": 7
+    },
+    {
+     "study": "chronolayer",
+     "page": 10
+    },
+    {
+     "study": "robotic-ecology",
+     "page": 4
+    },
+    {
+     "study": "let-homes-threads",
+     "page": 4
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#RETIRED_EXPANSIONS",
+    "lib/canon/vocab.ts#EDO_MEANINGS"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "ROB-01",
+   "domain": "ROBOTICS",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "A robot-ready building ecosystem, not one machine: a shared digital core, specialized bodies, approved mission modules, a habitat profile and a safety case per phenotype. Shared formats do not make motors, batteries or structures interchangeable.",
+   "sources": [
+    {
+     "study": "robotic-ecology",
+     "page": 2
+    },
+    {
+     "study": "robotic-ecology",
+     "page": 4
+    },
+    {
+     "study": "rosslyn-eon-lumen",
+     "page": 5
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "ROB-02",
+   "domain": "ROBOTICS",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Agreed robot IDs: EDO-M0, EDO-MI, EDO-MO, EDO-X, EDO-DI, EDO-DX and EDO-I. Older names stay as aliases (EDO-M is EDO-MI).",
+   "sources": [
+    {
+     "study": "five-market-vault",
+     "page": 11
+    },
+    {
+     "study": "five-market-vault",
+     "page": 13
+    },
+    {
+     "study": "robotic-ecology",
+     "page": 3
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#ROBOT_IDS",
+    "lib/canon/vocab.ts#ROBOT_ALIASES"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "ROB-03",
+   "domain": "ROBOTICS",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "EDO-I (integrated building robot: rails, gantries, docks) joins the agreed IDs and EDO-M becomes an alias of EDO-MI. EDO-H, EDO-C, EDO-W and EDO-S stay research names.",
+   "sources": [
+    {
+     "study": "robotic-ecology",
+     "page": 3
+    },
+    {
+     "study": "rosslyn-eon-lumen",
+     "page": 4
+    },
+    {
+     "study": "five-market-vault",
+     "page": 13
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#ROBOT_RESEARCH_CLASSES"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "ROB-04",
+   "domain": "ROBOTICS",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Robot safety: no cloud- or network-dependent stop; a local watchdog and independent stop; no unapproved door or elevator actuation; no resident testing or recording; no unsupervised lithium charging; signed, tested OTA with rollback; no fleet-wide learned safety behaviour without approval.",
+   "sources": [
+    {
+     "study": "five-market-vault",
+     "page": 12
+    },
+    {
+     "study": "five-market-vault",
+     "page": 13
+    },
+    {
+     "study": "robotic-ecology",
+     "page": 5
+    },
+    {
+     "study": "bloomwing",
+     "page": 8
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "ROB-05",
+   "domain": "ROBOTICS",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Camera-first is preferred and LiDAR is optional, not prohibited. Extra sensors need an explicit safety justification; lifetime cost decides.",
+   "sources": [
+    {
+     "study": "five-market-vault",
+     "page": 11
+    },
+    {
+     "study": "rosslyn-eon-lumen",
+     "page": 5
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "ROB-06",
+   "domain": "ROBOTICS",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Robot hardware stays bench-only until a property passes G0, and EDO-M0 bench work needs owner approval (H14).",
+   "sources": [
+    {
+     "study": "five-market-vault",
+     "page": 13
+    }
+   ],
+   "where": [
+    "docs/aim-b5r/RESEARCH.md#rules",
+    "docs/aim-dataset/CONTRACT.md#not-decided-here-owner-only"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "ROB-07",
+   "domain": "ROBOTICS",
+   "status": "RESEARCH",
+   "impl": "n/a",
+   "statement": "Adopt the 37-test readiness suite after code review; the original six tests passed with nine of twelve safety prerequisites deleted. Neither certifies physical stopping.",
+   "sources": [
+    {
+     "study": "five-market-vault",
+     "page": 13
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "ROB-08",
+   "domain": "ROBOTICS",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Reality checks: separate indoor and exterior drones; vehicle-specific energy budgets and duty cycles; asbestos needs lab sampling, not thermal or XRF alone; hazard-derived safe-state timing instead of a universal 3-second timeout.",
+   "sources": [
+    {
+     "study": "robotic-ecology",
+     "page": 5
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "ROB-09",
+   "domain": "ROBOTICS",
+   "status": "SPEC",
+   "impl": "not_built",
+   "statement": "Every module declares physical (mass, geometry, loads, safe state), power and data (supply, protocols, isolation, limits) and semantic and safety properties (identity, calibration, firmware, permitted tasks, failure response).",
+   "sources": [
+    {
+     "study": "robotic-ecology",
+     "page": 4
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "MOB-01",
+   "domain": "MOBILITY",
+   "status": "RESEARCH",
+   "impl": "n/a",
+   "statement": "AIM-T3 BloomWing direction: single occupant, low-speed private-site rover with two lifting wings, eight separated rotors, a roof-docked scout and three battery modules. It is not a validated aircraft.",
+   "sources": [
+    {
+     "study": "bloomwing",
+     "page": 2
+    },
+    {
+     "study": "bloomwing",
+     "page": 14
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "MOB-02",
+   "domain": "MOBILITY",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Model first, validate clearances and deployment, estimate physics and risk, then render the same geometry. Image plausibility never substitutes for engineering proof.",
+   "sources": [
+    {
+     "study": "bloomwing",
+     "page": 2
+    },
+    {
+     "study": "bloomwing",
+     "page": 13
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "MOB-03",
+   "domain": "MOBILITY",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Go/no-go: if geometry, folding, mass, reserve and safe landing cannot close, stop before a full-scale prototype.",
+   "sources": [
+    {
+     "study": "bloomwing",
+     "page": 14
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "MOB-04",
+   "domain": "MOBILITY",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "A phone is a dispatch interface, never the flight-control computer. Losing the phone, internet or cloud AI must not compromise safe behaviour.",
+   "sources": [
+    {
+     "study": "bloomwing",
+     "page": 7
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "MOB-05",
+   "domain": "MOBILITY",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Ground first: earn from ground logistics and aerial inspection before passenger aviation. No human flight approval is implied; owning land is not owning airspace.",
+   "sources": [
+    {
+     "study": "bloomwing",
+     "page": 10
+    },
+    {
+     "study": "bloomwing",
+     "page": 11
+    },
+    {
+     "study": "bloomwing",
+     "page": 12
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "MOB-06",
+   "domain": "MOBILITY",
+   "status": "RESEARCH",
+   "impl": "n/a",
+   "statement": "Endurance estimates (45/60/75 kWh giving about 28/37/46 minutes) and phase allowances ($3-10k geometry, $8-25k mechanism, $15-60k site rover and scout) are unvalidated discussion figures, not quotes.",
+   "sources": [
+    {
+     "study": "bloomwing",
+     "page": 4
+    },
+    {
+     "study": "bloomwing",
+     "page": 12
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "MOB-07",
+   "domain": "MOBILITY",
+   "status": "SPEC",
+   "impl": "not_built",
+   "statement": "CAD-first workflow (FreeCAD/Onshape, OpenVSP, Blender renders from locked cameras, QA PASS/FAIL/UNKNOWN). Known packaging conflict to solve first: 5.2 m rotor spacing vs a 4.6 m road body.",
+   "sources": [
+    {
+     "study": "bloomwing",
+     "page": 3
+    },
+    {
+     "study": "bloomwing",
+     "page": 13
+    },
+    {
+     "study": "bloomwing",
+     "page": 16
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "MOB-08",
+   "domain": "MOBILITY",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Track utilization, hours saved, inspection quality and costs; never use infographic savings such as '20-40%' as returns.",
+   "sources": [
+    {
+     "study": "bloomwing",
+     "page": 11
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "LET-01",
+   "domain": "LET",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "L.E.T. nodes: Lumen (Crestline) for lab and spatial-UI work, Eon (Twentynine Palms) for physical testing, Transect (Kern + Fresno) as the mobile field node. They are not interchangeable: a prototype proven at Eon is not automatically safe or practical in occupied multifamily.",
+   "sources": [
+    {
+     "study": "system-architecture",
+     "page": 7
+    },
+    {
+     "study": "let-homes-threads",
+     "page": 6
+    }
+   ],
+   "where": [
+    "app/admin/let/",
+    "components/admin/LetNode.tsx"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "LET-02",
+   "domain": "LET",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Fresno is part of Transect, the Kern and Fresno circuit. L.E.T. stays three nodes: Lumen, Eon, Transect.",
+   "sources": [
+    {
+     "study": "let-homes-threads",
+     "page": 6
+    },
+    {
+     "study": "system-architecture",
+     "page": 7
+    }
+   ],
+   "where": [
+    "app/admin/let/"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "LET-03",
+   "domain": "LET",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "The Eon Labs site in Twentynine Palms is about 0.26 acre: 150 x 75 ft, about 11,250 sq ft. The city's written rules for it: setbacks of 25 ft front, 15 ft rear and 10 ft each side; at most 40% lot coverage, so about 4,500 sq ft of ground footprint; two paved parking spaces; one primary home, one ADU and one JADU of at most 500 sq ft inside the primary. The height limit is not yet known. The source poster's modular building of about 3,200 sq ft fits; a program that does not fit is checked under GOV-30. BloomWing's 20-acre test zones do not fit either: rover and drone testing needs a different, larger site.",
+   "sources": [
+    {
+     "study": "rosslyn-eon-lumen",
+     "page": 6
+    },
+    {
+     "study": "bloomwing",
+     "page": 10
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "LET-04",
+   "domain": "LET",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Eon's DNA is the E-plan (spine and three wings, PV shade canopy, desert planting); Lumen's is the L/tree section (warm interior over a technical base, cold-climate envelope). Never replace them with generic futuristic buildings.",
+   "sources": [
+    {
+     "study": "rosslyn-eon-lumen",
+     "page": 6
+    },
+    {
+     "study": "rosslyn-eon-lumen",
+     "page": 7
+    },
+    {
+     "study": "rosslyn-eon-lumen",
+     "page": 9
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "LET-05",
+   "domain": "LET",
+   "status": "PROPOSED",
+   "impl": "n/a",
+   "statement": "L.E.T./short-stay operating loop feeding AIM-B5R recalibration, with guest UI separate from PropOps8 operations, no guest surveillance, minimum data, offline check-in fallback and human vendor escalation. Poster metrics are simulated.",
+   "sources": [
+    {
+     "study": "let-homes-threads",
+     "page": 7
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "LET-06",
+   "domain": "LET",
+   "status": "PROPOSED",
+   "impl": "n/a",
+   "statement": "Smallest useful node kits: Eon and Lumen get one 43-55 in screen, a wall tablet, a local hub, site sensors and offline control; Transect uses laptop, phone, tablet, portable power and modular cameras.",
+   "sources": [
+    {
+     "study": "fast-slow-portfolio",
+     "page": 7
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "LET-07",
+   "domain": "LET",
+   "status": "SPEC",
+   "impl": "n/a",
+   "statement": "Big Guy Accessible (BGA) circulation and fixtures are a standing requirement; the exact dimensions are still to be set from users, use types and code.",
+   "sources": [
+    {
+     "study": "let-homes-threads",
+     "page": 6
+    },
+    {
+     "study": "let-homes-threads",
+     "page": 12
+    },
+    {
+     "study": "ca-infrastructure",
+     "page": 4
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-01",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "partial",
+   "statement": "Media pipeline: approved audio and stems, time segmentation, motion cues, EDO/Triadic pattern states, camera/light/environment layers, rendered clips. Events are deterministic on a checked audio timeline; never rely on a video prompt to 'follow the beat'.",
+   "sources": [
+    {
+     "study": "let-homes-threads",
+     "page": 9
+    },
+    {
+     "study": "triadic-dance8",
+     "page": 8
+    },
+    {
+     "study": "chronolayer",
+     "page": 12
+    }
+   ],
+   "where": [
+    "lib/dance8/authoring/validateCueMap.ts",
+    "lib/dance8/runtime/CutPlanner.ts",
+    "fixtures/cuemap-ghost-network-pilot.json"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-02",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Capture, project, narrative and musical clocks never mix, even when they share rendering code. Tiers share one schema, and the renderer cannot silently change geometry, risk states, evidence or choreography safety.",
+   "sources": [
+    {
+     "study": "chronolayer",
+     "page": 4
+    },
+    {
+     "study": "chronolayer",
+     "page": 11
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#CLOCKS"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-03",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Sync reference: 120 BPM at 24 fps is 12 frames per beat and 48 frames per 4/4 bar. Major mechanical motions are slower than beat transients; fast events are for light, projection and editing.",
+   "sources": [
+    {
+     "study": "triadic-dance8",
+     "page": 8
+    }
+   ],
+   "where": [
+    "lib/canon/rules.ts#framesPerBeat"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-04",
+   "domain": "DANCE8",
+   "status": "PROPOSED",
+   "impl": "n/a",
+   "statement": "1D-8D tiers (pulse, pattern, space, time, branching narrative, multisensory coupling, semantics, adaptive orchestration) as an interface taxonomy, not physical dimensions.",
+   "sources": [
+    {
+     "study": "chronolayer",
+     "page": 11
+    },
+    {
+     "study": "let-homes-threads",
+     "page": 9
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#DANCE8_TIERS"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-05",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Production ladder: budget 2D/2.5D first, modular 3D second, selective cinematic AI hero shots last. No cost-saving percentage is advertised without measurement.",
+   "sources": [
+    {
+     "study": "chronolayer",
+     "page": 12
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#VIDEO_PRODUCTION_LADDER"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-06",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Kirtled song-following: Tonnetz triads; R, L and P side crossings; R = kick, L = hi-hat, P = snare, leap = crash, as light cues only. RA travels, LA flips, KA spins, TI changes key only where the timeline does.",
+   "sources": [
+    {
+     "study": "kirtled",
+     "page": 2
+    },
+    {
+     "study": "kirtled",
+     "page": 3
+    },
+    {
+     "study": "kirtled",
+     "page": 4
+    }
+   ],
+   "where": [
+    "lib/dance8/harmony/",
+    "lib/dance8/contracts/harmony.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-07",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Canonical example: C, Em, G, Gm, G, Em, C crosses hi-hat, kick, snare, snare, kick, hi-hat with words RA, RA, LA, LA, RA, RA. Gm is chromatic, the relative minor of C is Am, and the diminished triad is omitted.",
+   "sources": [
+    {
+     "study": "kirtled",
+     "page": 2
+    },
+    {
+     "study": "kirtled",
+     "page": 4
+    }
+   ],
+   "where": [
+    "tests/dance8/kirtledCanon.test.ts",
+    "lib/canon/vocab.ts#KIRTLED_CANONICAL_SEQUENCE"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-08",
+   "domain": "DANCE8",
+   "status": "SPEC",
+   "impl": "not_built",
+   "statement": "Kirtled performance mode (not built): DO/STOMP replays the chord, FREEZE holds pads and mutes drums, BU/MU/SI/VE are reserved. MIDI routing CH1 piano, CH2 bass, CH3 pads, CH4 lead, CH10 drums, CH16 light cues.",
+   "sources": [
+    {
+     "study": "kirtled",
+     "page": 3
+    },
+    {
+     "study": "kirtled",
+     "page": 4
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#KIRTLED_MOVES"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-09",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Kirtled performance mode exports one standard multitrack MIDI file: five music tracks (piano CH1, bass CH2, pads CH3, lead CH4, drums CH10) and a separate light-cue track (CH16), not four-track MIDI. DASH is the name of FREEZE (a dash holds, as in notation, and pairs with DO as a dash with a dot), not an alias of JUMP, which stays TI.",
+   "sources": [
+    {
+     "study": "kirtled",
+     "page": 3
+    },
+    {
+     "study": "kirtled",
+     "page": 4
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#KIRTLED_MIDI_EXPORT",
+    "lib/canon/vocab.ts#KIRTLED_MOVES"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-10",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "partial",
+   "statement": "Kirtled diagrams (chord strip, transitions, drum taxonomy, labels) come from one version-controlled schema and are composited over scene art; a browser-only simulation precedes any building integration. Wordmark: K, R, L magenta; T gold; D teal; I, E white.",
+   "sources": [
+    {
+     "study": "kirtled",
+     "page": 6
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-11",
+   "domain": "DANCE8",
+   "status": "CONCEPT",
+   "impl": "n/a",
+   "statement": "Eight cybernetic dancers; skate-dance fusion (board-assisted freeze, handplant roll, kickflip sweep, floor carve) as one hybrid choreography; the Tri-Mop as a separate nonhuman three-strand dancer; six sets (EDO Breakyard Plaza, Waterway Halfpipe, Root-Column Forest, Macro Lattice Tunnel, Rooftop Canopy, Night Festival Arena).",
+   "sources": [
+    {
+     "study": "triadic-dance8",
+     "page": 10
+    },
+    {
+     "study": "triadic-dance8",
+     "page": 11
+    },
+    {
+     "study": "chronolayer",
+     "page": 10
+    },
+    {
+     "study": "let-homes-threads",
+     "page": 9
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-12",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Triadic World films follow a 90/10 contract: 90% native world, 10% human-facing film convention. The planet is the performer; no generic cyberpunk armour, unexplained humanoids or arbitrary geometry.",
+   "sources": [
+    {
+     "study": "triadic-dance8",
+     "page": 9
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-13",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "not_built",
+   "statement": "Dance8 deploys on its own Cloudflare account, separate from Pulse8 and from PropOps8's Netlify site. Its code stays in this repo until it deploys.",
+   "sources": [
+    {
+     "study": "system-architecture",
+     "page": 3
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-14",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Dance8 owns motion, scene and render jobs and approved media derivatives; it never reads property operations, tenant data or canonical media masters.",
+   "sources": [
+    {
+     "study": "system-architecture",
+     "page": 3
+    },
+    {
+     "study": "chronolayer",
+     "page": 10
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-16",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Skaters play Kirtled in song-following mode: one trick per chord change, landing on it. RA is a floor carve, LA a kickflip sweep, KA a handplant roll or 180/360 spin, TI (and a leap too far for the tempo) a big ollie leap, and a held chord a board-assisted freeze. Tricks stay slower than the beat (D8-03), so faster changes show as floor light only; tricks never make sound (performance mode is D8-08).",
+   "sources": [
+    {
+     "study": "kirtled",
+     "page": 2
+    },
+    {
+     "study": "kirtled",
+     "page": 3
+    },
+    {
+     "study": "triadic-dance8",
+     "page": 10
+    },
+    {
+     "study": "triadic-dance8",
+     "page": 11
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#KIRTLED_SKATE_TRICKS",
+    "lib/dance8/harmony/skateTricks.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-17",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "The owner's filmed dance is read as Kirtled move words once the take is synced to the song's beat grid (capture and musical clocks stay apart, D8-02): one foot hitting down hard on a beat is DO, the hips moving at least half a body-width within a bar RA, the hips changing level without travelling LA, a turn of 180 degrees or more within a bar KA, both feet leaving the floor TI, and holding still for a beat or more FREEZE. A beat the camera cannot read is unknown, never guessed. The video and body data stay on the owner's computer and out of the repo.",
+   "sources": [
+    {
+     "study": "kirtled",
+     "page": 3
+    },
+    {
+     "study": "kirtled",
+     "page": 4
+    },
+    {
+     "study": "triadic-dance8",
+     "page": 10
+    },
+    {
+     "study": "triadic-dance8",
+     "page": 11
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#KIRTLED_BODY_MOVES",
+    "lib/dance8/moves/words.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-18",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "The owner's dance styles the skaters without changing which trick lands on which chord change (D8-16): how far he turns picks the KA handplant roll, 180 or 360; his jump height sets the TI ollie size; his freeze sets the HOLD freeze pose; his energy sets how many skaters do the trick (solo, half the crew or the whole crew); and his travel sets which way the crew carves between tricks.",
+   "sources": [
+    {
+     "study": "triadic-dance8",
+     "page": 10
+    },
+    {
+     "study": "triadic-dance8",
+     "page": 11
+    },
+    {
+     "study": "kirtled",
+     "page": 2
+    },
+    {
+     "study": "kirtled",
+     "page": 3
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#KIRTLED_SKATE_FROM_DANCE",
+    "lib/dance8/moves/skaters.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-19",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Where a song departs slightly from its own rhythm, each CHOIR8 dancer chooses which hit to land on: on the beat, with the music's own hit when it is pushed or dragged, on the 'and' when the accent moves off the beat, or holding through a dropped beat. The feel is read from the onset pattern in the song's Stuttr analysis against the song's own habit at that place in the bar; unknown is never guessed, and where the song is steady everyone lands on the beat. Four flow rules hold every choice: the first count of every phrase is shared, on the beat or with its hit and never on the 'and'; a landing leaves at least half a count before the next beat; never two holds in a row; landings on one count stay within half a count of each other. Choices are seeded: the same song and variation number give the same choices, and another number gives another set under the same rules. The choir and the skater lean half as far toward a liberty as the soloist and the breaker, and a liberty just taken is damped so choices alternate. Landing changes timing only: what each role does on a count and the skaters' tricks on chord changes (D8-16) are unchanged.",
+   "sources": [
+    {
+     "study": "triadic-dance8",
+     "page": 8
+    },
+    {
+     "study": "chronolayer",
+     "page": 12
+    }
+   ],
+   "where": [
+    "lib/dance8/motion/beatFeel.ts",
+    "lib/dance8/motion/landing.ts",
+    "docs/DANCE8_SPEC.md"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-20",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Every Kirtled image, page and prompt draws the six moves from one table (vocab KIRTLED_MOVE_TABLE). On the floor: DO (STOMP) stays on the triangle and replays its chord; RA (ROLL) travels to a connected triangle; LA (FLIP) switches major and minor on the same root; KA (SPIN) orbits a shared corner; TI (JUMP) changes key and is the only move that does; DASH (FREEZE) holds the chord and pads and mutes the drums. DO and DASH belong to performance mode (D8-08, not built). On the instrument: strike the lit triangle, slide to the next, flip it over its root-to-fifth edge, circle one corner, jump to the same shape in the new key, press and hold. The dancer's moves are D8-17's, the skater's D8-16's, and the drum is always the crossed side's (D8-06), never the word's. Each move takes its letter's wordmark colour (D8-10): DO and DASH teal, RA, LA and KA magenta, TI gold.",
+   "sources": [
+    {
+     "study": "kirtled",
+     "page": 2
+    },
+    {
+     "study": "kirtled",
+     "page": 3
+    },
+    {
+     "study": "kirtled",
+     "page": 4
+    },
+    {
+     "study": "kirtled",
+     "page": 6
+    },
+    {
+     "study": "triadic-dance8",
+     "page": 10
+    },
+    {
+     "study": "triadic-dance8",
+     "page": 11
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#KIRTLED_MOVE_TABLE",
+    "tests/dance8/kirtledCanon.test.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-21",
+   "domain": "DANCE8",
+   "status": "SPEC",
+   "impl": "partial",
+   "statement": "The Kirtled instrument (CONCEPTUAL, TRI-06) is a Y of three equal arms at 120 degrees around a hub, each arm one strip of eight triangles: the three R and P cycles of the 24 triads. From the hub out, arm A is C, Am, A, F#m, F#, Ebm, Eb, Cm; arm B Db, Bbm, Bb, Gm, G, Em, E, Dbm; arm C D, Bm, B, Abm, Ab, Fm, F, Dm. R and P stay on an arm and L always leaves it, so LA and an R-side RA step along the strip and an L-side RA crosses to another arm; transposing by 3 or 6 semitones stays on the arm, by 1, 2, 4 or 5 moves it. Each strip is a loop: its end triangles are P neighbours. The stage uses the same layout (eight 2.55 m triangles fill a 4.0 by 11.46 m arm). Button and toggle designs are not used, since they cannot show a triangle, a corner or an edge.",
+   "sources": [
+    {
+     "study": "kirtled",
+     "page": 2
+    },
+    {
+     "study": "kirtled",
+     "page": 3
+    },
+    {
+     "study": "kirtled",
+     "page": 6
+    },
+    {
+     "study": "let-homes-threads",
+     "page": 11
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#KIRTLED_ARMS",
+    "lib/dance8/harmony/arms.ts",
+    "tests/dance8/kirtledArms.test.ts"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-22",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "The Kirtled trio are three fictional performer roles, never real people: EDO EDO BOY (lead rapper and rhythmic architect, low register), NIKA NIKA (melodic counterpoint and precision rapper, crystalline alto) and IARA IARA (rhythmic hook leader and improvisational rapper, commanding mezzo). Low to high they hold the corners of one triangle (A, C and E on the Dance8 harmony map), so one singer moves at each chord change. Their colours are teal, magenta and gold, from the wordmark; TRIADIC.FORM role words are never attached to them (TRI-03). Their three artist cards of November 2026 are the reference looks, and 'Meet the Trio V1' is retired. Their voices come only from a private, approved voice map; a singer is never identified from audio, and no voice is cloned without consent.",
+   "sources": [
+    {
+     "study": "kirtled",
+     "page": 2
+    },
+    {
+     "study": "kirtled",
+     "page": 6
+    },
+    {
+     "study": "triadic-dance8",
+     "page": 10
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#KIRTLED_TRIO"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-23",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Album names: TIME AND SOUND is the typed title (its own words write the music of FOUR FLOORS verse 4, so it is never retyped as 'Time × Sound'); 'Time × Sound' appears only in the logo lockup; 'Time × Sound × Movement' names the album and its dance together; 'Live Motion' names the live show.",
+   "sources": [
+    {
+     "study": "kirtled",
+     "page": 6
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-24",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "EDO EDO BOY is the seated Kirtled player: on camera in the music videos (the instrument cameras CAM-KIR-01 and CAM-KIR-02), on the Time × Sound poster, in Live Motion and in the Kirtled Loop, in the look of his artist card. Stuttr is a separate character and keeps his own look; the two are never merged.",
+   "sources": [
+    {
+     "study": "kirtled",
+     "page": 2
+    },
+    {
+     "study": "kirtled",
+     "page": 6
+    },
+    {
+     "study": "triadic-dance8",
+     "page": 10
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#KIRTLED_PLAYER",
+    "lib/dance8/harmony/eventMap.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-25",
+   "domain": "DANCE8",
+   "status": "SPEC",
+   "impl": "partial",
+   "statement": "Dance8 may draw an optional, deterministic visual reaction layer (Genome Loom, Algorithmic Cypher, Resonance Chamber) over approved footage, from a feature track Stuttr measured and saved (loudness and band energy per frame; Dance8 never opens the master, D8-14), on the musical clock (D8-02). Every event records its source hash, musical time, family, seed, evidence state and reviewer. Energy peaks are drawn as light, never as beats; a beat, chord change, move word or lyric chop is drawn only when a named person verified it, and is otherwise HOLD and draws nothing. The layer is a visual effect: it never claims instrument control, live sensing, laboratory measurement or remixing, never alters a master, the audio or D8-06, D8-16 and D8-17, and always has a reduced-motion version and an off switch.",
+   "sources": [
+    {
+     "study": "chronolayer",
+     "page": 12
+    },
+    {
+     "study": "triadic-dance8",
+     "page": 8
+    },
+    {
+     "study": "kirtled",
+     "page": 6
+    }
+   ],
+   "where": [
+    "lib/dance8/reaction/plan.ts",
+    "lib/dance8/reaction/render.ts",
+    "lib/dance8/reactionPipeline.ts",
+    "lib/stuttr/visualFeatures.ts",
+    "tests/dance8/reaction.test.ts",
+    "docs/DANCE8_REACTION_LAYER.md"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-26",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "partial",
+   "statement": "Dance8 Atlas (KIRTLED Global Resonance Network) is the geographic and cultural layer inside Dance8, never a separate app. Its registry, not the map art, is authoritative: 18 nodes, each with a geographic identifier, its level (city or country, plotted at the capital), coordinates, and separately an optional expression word (D8-27). The map image stays the visual concept. A node's cultural profile is empty until each entry carries provenance and a review status; a name, a shared word or nearness never makes two places culturally the same. Gaps are recorded (ATLAS_OPEN), never guessed.",
+   "sources": [
+    {
+     "study": "dance8-atlas",
+     "page": 1
+    },
+    {
+     "study": "dance8-atlas",
+     "page": 7
+    },
+    {
+     "study": "dance8-atlas",
+     "page": 9
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#ATLAS_NODES",
+    "lib/dance8/atlas.ts",
+    "docs/dance8/ATLAS.md"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-27",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Five Notes. One World. Infinite Intelligence. The five Kirtled words carry Atlas meanings: KA Initiate (courage, knowledge, connection), RA Adapt (resilience, reach, renewal), LA Express (light, life, liberation), TI Transition (time, transition, transformation), DO Resolve (dominion, discovery, divinity). They keep their move roles and wordmark colours (D8-10, D8-18); DASH has no Atlas meaning. IR (reflect, integrate, regenerate) is the recursive intelligence layer that evaluates each cycle and informs the next: violet, never a sixth note, move or pitch.",
+   "sources": [
+    {
+     "study": "dance8-atlas",
+     "page": 1
+    },
+    {
+     "study": "dance8-atlas",
+     "page": 9
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#ATLAS_EXPRESSIONS",
+    "lib/canon/vocab.ts#ATLAS_IR"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-28",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "partial",
+   "statement": "Atlas compositions run on routes of three distinct nodes. The EDO origin triangle (Benin City, Republic of Benin, Lagos; edges Heritage, Exchange, Innovation) is the first test cell and a research structure, not a claim of one shared culture. The other routes are Liberation (Benin City, Lagos, Los Angeles), Machine (Dortmund, Rotterdam, Tijuana), Resonance (Rabat, Tehran, Kabul), Rhythm (Kansas City, Raleigh, Leeds) and Earth (Kathmandu, Timor-Leste, Kiribati).",
+   "sources": [
+    {
+     "study": "dance8-atlas",
+     "page": 3
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#ATLAS_ROUTES",
+    "lib/canon/vocab.ts#ATLAS_ORIGIN_FUNCTIONS",
+    "lib/dance8/atlas.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-29",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "not_built",
+   "statement": "Atlas has three modes: I Explore (a node's traditions, movement vocabulary, culture and Pure AI compositions), II Compose (three nodes into a brief with Kirtled-validated harmony and Dance8 choreography), III Perform (through the Kirtled surface and human, wireframe or simulated robotic dancers). Perform uses only events that passed Kirtled and Dance8 validation; Atlas calls the existing validators and never duplicates or changes them.",
+   "sources": [
+    {
+     "study": "dance8-atlas",
+     "page": 2
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#ATLAS_MODES"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-30",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Each node grows a versioned profile across eight dimensions: harmonic, temporal, kinetic, geometric, linguistic, cultural, technological and environmental. Only what can be measured is a number; context stays as attributed text. The seven Pure AI embodiments are channels of expression for any node, not new artists; the three artist families are unchanged; 18 × 7 × 8 = 1,008 is research space, not a production list.",
+   "sources": [
+    {
+     "study": "dance8-atlas",
+     "page": 4
+    },
+    {
+     "study": "dance8-atlas",
+     "page": 6
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#ATLAS_DIMENSIONS"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-31",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "partial",
+   "statement": "Atlas is built in levels, each proved before the next: LOD-0 the registry (local data, no paid API, no new database or map service); LOD-1 one origin-triangle composition (three nodes, a brief, validated harmony and choreography); LOD-2 synchronised audio, MIDI, Kirtled contacts and motion with full provenance. Acceptance: geographic integrity (every node unique and correctly placed), harmonic integrity (every played Kirtled event passes canon) and movement integrity (contact timing, triangle and Dance8 decisions auditable). Prove one node, one motif and one movement event before scaling.",
+   "sources": [
+    {
+     "study": "dance8-atlas",
+     "page": 7
+    },
+    {
+     "study": "dance8-atlas",
+     "page": 10
+    }
+   ],
+   "where": [
+    "lib/dance8/atlas.ts",
+    "tests/dance8/atlas.test.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-32",
+   "domain": "DANCE8",
+   "status": "LOCKED",
+   "impl": "not_built",
+   "statement": "EDO The Legacy opens with the Atlas sequence (46 s): the planetary network, the origin triangle, atomic reduction into the Kirtled instrument, Siren on Kirtled with only validated contacts lighting single triangles, the wireframe dancer revealing the same performance, and regeneration through IR. It is a storyboard reference: Siren's locked look and the Kirtled design are unchanged, and other songs may reuse it with their own nodes lit.",
+   "sources": [
+    {
+     "study": "dance8-atlas",
+     "page": 5
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#ATLAS_LEGACY_SCENES"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-33",
+   "domain": "DANCE8",
+   "status": "PROPOSED",
+   "impl": "not_built",
+   "statement": "A physical Kirtled player is built instrument first: a stationary core with one contact actuator for each of the 24 triangles, driven by a validated, precompiled event file on a local clock, with an independent hardware stop. The body, shell and Dance8 motion are a separate layer outside the music and safety loop. Only a sensor or trusted pad event certifies a contact. It is proved one pad, then one arm, then all 24.",
+   "sources": [
+    {
+     "study": "kirtled-player",
+     "page": 1
+    },
+    {
+     "study": "kirtled-player",
+     "page": 2
+    },
+    {
+     "study": "kirtled-player",
+     "page": 6
+    },
+    {
+     "study": "kirtled-player",
+     "page": 18
+    }
+   ],
+   "where": [
+    "docs/dance8/CYBERNETIC_PLAYER.md"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-34",
+   "domain": "DANCE8",
+   "status": "OPEN",
+   "impl": "n/a",
+   "statement": "Pad interface of a physical Kirtled instrument: what one triangle triggers, its dimensions and positions, trigger force and travel, safe impact speed, electrical interface, simultaneous contacts, and whether the surface carries a person. No actuator is chosen before these are set.",
+   "sources": [
+    {
+     "study": "kirtled-player",
+     "page": 2
+    },
+    {
+     "study": "kirtled-player",
+     "page": 16
+    },
+    {
+     "study": "kirtled-player",
+     "page": 17
+    }
+   ],
+   "where": [
+    "docs/dance8/CYBERNETIC_PLAYER.md"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-35",
+   "domain": "DANCE8",
+   "status": "RESEARCH",
+   "impl": "n/a",
+   "statement": "Player trade study, supplier prices, cost tiers, failure modes, acceptance targets and safety standards. Prices and standards are the study's, not checked here; none is a quote, a purchase list or a certification finding.",
+   "sources": [
+    {
+     "study": "kirtled-player",
+     "page": 3
+    },
+    {
+     "study": "kirtled-player",
+     "page": 4
+    },
+    {
+     "study": "kirtled-player",
+     "page": 7
+    },
+    {
+     "study": "kirtled-player",
+     "page": 9
+    },
+    {
+     "study": "kirtled-player",
+     "page": 13
+    },
+    {
+     "study": "kirtled-player",
+     "page": 15
+    }
+   ],
+   "where": [
+    "docs/dance8/CYBERNETIC_PLAYER.md"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-36",
+   "domain": "DANCE8",
+   "status": "CONCEPT",
+   "impl": "n/a",
+   "statement": "Cybernetic dancer boards (museum, music school, residence, performance building, cutaway, exploded assembly, production unit). Their dimensions, masses, battery, noise and rating figures are illustrative art and never specifications (GOV-17).",
+   "sources": [
+    {
+     "study": "kirtled-player",
+     "page": 17
+    }
+   ],
+   "where": [
+    "docs/dance8/CYBERNETIC_PLAYER.md"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "D8-15",
+   "domain": "DANCE8",
+   "status": "PROPOSED",
+   "impl": "n/a",
+   "statement": "BeatLens music-video UI (audio segments, pattern library, performers, camera and stage controls, budget-aware export) with an editable style recipe: pattern family, layer, location, performer count, intensity, camera grammar, lighting, palette, timing, aspect ratio, quality.",
+   "sources": [
+    {
+     "study": "chronolayer",
+     "page": 12
+    },
+    {
+     "study": "chronolayer",
+     "page": 15
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "STU-01",
+   "domain": "STUTTR",
+   "status": "LOCKED",
+   "impl": "partial",
+   "statement": "Preserve the highest-quality source: native Suno stems or the original WAV first. Converting a lossy file never recovers detail. Keep an untouched master and render stems to WAV for editing.",
+   "sources": [
+    {
+     "study": "suno-stems",
+     "page": 1
+    },
+    {
+     "study": "suno-stems",
+     "page": 3
+    }
+   ],
+   "where": [
+    "lib/stuttr/library.ts",
+    "lib/stuttr/commands.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "STU-02",
+   "domain": "STUTTR",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Rights gate before public or commercial use: music licences, performer likeness rights and platform terms. Suno features vary by tier and must be checked in the account.",
+   "sources": [
+    {
+     "study": "suno-stems",
+     "page": 3
+    },
+    {
+     "study": "suno-stems",
+     "page": 5
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "STU-03",
+   "domain": "STUTTR",
+   "status": "PROPOSED",
+   "impl": "unchecked",
+   "statement": "Store WAV stems, align time zero, annotate BPM, tempo changes and cue points; separate musical source assets from show-control commands.",
+   "sources": [
+    {
+     "study": "suno-stems",
+     "page": 4
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "STU-04",
+   "domain": "STUTTR",
+   "status": "OPEN",
+   "impl": "n/a",
+   "statement": "Where Stuttr assets are stored, and the track-by-track rights and provenance chain.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 9
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "STU-05",
+   "domain": "STUTTR",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Stuttr is content, culture and marketing, never building control or life-safety AI. Media on a facade is an overlay that respects historic geometry and keeps windows, sightlines, balconies and egress clear.",
+   "sources": [
+    {
+     "study": "sears-la",
+     "page": 10
+    },
+    {
+     "study": "mural-transit",
+     "page": 5
+    },
+    {
+     "study": "suno-stems",
+     "page": 5
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "ST8-01",
+   "domain": "STATE8",
+   "status": "PROPOSED",
+   "impl": "n/a",
+   "statement": "State8 STUTTR Spies audiobook information architecture: missions and episodes, characters and voices, locations and vehicles, sound cues and decision traces, timeline and evidence clips. Fictional labels are never operational records.",
+   "sources": [
+    {
+     "study": "chronolayer",
+     "page": 10
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#STATE8_STUTTR_CATEGORIES"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "ST8-02",
+   "domain": "STATE8",
+   "status": "SPEC",
+   "impl": "unchecked",
+   "statement": "State8's hero is audio-reactive pattern animation driven by real analysis values, kept distinct from analysis output. Primary controls: Record, Upload, Play, Repeat.",
+   "sources": [
+    {
+     "study": "plate8-suite",
+     "page": 4
+    },
+    {
+     "study": "plate8-suite",
+     "page": 8
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "PL8-01",
+   "domain": "PLATE8",
+   "status": "SPEC",
+   "impl": "not_built",
+   "statement": "One shell for all six instruments: InstrumentHeader, InstrumentStage, PrimaryControls, KeyMetrics, SecondaryPanel, Plate8 Lens, GlobalNav. One dominant action per screen; mobile reflows instead of miniaturizing.",
+   "sources": [
+    {
+     "study": "plate8-suite",
+     "page": 2
+    },
+    {
+     "study": "plate8-suite",
+     "page": 5
+    },
+    {
+     "study": "plate8-suite",
+     "page": 6
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#PLATE8_SHELL"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "PL8-02",
+   "domain": "PLATE8",
+   "status": "SPEC",
+   "impl": "not_built",
+   "statement": "One suite-level Claude Lens with four stable intents: Explain, Explore, Create, Compare. The app supplies the object being interpreted.",
+   "sources": [
+    {
+     "study": "plate8-suite",
+     "page": 5
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#PLATE8_LENS_INTENTS"
+   ],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "PL8-03",
+   "domain": "PLATE8",
+   "status": "SPEC",
+   "impl": "unchecked",
+   "statement": "Mate8: AI-GM vs AI-GM board with the Sword & Shield diagram below, Stockfish authoritative. Skate8: track telemetry above an algorithm diagram from real controller state. Plate8: flat, front-facing 2D plates. Slate8 and Late8 keep their behaviour.",
+   "sources": [
+    {
+     "study": "plate8-suite",
+     "page": 4
+    },
+    {
+     "study": "plate8-suite",
+     "page": 8
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "PL8-04",
+   "domain": "PLATE8",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Motion is semantic: waveforms move because audio changed, highlights because the position changed, trajectories because the vehicle moved. No decorative motion.",
+   "sources": [
+    {
+     "study": "plate8-suite",
+     "page": 6
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "PL8-05",
+   "domain": "PLATE8",
+   "status": "SPEC",
+   "impl": "unchecked",
+   "statement": "The inspirational Horizon page is built last, after the operational screens are stable.",
+   "sources": [
+    {
+     "study": "plate8-suite",
+     "page": 7
+    },
+    {
+     "study": "plate8-suite",
+     "page": 8
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "PL8-06",
+   "domain": "PLATE8",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Plate's accent never uses a semantic state colour; magenta (#F96DF2) is retired for Plate. Any future Plate colour also avoids yellow and brown (Plate8 rule) and the other five instruments' accents.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 6
+    }
+   ],
+   "where": [
+    "public/plate/index.html",
+    "docs/PLATE8_SPEC.md (section 8b)",
+    "scripts/plate8/regress3.cjs"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "PL8-08",
+   "domain": "PLATE8",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Plate's accent is platinum white #E8ECF5 (tint #FFFFFF, ink #141821, deep #8A93A6, pressed #22252E): the plate's own colour, with no state meaning.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 6
+    }
+   ],
+   "where": [
+    "public/plate/index.html",
+    "docs/PLATE8_SPEC.md (section 8b)"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "PL8-07",
+   "domain": "PLATE8",
+   "status": "OPEN",
+   "impl": "n/a",
+   "statement": "Whether Plate8 stays admin-only or gets a public route.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 9
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "PL8-09",
+   "domain": "PLATE8",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "The Stuttr Spies audiobook plays on Late8. Its audio and manifest live in Cloudflare R2, never in git; only chapters marked approved with cleared rights are published (STU-02), and the read-along follows the narration's own timing, never a model's.",
+   "sources": [
+    {
+     "study": "chronolayer",
+     "page": 10
+    },
+    {
+     "study": "suno-stems",
+     "page": 3
+    }
+   ],
+   "where": [
+    "lib/late8/audiobook.ts",
+    "lib/stuttr/audiobookCommands.ts",
+    "components/plate8/late8/AudiobookPlayer.tsx",
+    "app/api/late8/audiobook/route.ts"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "VIS-01",
+   "domain": "VISUAL",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Operational palette: navy #1B243D ground, slate #5C6478 neutral, cool gray #E9EBEF labels, cyan #3DDCE8 on-plan, magenta #E92AD6 exposure/loss, magenta light #C21FB0 risk on light grounds. Gold appears only as a material or named reference, never as a status.",
+   "sources": [
+    {
+     "study": "chronolayer",
+     "page": 7
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#CANON_COLORS",
+    "docs/aim-b5r/visual-archive/README.md",
+    "components/admin/LetNode.module.css"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "VIS-02",
+   "domain": "VISUAL",
+   "status": "LOCKED",
+   "impl": "partial",
+   "statement": "Semantic state colours stay distinct from identity colours. Colour never stands alone: every status needs a readable label, a stable icon, accessible contrast, a reduced-motion option and a persistent event record.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 6
+    },
+    {
+     "study": "system-architecture",
+     "page": 9
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#SEMANTIC_STATES"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "VIS-03",
+   "domain": "VISUAL",
+   "status": "OPEN",
+   "impl": "n/a",
+   "statement": "Amber (maintenance) and green (verified/complete) have no canonical hex value yet.",
+   "sources": [
+    {
+     "study": "propops8-reliability",
+     "page": 6
+    },
+    {
+     "study": "system-architecture",
+     "page": 9
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "VIS-04",
+   "domain": "VISUAL",
+   "status": "LOCKED",
+   "impl": "unchecked",
+   "statement": "Six publication blockers stay HOLD until the artwork itself is fixed: fabricated L.E.T. dashboard metrics; 'AIM-BSR' and 'intulligence'; the duplicated Step 4 on the Mobile Field Node; medical claims on the pets/inclusive-fit board; the Airbnb logo; untested pavilion claims. Editing a caption does not close an image defect.",
+   "sources": [
+    {
+     "study": "kern-fresno-phase1",
+     "page": 3
+    }
+   ],
+   "where": [
+    "docs/aim-b5r/visual-archive/"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "VIS-05",
+   "domain": "VISUAL",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "No-drift rules for site imagery: preserve source identity; label original, interpretation and insertion separately; fewer, larger views; respect climate logic; keep the AIM visual language; no invented efficiencies, costs, robot specs, approvals or 'existing' features.",
+   "sources": [
+    {
+     "study": "rosslyn-eon-lumen",
+     "page": 9
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "VIS-06",
+   "domain": "VISUAL",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "PosterStack layers L1 source evidence to L7 editorial labels, in Architectural, Intelligence and Cinematic modes. Safety indicators and evidence warnings override cosmetic order; LOUD and QUIET treatments never blur.",
+   "sources": [
+    {
+     "study": "chronolayer",
+     "page": 3
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#PRESENTATION_MODES"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "VIS-07",
+   "domain": "VISUAL",
+   "status": "SPEC",
+   "impl": "not_built",
+   "statement": "Every poster or twin view is reproducible from a versioned scene: source registry, evidence objects, simulation run, scene record (scene, property, camera, coordinate frame, clock type, view mode, sources, layers) and a publish record.",
+   "sources": [
+    {
+     "study": "chronolayer",
+     "page": 9
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "VIS-08",
+   "domain": "VISUAL",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "Visual concept archive: every generated image matched to a real file and a register row with provenance, version, application, evidence status, corrections and publication approval. Design intent stays separate from deployed capability.",
+   "sources": [
+    {
+     "study": "kern-fresno-phase1",
+     "page": 3
+    }
+   ],
+   "where": [
+    "docs/aim-b5r/visual-archive/image_register.csv",
+    "docs/aim-b5r/visual-archive/README.md"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "VIS-09",
+   "domain": "VISUAL",
+   "status": "OPEN",
+   "impl": "n/a",
+   "statement": "Authoritative vector logos and palettes for AIM, Eon, Lumen, Transect, PropOps8 and AIM-B5R; rendered logos are approximations until then.",
+   "sources": [
+    {
+     "study": "let-homes-threads",
+     "page": 12
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "VIS-10",
+   "domain": "VISUAL",
+   "status": "PROPOSED",
+   "impl": "n/a",
+   "statement": "ChronoLens transitions (ChronoWipe, ChronoGhost, ChronoStack, ChronoPulse, ChronoCompare) work only on date-registered, spatially registered sources; a gradient is not a time measurement.",
+   "sources": [
+    {
+     "study": "chronolayer",
+     "page": 4
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "VIS-11",
+   "domain": "VISUAL",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "The official AIM logo is the design built from Voronoi triangular tessellations. It stays invariant (EDO-08); renders that show any other AIM mark are approximations to replace.",
+   "sources": [
+    {
+     "study": "let-homes-threads",
+     "page": 12
+    },
+    {
+     "study": "edo-surface",
+     "page": 7
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "PUR-01",
+   "domain": "PURE",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Pure sits at the governed interface between observation, rules, actions and human approval. It reads evidence and queues bounded actions; it never silently gains broad access to property records, publishes financial decisions, changes authentication or releases funds.",
+   "sources": [
+    {
+     "study": "system-architecture",
+     "page": 9
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "PUR-02",
+   "domain": "PURE",
+   "status": "OPEN",
+   "impl": "n/a",
+   "statement": "Which Pure actions are read-only, propose-only, or write with explicit approval.",
+   "sources": [
+    {
+     "study": "system-architecture",
+     "page": 10
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "PUR-03",
+   "domain": "PURE",
+   "status": "PROPOSED",
+   "impl": "n/a",
+   "statement": "Minimum autonomy stack: Spatial Assessor, Logic Router (n8n), Execution Engine, Truth Ledger (append-only event history), Conflict Node (pause with reason codes), Anomaly Delta.",
+   "sources": [
+    {
+     "study": "system-architecture",
+     "page": 5
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "PUR-04",
+   "domain": "PURE",
+   "status": "PROPOSED",
+   "impl": "n/a",
+   "statement": "Revenue-gated hardware, cloud-first: laptop baseline; an always-on mini PC and UPS at the first revenue gate; storage and a lab display kit at the data gate; a GPU only if measured local inference beats cloud cost, latency or privacy.",
+   "sources": [
+    {
+     "study": "fast-slow-portfolio",
+     "page": 6
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "PUR-05",
+   "domain": "PURE",
+   "status": "PROPOSED",
+   "impl": "n/a",
+   "statement": "Tool roles: ChatGPT and Perplexity return research rows; Claude reconciles contracts and keeps the conflict ledger; Copilot writes validators, deterministic code and tests; the owner and experts own thresholds and approvals.",
+   "sources": [
+    {
+     "study": "five-market-vault",
+     "page": 9
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "WAR-01",
+   "domain": "WARDROBE",
+   "status": "RESEARCH",
+   "impl": "n/a",
+   "statement": "Seamless Threads: body-mapped garments, passive first, then modular, then experimental. Garments work with batteries removed and offline; body data needs consent; no medical, self-healing or climate-control claims without tests.",
+   "sources": [
+    {
+     "study": "let-homes-threads",
+     "page": 8
+    },
+    {
+     "study": "fast-slow-portfolio",
+     "page": 5
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "WAR-02",
+   "domain": "WARDROBE",
+   "status": "PROPOSED",
+   "impl": "n/a",
+   "statement": "AIM wardrobe: black exterior, tonal original AIM repeat, removable EDO-printed lining; four layers L0 base, L1 mid, L2 shell, L3 EDO liner (decorative, never the weather barrier).",
+   "sources": [
+    {
+     "study": "fast-slow-portfolio",
+     "page": 3
+    },
+    {
+     "study": "fast-slow-portfolio",
+     "page": 4
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "WAR-03",
+   "domain": "WARDROBE",
+   "status": "PROPOSED",
+   "impl": "n/a",
+   "statement": "Interior brand colours: cyan intelligence and navigation, magenta media and creation, gold capital and authority, orange/rust field making, deep blue analysis, earth/green resilience. Brand meanings only, not semantic states.",
+   "sources": [
+    {
+     "study": "fast-slow-portfolio",
+     "page": 3
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "WLD-01",
+   "domain": "WORLD",
+   "status": "CONCEPT",
+   "impl": "n/a",
+   "statement": "Triadic Planet is fiction: realms SOL, AQUA and UMBRA; Earth's 118 elements; a fictional dry-air mix of N2 76.50%, O2 22.00%, Ar 1.10%, CO2 0.06%, Ne 0.30%, traces 0.04%.",
+   "sources": [
+    {
+     "study": "let-homes-threads",
+     "page": 5
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "WLD-02",
+   "domain": "WORLD",
+   "status": "LOCKED",
+   "impl": "n/a",
+   "statement": "Story canon: the six native species keep distinct body plans (Tri-Kin Glider, Meshback Grazer, Lattice Sentinel, Reef Weaver, Swarm Pearl, Symbiotic Builder). Inhabitants (Solari, Aerin, Lystri, Brax, Nereid, Shade, Pix), fauna (Vylo, Terran Beast) and visitors (Human Prime, AIM Synth) never silently replace them.",
+   "sources": [
+    {
+     "study": "let-homes-threads",
+     "page": 5
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.19.0",
+   "id": "WLD-03",
+   "domain": "WORLD",
+   "status": "CONCEPT",
+   "impl": "n/a",
+   "statement": "TRIA / Zero Seam (an AI act whose fashion changes with climate and music) and the triadic skateboard are concepts, not releases or rideable specifications.",
+   "sources": [
+    {
+     "study": "let-homes-threads",
+     "page": 9
+    }
+   ],
+   "where": [],
+   "changes_require": [
+    "version_increment",
+    "regression_tests"
+   ]
+  }
+ ]
+}

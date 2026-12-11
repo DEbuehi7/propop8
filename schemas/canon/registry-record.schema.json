@@ -1,0 +1,130 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "$id": "https://aim2030app.com/schemas/canon/registry-record.schema.json",
+ "title": "AIM canon registry record (AAR-style proposed contract, schema_version 1.0)",
+ "description": "One canon entry as a plain record. Generated from lib/canon/register.ts; the registry itself stays in TypeScript and locked by hash. Changing a LOCKED record needs the owner's approval, a CANON_VERSION bump and a regenerated lock.",
+ "type": "object",
+ "required": [
+  "registry",
+  "schema_version",
+  "canon_version",
+  "id",
+  "domain",
+  "status",
+  "impl",
+  "statement",
+  "sources",
+  "where",
+  "changes_require"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "registry": {
+   "type": "string",
+   "const": "AIM_CANON"
+  },
+  "schema_version": {
+   "type": "string",
+   "const": "1.0"
+  },
+  "canon_version": {
+   "type": "string",
+   "pattern": "^\\d+\\.\\d+\\.\\d+$"
+  },
+  "id": {
+   "type": "string",
+   "pattern": "^[A-Z0-9]+-\\d{2,3}$"
+  },
+  "domain": {
+   "type": "string",
+   "enum": [
+    "GOVERNANCE",
+    "PROPOPS8",
+    "AIM_B5R",
+    "INFRA",
+    "EDO_PATTERN",
+    "TRIADIC",
+    "ROBOTICS",
+    "MOBILITY",
+    "LET",
+    "DANCE8",
+    "STUTTR",
+    "STATE8",
+    "PLATE8",
+    "VISUAL",
+    "PURE",
+    "WARDROBE",
+    "WORLD"
+   ]
+  },
+  "status": {
+   "type": "string",
+   "enum": [
+    "LOCKED",
+    "SPEC",
+    "PROPOSED",
+    "RESEARCH",
+    "CONCEPT",
+    "OPEN",
+    "CONFLICT"
+   ]
+  },
+  "impl": {
+   "type": "string",
+   "enum": [
+    "built",
+    "partial",
+    "not_built",
+    "n/a",
+    "unchecked"
+   ]
+  },
+  "statement": {
+   "type": "string",
+   "minLength": 10
+  },
+  "sources": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "study",
+     "page"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "study": {
+      "type": "string",
+      "minLength": 2
+     },
+     "page": {
+      "type": "integer",
+      "minimum": 1
+     }
+    }
+   }
+  },
+  "where": {
+   "type": "array",
+   "uniqueItems": true,
+   "items": {
+    "type": "string",
+    "minLength": 2
+   }
+  },
+  "changes_require": {
+   "type": "array",
+   "minItems": 2,
+   "uniqueItems": true,
+   "items": {
+    "type": "string",
+    "enum": [
+     "explicit_owner_approval",
+     "version_increment",
+     "regression_tests"
+    ]
+   }
+  }
+ }
+}

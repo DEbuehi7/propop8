@@ -31,10 +31,14 @@ AlphaZero and Stockfish Can Teach AIM" (study id `ai-drift`, file key
 - `tests/fixtures/replay/ledger_intake.json`: 24 synthetic cases (answer, refuse and flag kinds; 10 hard). Expected outputs were **captured from the current engine, not reviewed**: every case is `reviewed: false` until the owner checks it. Re-capture only for new cases: `npx tsx scripts/canon/captureLedgerReplay.ts`.
 - Findings for the reviewer: a day-first date such as 13/05/2026 is kept as a row with an unreadable-date flag, not dropped; exact duplicates are counted, not removed.
 
+## Registry records and schema (not a canon change)
+
+The register stays in TypeScript and locked by hash. `schemas/canon/registry-record.schema.json` (draft-07) describes one entry as a plain record, and `schemas/canon/registry.json` is the generated, version-controlled list of all of them. `lib/canon/registryExport.ts` builds the records; its status, domain and impl lists are tied to the TypeScript types so a new value without a schema update does not compile. `lib/canon/jsonSchemaLite.ts` checks records with no new dependency and throws on any schema keyword it cannot check. `tests/registryExport.test.ts` fails when the JSON, the schema or the code disagree. After any canon change run `npx tsx scripts/canon/exportRegistry.ts`.
+
 ## What is not built
 
 Fixtures for any other workflow (audit report, AIM-B5R screens, Dance8 decisions), drift alerts, outcome tracking,
-JSON schemas for the registry, and any link from these rules into a live
+any link from these rules into a live
 workflow. Nothing was deployed, no migration or vendor was added.
 
 ## Unchanged
