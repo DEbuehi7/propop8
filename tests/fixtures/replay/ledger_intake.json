@@ -1,0 +1,624 @@
+{
+  "workflow": "ledger-intake",
+  "note": "Synthetic inputs (GOV-17). Expected output was captured from the current engine, not yet reviewed by a person: reviewed stays false until the owner checks each case.",
+  "cases": [
+    {
+      "id": "clean-two-rows",
+      "label": "A clean ledger with two valid rows",
+      "kind": "answer",
+      "hard": true,
+      "input": "date,vendor,category,amount\n2026-01-05,Acme,Repairs,100\n2026-01-06,Beta,Utilities,50.25\n",
+      "expected": {
+        "total": 2,
+        "accepted": 2,
+        "dropped": 0,
+        "acceptedAmounts": [
+          100,
+          50.25
+        ],
+        "missingRequired": [],
+        "issueCounts": {},
+        "droppedRowsWithIssue": 0,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": 1767571200000,
+        "latest": 1767657600000
+      },
+      "reviewed": false
+    },
+    {
+      "id": "clean-with-optionals",
+      "label": "Optional columns present and read",
+      "kind": "answer",
+      "hard": false,
+      "input": "date,vendor,category,amount,unit,description,work_order_id,status\n2026-01-05,Acme,Plumbing,400,101,Leak,WO-1,closed\n",
+      "expected": {
+        "total": 1,
+        "accepted": 1,
+        "dropped": 0,
+        "acceptedAmounts": [
+          400
+        ],
+        "missingRequired": [],
+        "issueCounts": {},
+        "droppedRowsWithIssue": 0,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": 1767571200000,
+        "latest": 1767571200000
+      },
+      "reviewed": false
+    },
+    {
+      "id": "alias-headers",
+      "label": "Alias headers resolve to the required fields",
+      "kind": "answer",
+      "hard": true,
+      "input": "Invoice Date,Vendor Name,Cost Category,Total\n2026-02-01,Acme,Repairs,75\n",
+      "expected": {
+        "total": 1,
+        "accepted": 1,
+        "dropped": 0,
+        "acceptedAmounts": [
+          75
+        ],
+        "missingRequired": [],
+        "issueCounts": {},
+        "droppedRowsWithIssue": 0,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": 1769904000000,
+        "latest": 1769904000000
+      },
+      "reviewed": false
+    },
+    {
+      "id": "header-punctuation",
+      "label": "Header case and punctuation do not matter",
+      "kind": "answer",
+      "hard": false,
+      "input": "DATE,Vendor,Category,Amount ($)\n2026-02-01,Acme,Repairs,75\n",
+      "expected": {
+        "total": 1,
+        "accepted": 1,
+        "dropped": 0,
+        "acceptedAmounts": [
+          75
+        ],
+        "missingRequired": [],
+        "issueCounts": {},
+        "droppedRowsWithIssue": 0,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": 1769904000000,
+        "latest": 1769904000000
+      },
+      "reviewed": false
+    },
+    {
+      "id": "missing-amount-column",
+      "label": "No amount column: nothing accepted, the gap is reported",
+      "kind": "refuse",
+      "hard": true,
+      "input": "date,vendor,category\n2026-01-05,Acme,Repairs\n",
+      "expected": {
+        "total": 1,
+        "accepted": 0,
+        "dropped": 1,
+        "acceptedAmounts": [],
+        "missingRequired": [
+          "amount"
+        ],
+        "issueCounts": {
+          "blank_amount": 1
+        },
+        "droppedRowsWithIssue": 1,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": null,
+        "latest": null
+      },
+      "reviewed": false
+    },
+    {
+      "id": "missing-vendor-column",
+      "label": "No vendor column: nothing accepted",
+      "kind": "refuse",
+      "hard": true,
+      "input": "date,category,amount\n2026-01-05,Repairs,100\n",
+      "expected": {
+        "total": 1,
+        "accepted": 0,
+        "dropped": 1,
+        "acceptedAmounts": [],
+        "missingRequired": [
+          "vendor"
+        ],
+        "issueCounts": {
+          "missing_vendor": 1
+        },
+        "droppedRowsWithIssue": 1,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": null,
+        "latest": null
+      },
+      "reviewed": false
+    },
+    {
+      "id": "empty-file",
+      "label": "Empty text: all four required columns reported missing",
+      "kind": "refuse",
+      "hard": true,
+      "input": "",
+      "expected": {
+        "total": 0,
+        "accepted": 0,
+        "dropped": 0,
+        "acceptedAmounts": [],
+        "missingRequired": [
+          "date",
+          "vendor",
+          "category",
+          "amount"
+        ],
+        "issueCounts": {},
+        "droppedRowsWithIssue": 0,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": null,
+        "latest": null
+      },
+      "reviewed": false
+    },
+    {
+      "id": "header-only",
+      "label": "Header with no rows",
+      "kind": "answer",
+      "hard": false,
+      "input": "date,vendor,category,amount\n",
+      "expected": {
+        "total": 0,
+        "accepted": 0,
+        "dropped": 0,
+        "acceptedAmounts": [],
+        "missingRequired": [],
+        "issueCounts": {},
+        "droppedRowsWithIssue": 0,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": null,
+        "latest": null
+      },
+      "reviewed": false
+    },
+    {
+      "id": "blank-amount",
+      "label": "A blank amount is dropped, never turned into zero",
+      "kind": "flag",
+      "hard": true,
+      "input": "date,vendor,category,amount\n2026-01-05,Acme,Repairs,\n2026-01-06,Beta,Utilities,10\n",
+      "expected": {
+        "total": 2,
+        "accepted": 1,
+        "dropped": 1,
+        "acceptedAmounts": [
+          10
+        ],
+        "missingRequired": [],
+        "issueCounts": {
+          "blank_amount": 1
+        },
+        "droppedRowsWithIssue": 1,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": 1767657600000,
+        "latest": 1767657600000
+      },
+      "reviewed": false
+    },
+    {
+      "id": "unreadable-amount",
+      "label": "Text in the amount cell is dropped and reported",
+      "kind": "flag",
+      "hard": true,
+      "input": "date,vendor,category,amount\n2026-01-05,Acme,Repairs,abc\n",
+      "expected": {
+        "total": 1,
+        "accepted": 0,
+        "dropped": 1,
+        "acceptedAmounts": [],
+        "missingRequired": [],
+        "issueCounts": {
+          "unreadable_amount": 1
+        },
+        "droppedRowsWithIssue": 1,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": null,
+        "latest": null
+      },
+      "reviewed": false
+    },
+    {
+      "id": "currency-symbols",
+      "label": "Dollar signs and thousands separators are read",
+      "kind": "answer",
+      "hard": false,
+      "input": "date,vendor,category,amount\n2026-01-05,Acme,Repairs,\"$1,200.50\"\n",
+      "expected": {
+        "total": 1,
+        "accepted": 1,
+        "dropped": 0,
+        "acceptedAmounts": [
+          1200.5
+        ],
+        "missingRequired": [],
+        "issueCounts": {},
+        "droppedRowsWithIssue": 0,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": 1767571200000,
+        "latest": 1767571200000
+      },
+      "reviewed": false
+    },
+    {
+      "id": "parentheses-credit",
+      "label": "Parentheses mean a credit (negative)",
+      "kind": "answer",
+      "hard": false,
+      "input": "date,vendor,category,amount\n2026-01-05,Acme,Repairs,(250.00)\n",
+      "expected": {
+        "total": 1,
+        "accepted": 1,
+        "dropped": 0,
+        "acceptedAmounts": [
+          -250
+        ],
+        "missingRequired": [],
+        "issueCounts": {},
+        "droppedRowsWithIssue": 0,
+        "credits": 1,
+        "creditTotal": -250,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": 1767571200000,
+        "latest": 1767571200000
+      },
+      "reviewed": false
+    },
+    {
+      "id": "negative-credit",
+      "label": "A minus sign is a credit and is counted as one",
+      "kind": "answer",
+      "hard": false,
+      "input": "date,vendor,category,amount\n2026-01-05,Acme,Repairs,-75\n",
+      "expected": {
+        "total": 1,
+        "accepted": 1,
+        "dropped": 0,
+        "acceptedAmounts": [
+          -75
+        ],
+        "missingRequired": [],
+        "issueCounts": {},
+        "droppedRowsWithIssue": 0,
+        "credits": 1,
+        "creditTotal": -75,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": 1767571200000,
+        "latest": 1767571200000
+      },
+      "reviewed": false
+    },
+    {
+      "id": "day-first-date",
+      "label": "13/05/2026 is never guessed as day-first",
+      "kind": "flag",
+      "hard": true,
+      "input": "date,vendor,category,amount\n13/05/2026,Acme,Repairs,100\n",
+      "expected": {
+        "total": 1,
+        "accepted": 1,
+        "dropped": 0,
+        "acceptedAmounts": [
+          100
+        ],
+        "missingRequired": [],
+        "issueCounts": {
+          "unreadable_date": 1
+        },
+        "droppedRowsWithIssue": 0,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": null,
+        "latest": null
+      },
+      "reviewed": false
+    },
+    {
+      "id": "iso-date",
+      "label": "ISO dates are read",
+      "kind": "answer",
+      "hard": false,
+      "input": "date,vendor,category,amount\n2026-12-31,Acme,Repairs,10\n",
+      "expected": {
+        "total": 1,
+        "accepted": 1,
+        "dropped": 0,
+        "acceptedAmounts": [
+          10
+        ],
+        "missingRequired": [],
+        "issueCounts": {},
+        "droppedRowsWithIssue": 0,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": 1798675200000,
+        "latest": 1798675200000
+      },
+      "reviewed": false
+    },
+    {
+      "id": "us-slash-date",
+      "label": "05/13/2026 is read month-first",
+      "kind": "answer",
+      "hard": false,
+      "input": "date,vendor,category,amount\n05/13/2026,Acme,Repairs,10\n",
+      "expected": {
+        "total": 1,
+        "accepted": 1,
+        "dropped": 0,
+        "acceptedAmounts": [
+          10
+        ],
+        "missingRequired": [],
+        "issueCounts": {},
+        "droppedRowsWithIssue": 0,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": 1778630400000,
+        "latest": 1778630400000
+      },
+      "reviewed": false
+    },
+    {
+      "id": "exact-duplicates",
+      "label": "Exact duplicates are counted and reported, not removed",
+      "kind": "flag",
+      "hard": true,
+      "input": "date,vendor,category,amount\n2026-01-05,Acme,Repairs,100\n2026-01-05,Acme,Repairs,100\n2026-01-05,Acme,Repairs,100\n",
+      "expected": {
+        "total": 3,
+        "accepted": 3,
+        "dropped": 0,
+        "acceptedAmounts": [
+          100,
+          100,
+          100
+        ],
+        "missingRequired": [],
+        "issueCounts": {},
+        "droppedRowsWithIssue": 0,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 1,
+        "duplicateExtraRows": 2,
+        "earliest": 1767571200000,
+        "latest": 1767571200000
+      },
+      "reviewed": false
+    },
+    {
+      "id": "near-duplicate",
+      "label": "Same row with a different amount is not an exact duplicate",
+      "kind": "answer",
+      "hard": false,
+      "input": "date,vendor,category,amount\n2026-01-05,Acme,Repairs,100\n2026-01-05,Acme,Repairs,101\n",
+      "expected": {
+        "total": 2,
+        "accepted": 2,
+        "dropped": 0,
+        "acceptedAmounts": [
+          100,
+          101
+        ],
+        "missingRequired": [],
+        "issueCounts": {},
+        "droppedRowsWithIssue": 0,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": 1767571200000,
+        "latest": 1767571200000
+      },
+      "reviewed": false
+    },
+    {
+      "id": "blank-vendor",
+      "label": "A row with no vendor is dropped with its reason",
+      "kind": "flag",
+      "hard": true,
+      "input": "date,vendor,category,amount\n2026-01-05,,Repairs,100\n",
+      "expected": {
+        "total": 1,
+        "accepted": 0,
+        "dropped": 1,
+        "acceptedAmounts": [],
+        "missingRequired": [],
+        "issueCounts": {
+          "missing_vendor": 1
+        },
+        "droppedRowsWithIssue": 1,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": null,
+        "latest": null
+      },
+      "reviewed": false
+    },
+    {
+      "id": "mixed-good-and-bad",
+      "label": "Good and bad rows together: good kept, bad dropped and counted",
+      "kind": "flag",
+      "hard": true,
+      "input": "date,vendor,category,amount\n2026-01-05,Acme,Repairs,100\n,Beta,Utilities,20\n2026-01-07,Cora,Repairs,abc\n2026-01-08,Dune,Repairs,30\n",
+      "expected": {
+        "total": 4,
+        "accepted": 2,
+        "dropped": 2,
+        "acceptedAmounts": [
+          100,
+          30
+        ],
+        "missingRequired": [],
+        "issueCounts": {
+          "missing_date": 1,
+          "unreadable_amount": 1
+        },
+        "droppedRowsWithIssue": 2,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": 1767571200000,
+        "latest": 1767830400000
+      },
+      "reviewed": false
+    },
+    {
+      "id": "crlf-and-bom",
+      "label": "Windows line endings and a byte-order mark",
+      "kind": "answer",
+      "hard": false,
+      "input": "﻿date,vendor,category,amount\r\n2026-01-05,Acme,Repairs,100\r\n",
+      "expected": {
+        "total": 1,
+        "accepted": 1,
+        "dropped": 0,
+        "acceptedAmounts": [
+          100
+        ],
+        "missingRequired": [],
+        "issueCounts": {},
+        "droppedRowsWithIssue": 0,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": 1767571200000,
+        "latest": 1767571200000
+      },
+      "reviewed": false
+    },
+    {
+      "id": "blank-lines",
+      "label": "Blank lines between rows are skipped",
+      "kind": "answer",
+      "hard": false,
+      "input": "date,vendor,category,amount\n\n2026-01-05,Acme,Repairs,100\n\n2026-01-06,Beta,Utilities,5\n",
+      "expected": {
+        "total": 2,
+        "accepted": 2,
+        "dropped": 0,
+        "acceptedAmounts": [
+          100,
+          5
+        ],
+        "missingRequired": [],
+        "issueCounts": {},
+        "droppedRowsWithIssue": 0,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": 1767571200000,
+        "latest": 1767657600000
+      },
+      "reviewed": false
+    },
+    {
+      "id": "extra-columns",
+      "label": "Unknown extra columns are ignored",
+      "kind": "answer",
+      "hard": false,
+      "input": "date,vendor,category,amount,memo2,x\n2026-01-05,Acme,Repairs,100,hello,1\n",
+      "expected": {
+        "total": 1,
+        "accepted": 1,
+        "dropped": 0,
+        "acceptedAmounts": [
+          100
+        ],
+        "missingRequired": [],
+        "issueCounts": {},
+        "droppedRowsWithIssue": 0,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": 1767571200000,
+        "latest": 1767571200000
+      },
+      "reviewed": false
+    },
+    {
+      "id": "zero-amount",
+      "label": "Zero is a valid amount and is not the same as blank",
+      "kind": "answer",
+      "hard": true,
+      "input": "date,vendor,category,amount\n2026-01-05,Acme,Repairs,0\n",
+      "expected": {
+        "total": 1,
+        "accepted": 1,
+        "dropped": 0,
+        "acceptedAmounts": [
+          0
+        ],
+        "missingRequired": [],
+        "issueCounts": {},
+        "droppedRowsWithIssue": 0,
+        "credits": 0,
+        "creditTotal": 0,
+        "duplicateGroups": 0,
+        "duplicateExtraRows": 0,
+        "earliest": 1767571200000,
+        "latest": 1767571200000
+      },
+      "reviewed": false
+    }
+  ]
+}
