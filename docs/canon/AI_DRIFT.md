@@ -24,9 +24,16 @@ AlphaZero and Stockfish Can Teach AIM" (study id `ai-drift`, file key
 - `promotionDecision` in `lib/canon/rules.ts` is the deterministic decision rule of GOV-35: no cases, missing versions, any hard-constraint failure or any unjustified case difference rejects; a clean run still holds for human review. Tests: `tests/canon.test.ts`.
 - `checkGatesExpansion` in `lib/canon/rules.ts` rejects any text that expands G.A.T.E.S. as anything but Genome, AIM, Triadic, EDO, System.
 
+## First replay workflow: ledger intake (not a canon change)
+
+- `lib/canon/replay.ts` replays a deterministic workflow over fixed cases and hands the result to `promotionDecision`. A mismatch on a hard case, or any broken invariant, vetoes; a mismatch elsewhere needs a person's written `justifiedChange`; cases nobody has reviewed can hold a run but never clear it.
+- `lib/canon/ledgerIntakeWorkflow.ts` wraps the existing `validateLedgerText` (the engine is untouched). Invariants: no row lost, no invented amount, every dropped row has a reason, no rows accepted when a required column is missing.
+- `tests/fixtures/replay/ledger_intake.json`: 24 synthetic cases (answer, refuse and flag kinds; 10 hard). Expected outputs were **captured from the current engine, not reviewed**: every case is `reviewed: false` until the owner checks it. Re-capture only for new cases: `npx tsx scripts/canon/captureLedgerReplay.ts`.
+- Findings for the reviewer: a day-first date such as 13/05/2026 is kept as a row with an unreadable-date flag, not dropped; exact duplicates are counted, not removed.
+
 ## What is not built
 
-The replay harness and fixtures for any workflow, drift alerts, outcome tracking,
+Fixtures for any other workflow (audit report, AIM-B5R screens, Dance8 decisions), drift alerts, outcome tracking,
 JSON schemas for the registry, and any link from these rules into a live
 workflow. Nothing was deployed, no migration or vendor was added.
 
