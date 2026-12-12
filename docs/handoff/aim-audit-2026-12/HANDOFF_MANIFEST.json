@@ -1,16 +1,14 @@
 {
-  "handoff_version": "1.1.0-draft",
+  "handoff_version": "1.2.0-draft",
   "created": "2026-12-11",
   "repository": {
     "name": "DEbuehi7/propop8",
     "visibility_at_creation": "public",
     "base_branch": "main",
-    "base_commit": "a56de066e5d25f1f5529e90a4a6445ab6d80df0d",
-    "handoff_branch": "canon/hanwa-habitat-1.20.0",
-    "open_pull_requests_not_in_base": [
-      "#99 AI_DRIFT.md audit-workflow note (docs only)"
-    ],
-    "base_commit_note": "Branch base for 1.1.0 (main after PRs 97 and 98). Version 1.0.0 described d08acfb."
+    "base_commit": "e02c10b43e10b805984ce4d21a1431946e392fac",
+    "handoff_branch": "docs/narrative-laugh8-vault",
+    "open_pull_requests_not_in_base": [],
+    "base_commit_note": "Branch base for 1.2.0 (main after PRs 97 to 101). Version 1.0.0 described d08acfb."
   },
   "canonical_source_versions": {
     "canon": "1.20.0",
@@ -114,7 +112,8 @@
     "Engineering evidence was largely produced by one AI (Claude)",
     "Readiness scores are an assessment convention, not canon",
     "Habitat, structural and Hanwa studies are proposed research; external figures in them were not re-checked",
-    "Hanwa analysis is kept private; only a vault line is in the repository"
+    "Hanwa analysis is kept private; only a vault line is in the repository",
+    "Late8 narrative and Laugh8 comedy material is proposed (P2), filed from pasted ChatGPT text; conflict nodes CN-13 to CN-18"
   ],
   "review_status": {
     "gemini": "not started",

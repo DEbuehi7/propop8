@@ -7,7 +7,7 @@ Generated from files 00 to 11 and 16 in this folder. Sanitized: no secrets, pers
 <!-- source: 00_READ_ME_FIRST.md -->
 # 00 READ ME FIRST: AIM Independent Intelligence Audit package
 
-Handoff version **1.1.0-draft**, prepared 11 Dec 2026 and updated the same day from `main` at commit `d08acfb`. Draft for Daniel's review. Nothing here has been sent to any outside service.
+Handoff version **1.2.0-draft**, prepared 11 Dec 2026 and updated 12 Dec 2026 from `main` after PR 101. Draft for Daniel's review. Nothing here has been sent to any outside service.
 
 ## What this is
 
@@ -127,6 +127,12 @@ The authority is `lib/canon/` (hash-locked by `tests/canon.test.ts`), summarized
 | CN-10 (now OPEN as GOV-41) | Hanwa study proposes a **new California nonprofit "Hanwa Inc."** | Owner's handoff says Hanwa Innovation Solutions is an **LLC pending revival**, preferred name "Inc." | Resolve entity status and name with an attorney before any filing; do not form both |
 | CN-11 | Structural study names validation gates **G0 to G8** | G0 to G6 already mean AIM-B5R Phase 1 identity gates (`docs/aim-dataset/CONTRACT.md`) | Rename the structural gates (for example SG-0 to SG-8) before use |
 | CN-12 | Structural study names engines **S01 to S08** | The habitat study uses S01 to S08 for surface families | Rename one set (for example SF-01 to SF-08 and SE-01 to SE-08) |
+| CN-13 | Narrative study says Late8 already has **gates G1 to G4** (script and cast; voice; mix and licensing; transcript and publishing) | `docs/LATE8_AUDIOBOOK.md` requires only chapter `status: approved` and `rights: cleared`; no G1 to G4 found in `lib/` or `docs/`. Also overlaps the G1 to G6 AIM-B5R names (CN-11) | Confirm whether the gates exist elsewhere; if not, treat them as proposed and name them so they do not collide (for example LG-1 to LG-4) |
+| CN-14 | Narrative study names its eight-dimension checklist **"Narrative Genome 8"** | "Genome" is G.A.T.E.S. G (canon) and the Dance8 Genome Loom | Rename (for example "Story Eight") or keep it a checklist with no Genome name |
+| CN-15 | Narrative study names series **LAP, REye, Sonthera, Stuttr Spies**, crossover "G.A.T.E.S.: The Three Impossible Worlds", and a Stuttr pilot "Tunnel, Train, and the Teeth" | Repo has Sonthera and EDO EDO BOY only in `docs/DANCE8_SERIES.md`; LAP, REye, Stuttr Spies and the pilot title are not found. Using "G.A.T.E.S." as a series title overlaps the canon acronym | Owner confirms which worlds are registered; choose a different crossover title |
+| CN-16 | Laugh8 addendum says to append to **"the previous Laugh8 master prompt"** with **three comedy families**, and lists a Volume 01 tracklist of eight titles | Neither the prompt nor the families were supplied; Laugh8 is not in canon or the Plate8 lane (P8O-06); only four of eight tracks have text | Owner supplies the prompt, families and missing sketches, or confirms Laugh8 is a new Plate8-lane name |
+| CN-17 | Laugh8 G.A.T.E.S. table expands EDO as **execute, delegate, outsource** (repeats CN-02) | TRI-14: EDO is never expanded in art, copy or interfaces | Not adopted; owner decides whether it stays a private working rule |
+| CN-18 | Laugh8 anthology title contains profanity; this repository is public | No canon rule on titles; store and platform policies unknown | Owner chooses the public title before any listing; the repo docs only record the working title |
 
 ## Precedence used
 
@@ -471,6 +477,8 @@ A preserved item is **not** a development commitment. Each has an activation con
 | Additional replay fixtures (B5R screens, Dance8 decisions) | Not built | Pattern in `lib/canon/replay.ts` | The workflow itself goes live | Reviewed cases |
 | Programmable Habitat (six-surface room, eight surface families, privacy-first sensing) | Safeguards canon (B5R-57), rest research (P2) | `docs/aim-b5r/PROGRAMMABLE_HABITAT.md` | Customer need, research budget or operating benefit; start with digital visualization | Canon B5R-27 tiers (CN-09), GOV-15, GOV-16, life safety independent of displays |
 | Structural Genome and Adaptive Furniture | Doctrine canon (B5R-59), rest research (P2); not engineering | `docs/aim-b5r/STRUCTURAL_GENOME.md` | Funded project with a licensed engineer | Rename gates and codes first (CN-11, CN-12); deterministic furniture control, ROB-04 |
+| Late8 narrative intelligence (text-first editorial workflow, seven series, rubric) | Proposed research (P2); nothing canon, nothing built | `docs/late8/NARRATIVE_INTELLIGENCE.md` | Owner chooses a first series after the first paying customer; manuscript approval before any voice | none (no software) |
+| Laugh8 recursive comedy addendum (four techniques, Volume 01) | Proposed creative material (P2); prompt and families not supplied | `docs/late8/LAUGH8_RECURSIVE_COMEDY.md` | Owner supplies the master prompt and missing sketches; title decision | none (no software) |
 | Hanwa nonprofit housing initiative | Canon GOV-38, GOV-40 locked; legal form open (GOV-41) | Private analysis; not in this repository | Attorney review, entity decision, owner approval | Separation from AIM: no grant-funded transfer of AIM IP, conflict-of-interest rules, GOV-16 |
 | Plate8 monitoring (P8O-04) | SPEC | `app/plate8/monitoring` | After the Phase 0D gate | Own Supabase project |
 
