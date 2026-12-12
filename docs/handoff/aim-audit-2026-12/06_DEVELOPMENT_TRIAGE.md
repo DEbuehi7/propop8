@@ -22,7 +22,9 @@ Recommendations only. Each component has one primary destination. Nothing is del
 | PURE AI, STUTTR, Plate8 rig | Same as Dance8; keep running as personal tools |
 | OI-12, TWELVE EYES, Dance8 AVX, AAR-0.1 and its Node Explorer | A named customer use, or owner authorization with budget |
 | Recert tools, vacancy calculator, Gumroad kits | Keep as lead magnets; no new build |
-| Registry JSON schemas (PR #97) | Merge when the owner is ready; low risk |
+| Registry JSON schemas (PR #97, merged) | Done; no further trigger |
+| Programmable Habitat and Structural Genome studies | A validated customer need, approved research budget or funded project with a qualified engineer; digital visualization and leak monitoring first |
+| Hanwa nonprofit housing initiative (analysis kept private) | Entity status resolved (CN-10), counsel review, owner approval; no grant-funded transfer of AIM intellectual property |
 
 ## P3 Archive (recommend, owner approves)
 

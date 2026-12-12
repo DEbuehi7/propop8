@@ -30,6 +30,8 @@ States: **IV** implemented and verified (code plus passing tests) · **IP** impl
 
 G.A.T.E.S. architecture, AIModular, digital twins, Seamless Threads, AI glasses, digital dreads, modular staff, robotics, myCobot, KIRTLED cybernetic dancer, KIRTLED Hall: **PR or concept**. Canon has them as ideas and specs (Triadic, Robotics, Mobility domains). The only locked robotics gate is ROB-04. Nothing here is customer-relevant before the first paying customer.
 
+Added 11 Dec 2026: **Programmable Habitat** (`docs/aim-b5r/PROGRAMMABLE_HABITAT.md`), **Structural Genome and Adaptive Furniture** (`docs/aim-b5r/STRUCTURAL_GENOME.md`) and a **proposed Hanwa nonprofit housing initiative** (analysis kept private): all **PR**, P2.
+
 ## D. Recent research and proposals (all **PR**)
 
 OI-12 and TWELVE EYES, Dance8 AVX (eight cameras, 13 second STUTTR test), STUTTR PHASE, AAR-0.1 (`lib/geo/antipode.ts` is code, but the UI is unbuilt), AIM-DIB. None is canon-built.

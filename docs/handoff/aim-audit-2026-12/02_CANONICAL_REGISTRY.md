@@ -28,14 +28,18 @@ The authority is `lib/canon/` (hash-locked by `tests/canon.test.ts`), summarized
 
 | Node | Source A | Source B | Decision needed from the owner |
 |---|---|---|---|
-| CN-01 | The master audit prompt names **Architecture Moves Slow, Wisdom Moves Slow, Dot State, Night Shift, Power of Threes, Don't-overdevelop** as canon | Searched `lib/` and `docs/`: **no match** for those terms (Verified, grep, 11 Dec) | Which document is authoritative for each? Until named, reviewers must not treat them as repo canon |
-| CN-02 | Same prompt defines **EDO as Execute, Delegate, Outsource** with numeric thresholds | TRI-14: EDO is never expanded in art, copy or interfaces. No Execute/Delegate/Outsource text found in canon | Is E/D/O a private operating rule (keep out of public copy) or a canon entry to add? |
+| CN-01 | The master audit prompt names **Architecture Moves Slow, Wisdom Moves Slow, Dot State, Night Shift, Power of Threes, Don't-overdevelop** as canon | Searched `lib/` and `docs/`: **no match** for those terms (Verified, grep, 11 Dec). The later habitat study does say "Architecture moves slow. Software moves fast." but that is proposed text, not canon | Which document is authoritative for each? Until named, reviewers must not treat them as repo canon |
+| CN-02 | Same prompt defines **EDO as Execute, Delegate, Outsource** with numeric thresholds | TRI-14: EDO is never expanded in art, copy or interfaces. No Execute/Delegate/Outsource text found in canon. The habitat, structural and Hanwa studies all use E/D/O the same way | Is E/D/O a private operating rule (keep out of public copy) or a canon entry to add? |
 | CN-03 | Privacy policy (`lib/legal-content.ts`) says uploads are deleted 30 days after upload | Nothing enforces it (audit finding R1) | Run and schedule the purge, or change the wording |
 | CN-04 | Privacy policy names n8n | No code in this repo uses n8n (`docs/security/VENDORS.md`) | Confirm or remove |
 | CN-05 | Privacy policy omits Netlify | Netlify hosts the site and holds every server secret | Add or confirm with counsel |
 | CN-06 | AAR spec lists IR as "Reflect" | Canon: reflect, integrate, regenerate | Canon wins; spec text to be corrected |
 | CN-07 | Atlas open item | Edmonton and Doha are registered nodes in no route | Assign or leave unrouted |
 | CN-08 | An earlier review calls a rap album "The World Got Bars" | The rap album built here is titled *Broken Car, Golden Sky* | Owner names it; no canon impact |
+| CN-09 | Habitat study proposes **eight surface families (S01 to S08) and eight surface modes** (`docs/aim-b5r/PROGRAMMABLE_HABITAT.md`) | Canon B5R-27 (RESEARCH) has `DIGITAL_SURFACE_TIERS` 0 to 4 and room modes such as GAME_DAY, QUIET, EMERGENCY | Map the families onto the tiers, or keep the study as unreconciled research |
+| CN-10 | Hanwa study proposes a **new California nonprofit "Hanwa Inc."** | Owner's handoff says Hanwa Innovation Solutions is an **LLC pending revival**, preferred name "Inc." | Resolve entity status and name with an attorney before any filing; do not form both |
+| CN-11 | Structural study names validation gates **G0 to G8** | G0 to G6 already mean AIM-B5R Phase 1 identity gates (`docs/aim-dataset/CONTRACT.md`) | Rename the structural gates (for example SG-0 to SG-8) before use |
+| CN-12 | Structural study names engines **S01 to S08** | The habitat study uses S01 to S08 for surface families | Rename one set (for example SF-01 to SF-08 and SE-01 to SE-08) |
 
 ## Precedence used
 

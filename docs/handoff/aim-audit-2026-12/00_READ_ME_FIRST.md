@@ -1,6 +1,6 @@
 # 00 READ ME FIRST: AIM Independent Intelligence Audit package
 
-Handoff version **1.0.0-draft**, prepared 11 Dec 2026 from `main` at commit `d08acfb`. Draft for Daniel's review. Nothing here has been sent to any outside service.
+Handoff version **1.1.0-draft**, prepared 11 Dec 2026 and updated the same day from `main` at commit `d08acfb`. Draft for Daniel's review. Nothing here has been sent to any outside service.
 
 ## What this is
 

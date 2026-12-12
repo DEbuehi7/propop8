@@ -18,7 +18,7 @@
 
 ## Other evidence read
 
-`docs/PROJECT_STATE.md`, `docs/security/*` (roles, data classes, vendors, incident runbook, restore test), `docs/audit/*` (production audit 10 Oct 2026, SOP), `docs/handoff/*`, canon files, `lib/products.ts`, `lib/legal-content.ts`, and `package.json`. Pull request #97 (registry schemas and audit fixtures, 665 tests on the combined tree) is open and not part of `main`.
+`docs/PROJECT_STATE.md`, `docs/security/*` (roles, data classes, vendors, incident runbook, restore test), `docs/audit/*` (production audit 10 Oct 2026, SOP), `docs/handoff/*`, canon files, `lib/products.ts`, `lib/legal-content.ts`, and `package.json`. Pull requests #97 (registry schemas and audit fixtures) and #98 (this package) have since merged; `main` plus the later docs-only branches passes **665 of 665**.
 
 ## Readiness scores (an assessment convention, not AIM canon)
 

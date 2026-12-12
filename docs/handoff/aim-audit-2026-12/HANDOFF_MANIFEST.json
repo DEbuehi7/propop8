@@ -1,13 +1,16 @@
 {
-  "handoff_version": "1.0.0-draft",
+  "handoff_version": "1.1.0-draft",
   "created": "2026-12-11",
   "repository": {
     "name": "DEbuehi7/propop8",
     "visibility_at_creation": "public",
     "base_branch": "main",
-    "base_commit": "d08acfb37176f0f85c2364ab4ec6baaf50e3f13c",
+    "base_commit": "a56de066e5d25f1f5529e90a4a6445ab6d80df0d",
     "handoff_branch": "docs/aim-handoff-package",
-    "open_pull_requests_not_in_base": ["#97 registry schemas and audit replay fixtures"]
+    "open_pull_requests_not_in_base": [
+      "#99 AI_DRIFT.md audit-workflow note (docs only)"
+    ],
+    "base_commit_note": "Branch base for 1.1.0 (main after PRs 97 and 98). Version 1.0.0 described d08acfb."
   },
   "canonical_source_versions": {
     "canon": "1.19.0",
@@ -19,13 +22,25 @@
     "node_on_netlify": "22"
   },
   "documents": [
-    "00_READ_ME_FIRST.md", "01_AIM_EXECUTIVE_STATE.md", "02_CANONICAL_REGISTRY.md",
-    "03_ECOSYSTEM_INVENTORY.md", "04_ARCHITECTURE_AND_DEPENDENCIES.md", "05_CUSTOMER_READINESS.md",
-    "06_DEVELOPMENT_TRIAGE.md", "07_EVIDENCE_AND_TEST_REPORT.md", "08_RISK_AND_CONFLICT_REGISTRY.md",
-    "09_RESOURCE_AND_COST_REPORT.md", "10_FUTURE_UPGRADE_VAULT.md", "11_ARCHIVE_INDEX.md",
-    "12_GEMINI_REVIEW_PROMPT.md", "13_CHATGPT_REVIEW_PROMPT.md", "14_COPILOT_REVIEW_PROMPT.md",
-    "15_REVIEW_CONSOLIDATION_TEMPLATE.md", "16_CUSTOMER_PHASE_EXECUTION_PLAN.md",
-    "CONSOLIDATED_EXTERNAL.md", "build_consolidated.sh"
+    "00_READ_ME_FIRST.md",
+    "01_AIM_EXECUTIVE_STATE.md",
+    "02_CANONICAL_REGISTRY.md",
+    "03_ECOSYSTEM_INVENTORY.md",
+    "04_ARCHITECTURE_AND_DEPENDENCIES.md",
+    "05_CUSTOMER_READINESS.md",
+    "06_DEVELOPMENT_TRIAGE.md",
+    "07_EVIDENCE_AND_TEST_REPORT.md",
+    "08_RISK_AND_CONFLICT_REGISTRY.md",
+    "09_RESOURCE_AND_COST_REPORT.md",
+    "10_FUTURE_UPGRADE_VAULT.md",
+    "11_ARCHIVE_INDEX.md",
+    "12_GEMINI_REVIEW_PROMPT.md",
+    "13_CHATGPT_REVIEW_PROMPT.md",
+    "14_COPILOT_REVIEW_PROMPT.md",
+    "15_REVIEW_CONSOLIDATION_TEMPLATE.md",
+    "16_CUSTOMER_PHASE_EXECUTION_PLAN.md",
+    "CONSOLIDATED_EXTERNAL.md",
+    "build_consolidated.sh"
   ],
   "evidence_references": [
     "docs/PROJECT_STATE.md",
@@ -40,20 +55,47 @@
     "docs/handoff/CHATGPT_UPDATE.md",
     "lib/products.ts",
     "lib/legal-content.ts",
-    "tests/routeAuth.test.ts"
+    "tests/routeAuth.test.ts",
+    "docs/aim-b5r/PROGRAMMABLE_HABITAT.md",
+    "docs/aim-b5r/STRUCTURAL_GENOME.md"
   ],
   "verification": {
     "command": "npm run verify",
-    "on": "main at d08acfb",
-    "tests": 650,
-    "pass": 650,
+    "on": "branch docs/habitat-structural-vault (main plus docs only)",
+    "tests": 665,
+    "pass": 665,
     "fail": 0,
     "scope": "code only; no live system was inspected"
   },
   "component_classification": {
-    "P1_perfect": ["rent_roll_integrity_review_offer", "operations_audit_path", "privacy_retention_legal_wording", "phase_0d_security_gate", "fixture_review"],
-    "P2_preserve": ["aim_b5r", "aim_dib_and_replay_harness", "dance8_engine_and_atlas", "pure_ai", "stuttr", "plate8", "ocular_oi12", "dance8_avx", "antipodal_reciprocity", "recert_and_calculator_tools", "registry_json_schemas"],
-    "P3_archive_recommended": ["superseded_handoff_notes", "stale_remote_branch_feat_registry_schemas", "concept_hardware_as_active_work"]
+    "P1_perfect": [
+      "rent_roll_integrity_review_offer",
+      "operations_audit_path",
+      "privacy_retention_legal_wording",
+      "phase_0d_security_gate",
+      "fixture_review"
+    ],
+    "P2_preserve": [
+      "aim_b5r",
+      "aim_dib_and_replay_harness",
+      "dance8_engine_and_atlas",
+      "pure_ai",
+      "stuttr",
+      "plate8",
+      "ocular_oi12",
+      "dance8_avx",
+      "antipodal_reciprocity",
+      "recert_and_calculator_tools",
+      "registry_json_schemas",
+      "programmable_habitat",
+      "structural_genome_and_adaptive_furniture",
+      "hanwa_nonprofit_housing_initiative"
+    ],
+    "P3_archive_recommended": [
+      "superseded_handoff_notes",
+      "stale_remote_branch_feat_registry_schemas",
+      "concept_hardware_as_active_work"
+    ]
   },
   "redaction": {
     "tier": "A",
@@ -70,7 +112,9 @@
     "46 replay fixture cases are unreviewed by the owner",
     "Doctrines named in the master prompt are not found in repo canon (conflict nodes CN-01, CN-02)",
     "Engineering evidence was largely produced by one AI (Claude)",
-    "Readiness scores are an assessment convention, not canon"
+    "Readiness scores are an assessment convention, not canon",
+    "Habitat, structural and Hanwa studies are proposed research; external figures in them were not re-checked",
+    "Hanwa analysis is kept private; only a vault line is in the repository"
   ],
   "review_status": {
     "gemini": "not started",

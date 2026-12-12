@@ -7,7 +7,7 @@ Generated from files 00 to 11 and 16 in this folder. Sanitized: no secrets, pers
 <!-- source: 00_READ_ME_FIRST.md -->
 # 00 READ ME FIRST: AIM Independent Intelligence Audit package
 
-Handoff version **1.0.0-draft**, prepared 11 Dec 2026 from `main` at commit `d08acfb`. Draft for Daniel's review. Nothing here has been sent to any outside service.
+Handoff version **1.1.0-draft**, prepared 11 Dec 2026 and updated the same day from `main` at commit `d08acfb`. Draft for Daniel's review. Nothing here has been sent to any outside service.
 
 ## What this is
 
@@ -112,14 +112,18 @@ The authority is `lib/canon/` (hash-locked by `tests/canon.test.ts`), summarized
 
 | Node | Source A | Source B | Decision needed from the owner |
 |---|---|---|---|
-| CN-01 | The master audit prompt names **Architecture Moves Slow, Wisdom Moves Slow, Dot State, Night Shift, Power of Threes, Don't-overdevelop** as canon | Searched `lib/` and `docs/`: **no match** for those terms (Verified, grep, 11 Dec) | Which document is authoritative for each? Until named, reviewers must not treat them as repo canon |
-| CN-02 | Same prompt defines **EDO as Execute, Delegate, Outsource** with numeric thresholds | TRI-14: EDO is never expanded in art, copy or interfaces. No Execute/Delegate/Outsource text found in canon | Is E/D/O a private operating rule (keep out of public copy) or a canon entry to add? |
+| CN-01 | The master audit prompt names **Architecture Moves Slow, Wisdom Moves Slow, Dot State, Night Shift, Power of Threes, Don't-overdevelop** as canon | Searched `lib/` and `docs/`: **no match** for those terms (Verified, grep, 11 Dec). The later habitat study does say "Architecture moves slow. Software moves fast." but that is proposed text, not canon | Which document is authoritative for each? Until named, reviewers must not treat them as repo canon |
+| CN-02 | Same prompt defines **EDO as Execute, Delegate, Outsource** with numeric thresholds | TRI-14: EDO is never expanded in art, copy or interfaces. No Execute/Delegate/Outsource text found in canon. The habitat, structural and Hanwa studies all use E/D/O the same way | Is E/D/O a private operating rule (keep out of public copy) or a canon entry to add? |
 | CN-03 | Privacy policy (`lib/legal-content.ts`) says uploads are deleted 30 days after upload | Nothing enforces it (audit finding R1) | Run and schedule the purge, or change the wording |
 | CN-04 | Privacy policy names n8n | No code in this repo uses n8n (`docs/security/VENDORS.md`) | Confirm or remove |
 | CN-05 | Privacy policy omits Netlify | Netlify hosts the site and holds every server secret | Add or confirm with counsel |
 | CN-06 | AAR spec lists IR as "Reflect" | Canon: reflect, integrate, regenerate | Canon wins; spec text to be corrected |
 | CN-07 | Atlas open item | Edmonton and Doha are registered nodes in no route | Assign or leave unrouted |
 | CN-08 | An earlier review calls a rap album "The World Got Bars" | The rap album built here is titled *Broken Car, Golden Sky* | Owner names it; no canon impact |
+| CN-09 | Habitat study proposes **eight surface families (S01 to S08) and eight surface modes** (`docs/aim-b5r/PROGRAMMABLE_HABITAT.md`) | Canon B5R-27 (RESEARCH) has `DIGITAL_SURFACE_TIERS` 0 to 4 and room modes such as GAME_DAY, QUIET, EMERGENCY | Map the families onto the tiers, or keep the study as unreconciled research |
+| CN-10 | Hanwa study proposes a **new California nonprofit "Hanwa Inc."** | Owner's handoff says Hanwa Innovation Solutions is an **LLC pending revival**, preferred name "Inc." | Resolve entity status and name with an attorney before any filing; do not form both |
+| CN-11 | Structural study names validation gates **G0 to G8** | G0 to G6 already mean AIM-B5R Phase 1 identity gates (`docs/aim-dataset/CONTRACT.md`) | Rename the structural gates (for example SG-0 to SG-8) before use |
+| CN-12 | Structural study names engines **S01 to S08** | The habitat study uses S01 to S08 for surface families | Rename one set (for example SF-01 to SF-08 and SE-01 to SE-08) |
 
 ## Precedence used
 
@@ -159,6 +163,8 @@ States: **IV** implemented and verified (code plus passing tests) · **IP** impl
 ## C. Physical and architectural
 
 G.A.T.E.S. architecture, AIModular, digital twins, Seamless Threads, AI glasses, digital dreads, modular staff, robotics, myCobot, KIRTLED cybernetic dancer, KIRTLED Hall: **PR or concept**. Canon has them as ideas and specs (Triadic, Robotics, Mobility domains). The only locked robotics gate is ROB-04. Nothing here is customer-relevant before the first paying customer.
+
+Added 11 Dec 2026: **Programmable Habitat** (`docs/aim-b5r/PROGRAMMABLE_HABITAT.md`), **Structural Genome and Adaptive Furniture** (`docs/aim-b5r/STRUCTURAL_GENOME.md`) and a **proposed Hanwa nonprofit housing initiative** (analysis kept private): all **PR**, P2.
 
 ## D. Recent research and proposals (all **PR**)
 
@@ -300,7 +306,9 @@ Recommendations only. Each component has one primary destination. Nothing is del
 | PURE AI, STUTTR, Plate8 rig | Same as Dance8; keep running as personal tools |
 | OI-12, TWELVE EYES, Dance8 AVX, AAR-0.1 and its Node Explorer | A named customer use, or owner authorization with budget |
 | Recert tools, vacancy calculator, Gumroad kits | Keep as lead magnets; no new build |
-| Registry JSON schemas (PR #97) | Merge when the owner is ready; low risk |
+| Registry JSON schemas (PR #97, merged) | Done; no further trigger |
+| Programmable Habitat and Structural Genome studies | A validated customer need, approved research budget or funded project with a qualified engineer; digital visualization and leak monitoring first |
+| Hanwa nonprofit housing initiative (analysis kept private) | Entity status resolved (CN-10), counsel review, owner approval; no grant-funded transfer of AIM intellectual property |
 
 ## P3 Archive (recommend, owner approves)
 
@@ -338,7 +346,7 @@ Freeze starts when the first $199 review is paid and delivered, or on a date the
 
 ## Other evidence read
 
-`docs/PROJECT_STATE.md`, `docs/security/*` (roles, data classes, vendors, incident runbook, restore test), `docs/audit/*` (production audit 10 Oct 2026, SOP), `docs/handoff/*`, canon files, `lib/products.ts`, `lib/legal-content.ts`, and `package.json`. Pull request #97 (registry schemas and audit fixtures, 665 tests on the combined tree) is open and not part of `main`.
+`docs/PROJECT_STATE.md`, `docs/security/*` (roles, data classes, vendors, incident runbook, restore test), `docs/audit/*` (production audit 10 Oct 2026, SOP), `docs/handoff/*`, canon files, `lib/products.ts`, `lib/legal-content.ts`, and `package.json`. Pull requests #97 (registry schemas and audit fixtures) and #98 (this package) have since merged; `main` plus the later docs-only branches passes **665 of 665**.
 
 ## Readiness scores (an assessment convention, not AIM canon)
 
@@ -389,6 +397,8 @@ Severity: Critical, High, Medium, Low, Research. A failed critical security, pri
 | RK-11 | Engineering | Fixtures captured from current engine, unreviewed; could freeze a bug as expected | Medium | `docs/canon/AI_DRIFT.md` | Owner reviews hard cases first | Yes |
 | RK-12 | Process | Stacked pull requests lost twice when a base branch was deleted | Low | GitHub history (#92, #95, #96) | Merge in order; keep base branches until merged | No |
 | RK-13 | Scope | Large unbuilt research surface competes with the first sale | High | file 03, canon not_built counts | Development freeze (file 06) | Yes |
+| RK-15 | Legal | Hanwa nonprofit plans could blur charitable and private benefit if funds or grant-built IP flow to AIM; entity status unresolved | High if pursued | CN-10, studies filed 11 Dec | Attorney first; keep the two separate; no filing until resolved | Yes |
+| RK-16 | Safety | Structural and furniture-automation studies contain assumed loads and illustrative budgets that could be mistaken for engineering | Medium | `docs/aim-b5r/STRUCTURAL_GENOME.md` | Marked not-engineering; no build without a licensed engineer | No |
 | RK-14 | Financial | Spend and subscriptions Unknown | Medium | file 09 | Fill the table | Yes |
 
 ## Conflict Nodes
@@ -456,6 +466,9 @@ A preserved item is **not** a development commitment. Each has an activation con
 | Digital twins, EDO Droid, AI glasses, digital dreads, modular staff | Concept | Canon and memory notes | Validated use case and budget | Canon safety gates |
 | AIM-B5R screens, Phase 1 gates G1 to G6 | Partly specified | `docs/aim-dataset/CONTRACT.md`, `data/aim-b5r/phase1/` | First sale made and an acquisition workflow is chosen | Source registry, signed gate decisions |
 | Additional replay fixtures (B5R screens, Dance8 decisions) | Not built | Pattern in `lib/canon/replay.ts` | The workflow itself goes live | Reviewed cases |
+| Programmable Habitat (six-surface room, eight surface families, privacy-first sensing) | Proposed research (P2) | `docs/aim-b5r/PROGRAMMABLE_HABITAT.md` | Customer need, research budget or operating benefit; start with digital visualization | Canon B5R-27 tiers (CN-09), GOV-15, GOV-16, life safety independent of displays |
+| Structural Genome and Adaptive Furniture | Proposed research (P2); not engineering | `docs/aim-b5r/STRUCTURAL_GENOME.md` | Funded project with a licensed engineer | Rename gates and codes first (CN-11, CN-12); deterministic furniture control, ROB-04 |
+| Hanwa nonprofit housing initiative | Proposed, entity status unresolved (CN-10) | Private analysis; not in this repository | Attorney review, entity decision, owner approval | Separation from AIM: no grant-funded transfer of AIM IP, conflict-of-interest rules, GOV-16 |
 | Plate8 monitoring (P8O-04) | SPEC | `app/plate8/monitoring` | After the Phase 0D gate | Own Supabase project |
 
 Rule: before any item is activated, restate the reduction questions (file 06) and get the owner's written approval.
