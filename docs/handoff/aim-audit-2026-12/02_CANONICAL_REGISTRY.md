@@ -1,10 +1,10 @@
 # 02 Canonical registry (pointer, not a copy)
 
-The authority is `lib/canon/` (hash-locked by `tests/canon.test.ts`), summarized in `docs/canon/README.md`, full register in `docs/canon/REGISTER.md`. **Canon version 1.19.0**, 235 entries: LOCKED 159, SPEC 25, RESEARCH 17, PROPOSED 15, CONCEPT 10, OPEN 9. A LOCKED entry changes only with the owner's approval and a version bump. This file does not restate the register.
+The authority is `lib/canon/` (hash-locked by `tests/canon.test.ts`), summarized in `docs/canon/README.md`, full register in `docs/canon/REGISTER.md`. **Canon version 1.20.0**, 245 entries (1.19.0 had 235). Counts by status are in `docs/PROJECT_STATE.md`. A LOCKED entry changes only with the owner's approval and a version bump. This file does not restate the register.
 
 ## Versions (Verified, `docs/PROJECT_STATE.md`)
 
-`CANON_VERSION` 1.19.0 · audit `ENGINE_VERSION` 1.1.0 · `RENT_ROLL_REVIEW_VERSION` 1.0.0 · `PURE_RULES_VERSION` 1.0.0 · `PHASE1_RULES_VERSION` phase1-gate-1.0.0 · Next.js 16.4.6 · Node 22 on Netlify.
+`CANON_VERSION` 1.20.0 · audit `ENGINE_VERSION` 1.1.0 · `RENT_ROLL_REVIEW_VERSION` 1.0.0 · `PURE_RULES_VERSION` 1.0.0 · `PHASE1_RULES_VERSION` phase1-gate-1.0.0 · Next.js 16.4.6 · Node 22 on Netlify.
 
 ## Rules most relevant to this audit
 
@@ -19,6 +19,9 @@ The authority is `lib/canon/` (hash-locked by `tests/canon.test.ts`), summarized
 | GOV-32 to 35 | AI proposes, deterministic validation decides; seven drift types; five protections; promotion gate | LOCKED |
 | GOV-36 | AIM-DIB v0.1 (proposed name) | SPEC, not built |
 | GOV-37 | Chess-engine and hardware analogies | RESEARCH |
+| GOV-38, GOV-40 | Hanwa and AIM stay separate; Hanwa restraint (1.20.0) | LOCKED |
+| GOV-39 | Hanwa founding documents HIS-01 to HIS-08 | SPEC, not built |
+| B5R-56, B5R-57, B5R-59 | Rehabilitation spending order; habitat safeguards; structural and furniture doctrine (1.20.0) | LOCKED |
 | P8O-02, GOV-10 | No new major features past the Phase 0D gate until it passes | SPEC (partial) |
 | ROB-04 | Robot safety: no cloud-dependent stop, independent local stop | LOCKED |
 | D8-26 to D8-32 | Dance8 Atlas (KA Initiate, RA Adapt, LA Express, TI Transition, DO Resolve; IR = reflect, integrate, regenerate, not a note) | LOCKED/SPEC (D8-29, D8-32 not built) |
@@ -36,8 +39,8 @@ The authority is `lib/canon/` (hash-locked by `tests/canon.test.ts`), summarized
 | CN-06 | AAR spec lists IR as "Reflect" | Canon: reflect, integrate, regenerate | Canon wins; spec text to be corrected |
 | CN-07 | Atlas open item | Edmonton and Doha are registered nodes in no route | Assign or leave unrouted |
 | CN-08 | An earlier review calls a rap album "The World Got Bars" | The rap album built here is titled *Broken Car, Golden Sky* | Owner names it; no canon impact |
-| CN-09 | Habitat study proposes **eight surface families (S01 to S08) and eight surface modes** (`docs/aim-b5r/PROGRAMMABLE_HABITAT.md`) | Canon B5R-27 (RESEARCH) has `DIGITAL_SURFACE_TIERS` 0 to 4 and room modes such as GAME_DAY, QUIET, EMERGENCY | Map the families onto the tiers, or keep the study as unreconciled research |
-| CN-10 | Hanwa study proposes a **new California nonprofit "Hanwa Inc."** | Owner's handoff says Hanwa Innovation Solutions is an **LLC pending revival**, preferred name "Inc." | Resolve entity status and name with an attorney before any filing; do not form both |
+| CN-09 (now OPEN as B5R-61) | Habitat study proposes **eight surface families (S01 to S08) and eight surface modes** (`docs/aim-b5r/PROGRAMMABLE_HABITAT.md`) | Canon B5R-27 (RESEARCH) has `DIGITAL_SURFACE_TIERS` 0 to 4 and room modes such as GAME_DAY, QUIET, EMERGENCY | Map the families onto the tiers, or keep the study as unreconciled research |
+| CN-10 (now OPEN as GOV-41) | Hanwa study proposes a **new California nonprofit "Hanwa Inc."** | Owner's handoff says Hanwa Innovation Solutions is an **LLC pending revival**, preferred name "Inc." | Resolve entity status and name with an attorney before any filing; do not form both |
 | CN-11 | Structural study names validation gates **G0 to G8** | G0 to G6 already mean AIM-B5R Phase 1 identity gates (`docs/aim-dataset/CONTRACT.md`) | Rename the structural gates (for example SG-0 to SG-8) before use |
 | CN-12 | Structural study names engines **S01 to S08** | The habitat study uses S01 to S08 for surface families | Rename one set (for example SF-01 to SF-08 and SE-01 to SE-08) |
 

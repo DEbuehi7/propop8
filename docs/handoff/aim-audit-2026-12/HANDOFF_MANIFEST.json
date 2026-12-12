@@ -6,14 +6,14 @@
     "visibility_at_creation": "public",
     "base_branch": "main",
     "base_commit": "a56de066e5d25f1f5529e90a4a6445ab6d80df0d",
-    "handoff_branch": "docs/aim-handoff-package",
+    "handoff_branch": "canon/hanwa-habitat-1.20.0",
     "open_pull_requests_not_in_base": [
       "#99 AI_DRIFT.md audit-workflow note (docs only)"
     ],
     "base_commit_note": "Branch base for 1.1.0 (main after PRs 97 and 98). Version 1.0.0 described d08acfb."
   },
   "canonical_source_versions": {
-    "canon": "1.19.0",
+    "canon": "1.20.0",
     "audit_engine": "1.1.0",
     "rent_roll_review": "1.0.0",
     "pure_rules": "1.0.0",

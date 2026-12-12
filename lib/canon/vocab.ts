@@ -758,3 +758,30 @@ export const PROMOTION_STEPS = [
 export const DIB_LAYERS = [
   "Canonical Registry", "AI Interpretation", "Deterministic Validation", "Execution Gate", "Evidence and Regression Testing",
 ] as const;
+
+/** Hanwa founding documents (GOV-39). Proposed identifiers, none written. */
+export const HIS_DOCUMENTS = [
+  { id: "HIS-01", title: "Founding charter and charitable mission" },
+  { id: "HIS-02", title: "Corporate governance and legal structure" },
+  { id: "HIS-03", title: "Government funding eligibility registry" },
+  { id: "HIS-04", title: "Distressed housing acquisition and underwriting framework" },
+  { id: "HIS-05", title: "Resident dignity, privacy and welfare policy" },
+  { id: "HIS-06", title: "AIM technology licensing and conflict-of-interest policy" },
+  { id: "HIS-07", title: "Architectural rehabilitation and engineering standards" },
+  { id: "HIS-08", title: "Partnership, pilot project and expansion roadmap" },
+] as const;
+
+/** Rehabilitation spending order (B5R-56). */
+export const REHAB_PRIORITIES = [
+  { id: "P0", what: "Immediate life safety and habitability" },
+  { id: "P1", what: "Structural, plumbing, electrical and mechanical repairs" },
+  { id: "P2", what: "Accessibility, sanitation, energy efficiency and security" },
+  { id: "P3", what: "Durable interiors and operational intelligence" },
+  { id: "P4", what: "Architectural expression and community amenities" },
+  { id: "P5", what: "Experimental programmable environments" },
+] as const;
+
+/** Which demand wins when surfaces compete, first wins (B5R-57). */
+export const SURFACE_PRIORITY = [
+  "Life safety", "Resident control", "Building utility", "Navigation", "Environmental expression", "Entertainment",
+] as const;
