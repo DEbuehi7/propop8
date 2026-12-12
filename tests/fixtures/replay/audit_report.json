@@ -1,0 +1,1343 @@
+{
+ "workflow": "audit-report",
+ "note": "Synthetic inputs (GOV-17) with a fixed as-of date. Expected output was captured from the current engine and is not yet reviewed by a person: reviewed stays false until the owner checks each case.",
+ "cases": [
+  {
+   "id": "repo-golden-ledger",
+   "label": "The repo's own synthetic audit ledger",
+   "kind": "answer",
+   "hard": true,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,description,work_order_id,status,opened_date,closed_date\n2026-01-05,Delta Plumbing,Plumbing,400,101,Leak repair,WO-1001,closed,,2026-01-06\n2026-01-12,Delta Plumbing,Plumbing,300,111,Fixture,WO-1002,closed,,2026-01-13\n2026-01-08,Acme HVAC,HVAC,900,201,Service,WO-1003,closed,,2026-01-09\n2026-01-20,Cool Air Co,HVAC,150,211,Filter,WO-1004,closed,,2026-01-21\n2026-01-10,GreenCut,Landscaping,500,301,Mowing,WO-1005,closed,,2026-01-10\n2026-01-18,Brite Electric,Electrical,250,401,Outlet,WO-1006,closed,,2026-01-19\n2026-02-05,Delta Plumbing,Plumbing,410,102,Leak repair,WO-1007,closed,,2026-02-06\n2026-02-12,Delta Plumbing,Plumbing,300,112,Fixture,WO-1008,closed,,2026-02-13\n2026-02-08,Acme HVAC,HVAC,900,202,Service,WO-1009,closed,,2026-02-09\n2026-02-20,Cool Air Co,HVAC,150,212,Filter,WO-1010,closed,,2026-02-21\n2026-02-10,GreenCut,Landscaping,500,302,Mowing,WO-1011,closed,,2026-02-10\n2026-02-18,Brite Electric,Electrical,250,402,Outlet,WO-1012,closed,,2026-02-19\n2026-03-05,Delta Plumbing,Plumbing,420,103,Leak repair,WO-1013,closed,,2026-03-06\n2026-03-12,Delta Plumbing,Plumbing,300,113,Fixture,WO-1014,closed,,2026-03-13\n2026-03-08,Acme HVAC,HVAC,900,203,Service,WO-1015,closed,,2026-03-09\n2026-03-20,Cool Air Co,HVAC,150,213,Filter,WO-1016,closed,,2026-03-21\n2026-03-10,GreenCut,Landscaping,500,303,Mowing,WO-1017,closed,,2026-03-10\n2026-03-18,Brite Electric,Electrical,250,403,Outlet,WO-1018,closed,,2026-03-19\n2026-04-05,Delta Plumbing,Plumbing,430,104,Leak repair,WO-1019,closed,,2026-04-06\n2026-04-12,Delta Plumbing,Plumbing,300,114,Fixture,WO-1020,closed,,2026-04-13\n2026-04-08,Acme HVAC,HVAC,900,204,Service,WO-1021,closed,,2026-04-09\n2026-04-20,Cool Air Co,HVAC,150,214,Filter,WO-1022,closed,,2026-04-21\n2026-04-10,GreenCut,Landscaping,500,304,Mowing,WO-1023,closed,,2026-04-10\n2026-04-18,Brite Electric,Electrical,250,404,Outlet,WO-1024,closed,,2026-04-19\n2026-05-05,Delta Plumbing,Plumbing,440,105,Leak repair,WO-1025,closed,,2026-05-06\n2026-05-12,Delta Plumbing,Plumbing,300,115,Fixture,WO-1026,closed,,2026-05-13\n2026-05-08,Acme HVAC,HVAC,900,205,Service,WO-1027,closed,,2026-05-09\n2026-05-20,Cool Air Co,HVAC,150,215,Filter,WO-1028,closed,,2026-05-21\n2026-05-10,GreenCut,Landscaping,500,305,Mowing,WO-1029,closed,,2026-05-10\n2026-05-18,Brite Electric,Electrical,250,405,Outlet,WO-1030,closed,,2026-05-19\n2026-06-05,Delta Plumbing,Plumbing,450,106,Leak repair,WO-1031,closed,,2026-06-06\n2026-06-12,Delta Plumbing,Plumbing,300,116,Fixture,WO-1032,closed,,2026-06-13\n2026-06-08,Acme HVAC,HVAC,900,206,Service,WO-1033,closed,,2026-06-09\n2026-06-20,Cool Air Co,HVAC,150,216,Filter,WO-1034,closed,,2026-06-21\n2026-06-10,GreenCut,Landscaping,500,306,Mowing,WO-1035,closed,,2026-06-10\n2026-06-18,Brite Electric,Electrical,250,406,Outlet,WO-1036,closed,,2026-06-19\n2026-07-03,Delta Plumbing,Plumbing,1800,501,Main line,WO-1037,closed,,2026-07-04\n2026-07-09,Delta Plumbing,Plumbing,1200,502,Water heater,WO-1038,closed,,2026-07-10\n2026-07-14,Delta Plumbing,Plumbing,650,503,Valve,WO-1039,closed,,2026-07-15\n2026-07-14,Delta Plumbing,Plumbing,650,503,Valve,WO-1040,closed,,2026-07-15\n2026-07-16,Acme HVAC,HVAC,900,204,Service,WO-1041,closed,,2026-07-17\n2026-07-19,Acme HVAC,HVAC,900,204,Service,WO-1042,closed,,2026-07-20\n2026-07-11,Cool Air Co,HVAC,150,214,Filter,WO-1043,closed,,2026-07-12\n2026-07-10,GreenCut,Landscaping,500,305,Mowing,WO-1044,closed,,2026-07-10\n2026-07-18,Brite Electric,Electrical,250,405,Outlet,WO-1045,closed,,2026-07-19\n2026-07-21,Brite Electric,Electrical,(180.00),406,Vendor credit,WO-1046,closed,,2026-07-21\n2026-05-02,Delta Plumbing,Plumbing,420,601,Open leak,WO-1047,open,2026-05-02,\n2026-06-10,Acme HVAC,HVAC,760,602,Open AC,WO-1048,open,2026-06-10,\n2026-07-25,GreenCut,Landscaping,300,603,Open trim,WO-1049,open,2026-07-25,\n2026-07-22,GreenCut,Landscaping,12 CR,604,Bad amount,WO-9999,closed,,2026-07-22\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 50,
+    "droppedRows": 1,
+    "netLedger": 23450,
+    "reviewTriggerCount": 7,
+    "window": {
+     "firstDate": "2026-01-05",
+     "lastDate": "2026-07-25",
+     "latestMonth": "2026-06",
+     "baselineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05"
+     ],
+     "partialMonthExcluded": "2026-07"
+    },
+    "spendTable": [
+     {
+      "category": "HVAC",
+      "thisPeriod": "$1,810",
+      "baseline": "$1,050",
+      "variancePct": 72,
+      "baselineUsable": true
+     },
+     {
+      "category": "Landscaping",
+      "thisPeriod": "$500",
+      "baseline": "$500",
+      "variancePct": 0,
+      "baselineUsable": true
+     },
+     {
+      "category": "Electrical",
+      "thisPeriod": "$250",
+      "baseline": "$250",
+      "variancePct": 0,
+      "baselineUsable": true
+     },
+     {
+      "category": "Plumbing",
+      "thisPeriod": "$750",
+      "baseline": "$804",
+      "variancePct": -7,
+      "baselineUsable": true
+     }
+    ],
+    "findings": [
+     {
+      "id": "f1",
+      "category": "HVAC variance",
+      "title": "HVAC spend in 2026-06 was +72% against its own baseline",
+      "amount": "$1,810",
+      "claimType": "CALCULATION",
+      "include": true,
+      "sourceRows": [
+       34,
+       35,
+       49
+      ],
+      "recommendation": "Verify invoice scope and coding. Treat the variance as explained only after confirming whether this was one-time work, recurring work, or a miscoded charge.",
+      "description": "$1,810 in 2026-06 versus a baseline mean of $1,050. No single entry dominates the month."
+     },
+     {
+      "id": "f2",
+      "category": "Vendor concentration",
+      "title": "Acme HVAC accounts for 88.3% of HVAC spend",
+      "amount": "$7,960",
+      "claimType": "CALCULATION",
+      "include": true,
+      "sourceRows": [
+       4,
+       10,
+       16,
+       22,
+       28,
+       34,
+       42,
+       43,
+       49
+      ],
+      "recommendation": "Compare scope, response time, pricing and backup-vendor capacity before changing procurement.",
+      "description": "$7,960 of $9,010 total hvac spend across 2 vendors in this file. Concentration is a dependency signal, not evidence of bad pricing or misconduct."
+     },
+     {
+      "id": "f3",
+      "category": "Exact duplicate candidates",
+      "title": "1 exact duplicate group(s) found, extra-row face value $650",
+      "amount": "$650",
+      "claimType": "FACT",
+      "include": true,
+      "sourceRows": [
+       40,
+       41
+      ],
+      "recommendation": "Match each group to invoice number, work order, unit/location and proof of service before requesting any credit.",
+      "description": "Each group shares an identical date, vendor, category and amount. The ledger has no invoice number or work-order ID, so even an exact match is only a candidate until source documents are checked."
+     },
+     {
+      "id": "f4",
+      "category": "Near-duplicate candidates",
+      "title": "1 same-vendor, same-amount charge pair(s) within 7 days on different dates",
+      "amount": "$900",
+      "claimType": "INFERENCE",
+      "include": true,
+      "sourceRows": [
+       42,
+       43
+      ],
+      "recommendation": "Compare invoice and job identifiers. Keep this separate from exact-duplicate counts unless the supporting documents match.",
+      "description": "Acme HVAC: $900 on 2026-07-16 and 2026-07-19. Same amount on nearby dates is not enough to call this duplicate billing -- split invoices, staged work and recurring service all look identical here."
+     },
+     {
+      "id": "f5",
+      "category": "Credits and reversals",
+      "title": "1 credit/reversal line(s) totalling -$180",
+      "amount": "-$180",
+      "claimType": "FACT",
+      "include": true,
+      "sourceRows": [
+       47
+      ],
+      "recommendation": "Confirm each credit is matched to the original charge, and that the offset landed in the period you expect.",
+      "description": "Spread across 1 category. Credits offset spend in the same category, which can make a monthly baseline non-positive and its variance unreportable."
+     },
+     {
+      "id": "f6",
+      "category": "Open-item aging",
+      "title": "2 open item(s) older than 30 days, totalling $1,180",
+      "amount": "$1,180",
+      "claimType": "FACT",
+      "include": true,
+      "sourceRows": [
+       48,
+       49
+      ],
+      "recommendation": "Confirm what 'open' means in the source system -- unpaid, unresolved, awaiting approval or uncleared -- before assigning an operational cause.",
+      "description": "1 are older than 90 days, totalling $420. They span 2 different categories, so this file does not support a claim that aging is concentrated in any one of them. Age is measured to 2026-08-01."
+     },
+     {
+      "id": "f7",
+      "category": "Spend by unit",
+      "title": "3 unit(s) with net spend over 3x the median unit",
+      "amount": "$5,800",
+      "claimType": "CALCULATION",
+      "include": true,
+      "sourceRows": [
+       22,
+       38,
+       40,
+       41,
+       42,
+       43
+      ],
+      "recommendation": "Check each flagged unit's work orders for turnover, repeat repairs or a mistyped unit number before treating any of it as excess.",
+      "description": "Median unit net spend in this file is $420; the line is 3 x $420 = $1,260. Highest: unit 204 $2,700, unit 501 $1,800, unit 503 $1,300. The 3 flagged unit(s) hold $5,800, 24.7% of the $23,450 that carries a unit. 49 of 49 rows carry a unit; this compares only units that appear in the file, not every unit you own."
+     }
+    ]
+   },
+   "reviewed": false
+  },
+  {
+   "id": "repo-aging-ledger",
+   "label": "The repo's synthetic ledger with open work orders",
+   "kind": "answer",
+   "hard": true,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,description,work_order_id,status,opened_date,closed_date\r\n2026-01-05,Delta Plumbing,Plumbing,400,101,Leak repair,WO-1001,closed,2026-01-04,2026-01-06\r\n2026-01-12,Delta Plumbing,Plumbing,300,111,Fixture,WO-1002,closed,2026-01-04,2026-01-13\r\n2026-01-08,Acme HVAC,HVAC,900,201,Service,WO-1003,closed,2026-01-05,2026-01-09\r\n2026-01-20,Cool Air Co,HVAC,150,211,Filter,WO-1004,closed,2026-01-10,2026-01-21\r\n2026-01-10,GreenCut,Landscaping,500,301,Mowing,WO-1005,closed,2026-01-05,2026-01-10\r\n2026-01-18,Brite Electric,Electrical,250,401,Outlet,WO-1006,closed,2026-01-06,2026-01-19\r\n2026-02-05,Delta Plumbing,Plumbing,410,102,Leak repair,WO-1007,closed,2026-01-29,2026-02-06\r\n2026-02-12,Delta Plumbing,Plumbing,300,112,Fixture,WO-1008,closed,2026-02-10,2026-02-13\r\n2026-02-08,Acme HVAC,HVAC,900,202,Service,WO-1009,closed,2026-01-30,2026-02-09\r\n2026-02-20,Cool Air Co,HVAC,150,212,Filter,WO-1010,closed,2026-02-16,2026-02-21\r\n2026-02-10,GreenCut,Landscaping,500,302,Mowing,WO-1011,closed,2026-01-30,2026-02-10\r\n2026-02-18,Brite Electric,Electrical,250,402,Outlet,WO-1012,closed,2026-02-12,2026-02-19\r\n2026-03-05,Delta Plumbing,Plumbing,420,103,Leak repair,WO-1013,closed,2026-03-04,2026-03-06\r\n2026-03-12,Delta Plumbing,Plumbing,300,113,Fixture,WO-1014,closed,2026-03-04,2026-03-13\r\n2026-03-08,Acme HVAC,HVAC,900,203,Service,WO-1015,closed,2026-03-05,2026-03-09\r\n2026-03-20,Cool Air Co,HVAC,150,213,Filter,WO-1016,closed,2026-03-10,2026-03-21\r\n2026-03-10,GreenCut,Landscaping,500,303,Mowing,WO-1017,closed,2026-03-05,2026-03-10\r\n2026-03-18,Brite Electric,Electrical,250,403,Outlet,WO-1018,closed,2026-03-06,2026-03-19\r\n2026-04-05,Delta Plumbing,Plumbing,430,104,Leak repair,WO-1019,closed,2026-03-29,2026-04-06\r\n2026-04-12,Delta Plumbing,Plumbing,300,114,Fixture,WO-1020,closed,2026-04-10,2026-04-13\r\n2026-04-08,Acme HVAC,HVAC,900,204,Service,WO-1021,closed,2026-03-30,2026-04-09\r\n2026-04-20,Cool Air Co,HVAC,150,214,Filter,WO-1022,closed,2026-04-16,2026-04-21\r\n2026-04-10,GreenCut,Landscaping,500,304,Mowing,WO-1023,closed,2026-03-30,2026-04-10\r\n2026-04-18,Brite Electric,Electrical,250,404,Outlet,WO-1024,closed,2026-04-12,2026-04-19\r\n2026-05-05,Delta Plumbing,Plumbing,440,105,Leak repair,WO-1025,closed,2026-05-04,2026-05-06\r\n2026-05-12,Delta Plumbing,Plumbing,300,115,Fixture,WO-1026,closed,2026-05-04,2026-05-13\r\n2026-05-08,Acme HVAC,HVAC,900,205,Service,WO-1027,closed,2026-05-05,2026-05-09\r\n2026-05-20,Cool Air Co,HVAC,150,215,Filter,WO-1028,closed,2026-05-10,2026-05-21\r\n2026-05-10,GreenCut,Landscaping,500,305,Mowing,WO-1029,closed,2026-05-05,2026-05-10\r\n2026-05-18,Brite Electric,Electrical,250,405,Outlet,WO-1030,closed,2026-05-06,2026-05-19\r\n2026-06-05,Delta Plumbing,Plumbing,450,106,Leak repair,WO-1031,closed,2026-05-29,2026-06-06\r\n2026-06-12,Delta Plumbing,Plumbing,300,116,Fixture,WO-1032,closed,2026-06-10,2026-06-13\r\n2026-06-08,Acme HVAC,HVAC,900,206,Service,WO-1033,closed,2026-05-30,2026-06-09\r\n2026-06-20,Cool Air Co,HVAC,150,216,Filter,WO-1034,closed,2026-06-16,2026-06-21\r\n2026-06-10,GreenCut,Landscaping,500,306,Mowing,WO-1035,closed,2026-05-30,2026-06-10\r\n2026-06-18,Brite Electric,Electrical,250,406,Outlet,WO-1036,closed,2026-06-12,2026-06-19\r\n2026-07-03,Delta Plumbing,Plumbing,1800,501,Main line,WO-1037,closed,2026-07-02,2026-07-04\r\n2026-07-09,Delta Plumbing,Plumbing,1200,502,Water heater,WO-1038,closed,2026-07-01,2026-07-10\r\n2026-07-14,Delta Plumbing,Plumbing,650,503,Valve,WO-1039,closed,2026-07-11,2026-07-15\r\n2026-07-14,Delta Plumbing,Plumbing,650,503,Valve,WO-1040,closed,2026-07-04,2026-07-15\r\n2026-07-16,Acme HVAC,HVAC,900,204,Service,WO-1041,closed,2026-07-11,2026-07-17\r\n2026-07-19,Acme HVAC,HVAC,900,204,Service,WO-1042,closed,2026-07-07,2026-07-20\r\n2026-07-11,Cool Air Co,HVAC,150,214,Filter,WO-1043,closed,2026-07-04,2026-07-12\r\n2026-07-10,GreenCut,Landscaping,500,305,Mowing,WO-1044,closed,2026-07-08,2026-07-10\r\n2026-07-18,Brite Electric,Electrical,250,405,Outlet,WO-1045,closed,2026-07-09,2026-07-19\r\n2026-07-21,Brite Electric,Electrical,(180.00),406,Vendor credit,WO-1046,closed,2026-07-17,2026-07-21\r\n2026-05-02,Delta Plumbing,Plumbing,420,601,Open leak,WO-1047,open,2026-05-02,\r\n2026-06-10,Acme HVAC,HVAC,760,602,Open AC,WO-1048,open,2026-06-10,\r\n2026-07-25,GreenCut,Landscaping,300,603,Open trim,WO-1049,open,2026-07-25,\r\n2026-07-22,GreenCut,Landscaping,12 CR,604,Bad amount,WO-9999,closed,2026-07-14,2026-07-22\r\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 50,
+    "droppedRows": 1,
+    "netLedger": 23450,
+    "reviewTriggerCount": 8,
+    "window": {
+     "firstDate": "2026-01-05",
+     "lastDate": "2026-07-25",
+     "latestMonth": "2026-06",
+     "baselineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05"
+     ],
+     "partialMonthExcluded": "2026-07"
+    },
+    "spendTable": [
+     {
+      "category": "HVAC",
+      "thisPeriod": "$1,810",
+      "baseline": "$1,050",
+      "variancePct": 72,
+      "baselineUsable": true
+     },
+     {
+      "category": "Landscaping",
+      "thisPeriod": "$500",
+      "baseline": "$500",
+      "variancePct": 0,
+      "baselineUsable": true
+     },
+     {
+      "category": "Electrical",
+      "thisPeriod": "$250",
+      "baseline": "$250",
+      "variancePct": 0,
+      "baselineUsable": true
+     },
+     {
+      "category": "Plumbing",
+      "thisPeriod": "$750",
+      "baseline": "$804",
+      "variancePct": -7,
+      "baselineUsable": true
+     }
+    ],
+    "findings": [
+     {
+      "id": "f1",
+      "category": "HVAC variance",
+      "title": "HVAC spend in 2026-06 was +72% against its own baseline",
+      "amount": "$1,810",
+      "claimType": "CALCULATION",
+      "include": true,
+      "sourceRows": [
+       34,
+       35,
+       49
+      ],
+      "recommendation": "Verify invoice scope and coding. Treat the variance as explained only after confirming whether this was one-time work, recurring work, or a miscoded charge.",
+      "description": "$1,810 in 2026-06 versus a baseline mean of $1,050. No single entry dominates the month."
+     },
+     {
+      "id": "f2",
+      "category": "Vendor concentration",
+      "title": "Acme HVAC accounts for 88.3% of HVAC spend",
+      "amount": "$7,960",
+      "claimType": "CALCULATION",
+      "include": true,
+      "sourceRows": [
+       4,
+       10,
+       16,
+       22,
+       28,
+       34,
+       42,
+       43,
+       49
+      ],
+      "recommendation": "Compare scope, response time, pricing and backup-vendor capacity before changing procurement.",
+      "description": "$7,960 of $9,010 total hvac spend across 2 vendors in this file. Concentration is a dependency signal, not evidence of bad pricing or misconduct."
+     },
+     {
+      "id": "f3",
+      "category": "Exact duplicate candidates",
+      "title": "1 exact duplicate group(s) found, extra-row face value $650",
+      "amount": "$650",
+      "claimType": "FACT",
+      "include": true,
+      "sourceRows": [
+       40,
+       41
+      ],
+      "recommendation": "Match each group to invoice number, work order, unit/location and proof of service before requesting any credit.",
+      "description": "Each group shares an identical date, vendor, category and amount. The ledger has no invoice number or work-order ID, so even an exact match is only a candidate until source documents are checked."
+     },
+     {
+      "id": "f4",
+      "category": "Near-duplicate candidates",
+      "title": "1 same-vendor, same-amount charge pair(s) within 7 days on different dates",
+      "amount": "$900",
+      "claimType": "INFERENCE",
+      "include": true,
+      "sourceRows": [
+       42,
+       43
+      ],
+      "recommendation": "Compare invoice and job identifiers. Keep this separate from exact-duplicate counts unless the supporting documents match.",
+      "description": "Acme HVAC: $900 on 2026-07-16 and 2026-07-19. Same amount on nearby dates is not enough to call this duplicate billing -- split invoices, staged work and recurring service all look identical here."
+     },
+     {
+      "id": "f5",
+      "category": "Credits and reversals",
+      "title": "1 credit/reversal line(s) totalling -$180",
+      "amount": "-$180",
+      "claimType": "FACT",
+      "include": true,
+      "sourceRows": [
+       47
+      ],
+      "recommendation": "Confirm each credit is matched to the original charge, and that the offset landed in the period you expect.",
+      "description": "Spread across 1 category. Credits offset spend in the same category, which can make a monthly baseline non-positive and its variance unreportable."
+     },
+     {
+      "id": "f6",
+      "category": "Open-item aging",
+      "title": "2 open item(s) older than 30 days, totalling $1,180",
+      "amount": "$1,180",
+      "claimType": "FACT",
+      "include": true,
+      "sourceRows": [
+       48,
+       49
+      ],
+      "recommendation": "Confirm what 'open' means in the source system -- unpaid, unresolved, awaiting approval or uncleared -- before assigning an operational cause.",
+      "description": "1 are older than 90 days, totalling $420. They span 2 different categories, so this file does not support a claim that aging is concentrated in any one of them. Age is measured to 2026-08-01."
+     },
+     {
+      "id": "f7",
+      "category": "Spend by unit",
+      "title": "3 unit(s) with net spend over 3x the median unit",
+      "amount": "$5,800",
+      "claimType": "CALCULATION",
+      "include": true,
+      "sourceRows": [
+       22,
+       38,
+       40,
+       41,
+       42,
+       43
+      ],
+      "recommendation": "Check each flagged unit's work orders for turnover, repeat repairs or a mistyped unit number before treating any of it as excess.",
+      "description": "Median unit net spend in this file is $420; the line is 3 x $420 = $1,260. Highest: unit 204 $2,700, unit 501 $1,800, unit 503 $1,300. The 3 flagged unit(s) hold $5,800, 24.7% of the $23,450 that carries a unit. 49 of 49 rows carry a unit; this compares only units that appear in the file, not every unit you own."
+     },
+     {
+      "id": "f8",
+      "category": "Open-item aging vs this file's history",
+      "title": "2 open item(s) older than 90% of this file's closed items took to close",
+      "amount": "$1,180",
+      "claimType": "CALCULATION",
+      "include": true,
+      "sourceRows": [
+       48,
+       49
+      ],
+      "recommendation": "Confirm what 'open' means in the source system before assigning a cause; the comparison is only to how this same file's closed items behaved.",
+      "description": "46 closed items with both dates took a median of 7.5 day(s) and a 90th percentile of 11 day(s) (nearest rank). 2 of 3 open items are older than 11 day(s) as of 2026-08-01, totalling $1,180; the oldest is 91 day(s)."
+     }
+    ]
+   },
+   "reviewed": false
+  },
+  {
+   "id": "flat-spend",
+   "label": "Six steady months across three categories: nothing to review",
+   "kind": "answer",
+   "hard": true,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,work_order_id,status,opened_date\n2026-01-31,Cool Air,HVAC,500,,,,\n2026-01-31,Delta,Plumbing,300,,,,\n2026-01-31,Hue,Paint,200,,,,\n2026-02-28,Cool Air,HVAC,500,,,,\n2026-02-28,Delta,Plumbing,300,,,,\n2026-02-28,Hue,Paint,200,,,,\n2026-03-31,Cool Air,HVAC,500,,,,\n2026-03-31,Delta,Plumbing,300,,,,\n2026-03-31,Hue,Paint,200,,,,\n2026-04-30,Cool Air,HVAC,500,,,,\n2026-04-30,Delta,Plumbing,300,,,,\n2026-04-30,Hue,Paint,200,,,,\n2026-05-31,Cool Air,HVAC,500,,,,\n2026-05-31,Delta,Plumbing,300,,,,\n2026-05-31,Hue,Paint,200,,,,\n2026-06-30,Cool Air,HVAC,500,,,,\n2026-06-30,Delta,Plumbing,300,,,,\n2026-06-30,Hue,Paint,200,,,,\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 18,
+    "droppedRows": 0,
+    "netLedger": 6000,
+    "reviewTriggerCount": 0,
+    "window": {
+     "firstDate": "2026-01-31",
+     "lastDate": "2026-06-30",
+     "latestMonth": "2026-06",
+     "baselineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05"
+     ],
+     "partialMonthExcluded": null
+    },
+    "spendTable": [
+     {
+      "category": "HVAC",
+      "thisPeriod": "$500",
+      "baseline": "$500",
+      "variancePct": 0,
+      "baselineUsable": true
+     },
+     {
+      "category": "Plumbing",
+      "thisPeriod": "$300",
+      "baseline": "$300",
+      "variancePct": 0,
+      "baselineUsable": true
+     },
+     {
+      "category": "Paint",
+      "thisPeriod": "$200",
+      "baseline": "$200",
+      "variancePct": 0,
+      "baselineUsable": true
+     }
+    ],
+    "findings": []
+   },
+   "reviewed": false
+  },
+  {
+   "id": "variance-spike",
+   "label": "HVAC triples in the latest complete month",
+   "kind": "flag",
+   "hard": true,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,work_order_id,status,opened_date\n2026-01-31,Cool Air,HVAC,500,,,,\n2026-01-31,Delta,Plumbing,300,,,,\n2026-02-28,Cool Air,HVAC,500,,,,\n2026-02-28,Delta,Plumbing,300,,,,\n2026-03-31,Cool Air,HVAC,500,,,,\n2026-03-31,Delta,Plumbing,300,,,,\n2026-04-30,Cool Air,HVAC,500,,,,\n2026-04-30,Delta,Plumbing,300,,,,\n2026-05-31,Cool Air,HVAC,500,,,,\n2026-05-31,Delta,Plumbing,300,,,,\n2026-06-30,Cool Air,HVAC,1500,,,,\n2026-06-30,Delta,Plumbing,300,,,,\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 12,
+    "droppedRows": 0,
+    "netLedger": 5800,
+    "reviewTriggerCount": 1,
+    "window": {
+     "firstDate": "2026-01-31",
+     "lastDate": "2026-06-30",
+     "latestMonth": "2026-06",
+     "baselineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05"
+     ],
+     "partialMonthExcluded": null
+    },
+    "spendTable": [
+     {
+      "category": "HVAC",
+      "thisPeriod": "$1,500",
+      "baseline": "$500",
+      "variancePct": 200,
+      "baselineUsable": true
+     },
+     {
+      "category": "Plumbing",
+      "thisPeriod": "$300",
+      "baseline": "$300",
+      "variancePct": 0,
+      "baselineUsable": true
+     }
+    ],
+    "findings": [
+     {
+      "id": "f1",
+      "category": "HVAC variance",
+      "title": "HVAC spend in 2026-06 was +200% against its own baseline",
+      "amount": "$1,500",
+      "claimType": "CALCULATION",
+      "include": true,
+      "sourceRows": [
+       12
+      ],
+      "recommendation": "Verify invoice scope and coding. Treat the variance as explained only after confirming whether this was one-time work, recurring work, or a miscoded charge.",
+      "description": "$1,500 in 2026-06 versus a baseline mean of $500. A single $1,500 entry accounts for 100% of the month's hvac spend."
+     }
+    ]
+   },
+   "reviewed": false
+  },
+  {
+   "id": "variance-drop",
+   "label": "HVAC falls by two thirds in the latest month",
+   "kind": "flag",
+   "hard": false,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,work_order_id,status,opened_date\n2026-01-31,Cool Air,HVAC,500,,,,\n2026-01-31,Delta,Plumbing,300,,,,\n2026-02-28,Cool Air,HVAC,500,,,,\n2026-02-28,Delta,Plumbing,300,,,,\n2026-03-31,Cool Air,HVAC,500,,,,\n2026-03-31,Delta,Plumbing,300,,,,\n2026-04-30,Cool Air,HVAC,500,,,,\n2026-04-30,Delta,Plumbing,300,,,,\n2026-05-31,Cool Air,HVAC,500,,,,\n2026-05-31,Delta,Plumbing,300,,,,\n2026-06-30,Cool Air,HVAC,150,,,,\n2026-06-30,Delta,Plumbing,300,,,,\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 12,
+    "droppedRows": 0,
+    "netLedger": 4450,
+    "reviewTriggerCount": 0,
+    "window": {
+     "firstDate": "2026-01-31",
+     "lastDate": "2026-06-30",
+     "latestMonth": "2026-06",
+     "baselineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05"
+     ],
+     "partialMonthExcluded": null
+    },
+    "spendTable": [
+     {
+      "category": "Plumbing",
+      "thisPeriod": "$300",
+      "baseline": "$300",
+      "variancePct": 0,
+      "baselineUsable": true
+     },
+     {
+      "category": "HVAC",
+      "thisPeriod": "$150",
+      "baseline": "$500",
+      "variancePct": -70,
+      "baselineUsable": true
+     }
+    ],
+    "findings": []
+   },
+   "reviewed": false
+  },
+  {
+   "id": "two-category-spike",
+   "label": "Two categories spike together",
+   "kind": "flag",
+   "hard": false,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,work_order_id,status,opened_date\n2026-01-31,Cool Air,HVAC,500,,,,\n2026-01-31,Delta,Plumbing,300,,,,\n2026-01-31,Hue,Paint,200,,,,\n2026-02-28,Cool Air,HVAC,500,,,,\n2026-02-28,Delta,Plumbing,300,,,,\n2026-02-28,Hue,Paint,200,,,,\n2026-03-31,Cool Air,HVAC,500,,,,\n2026-03-31,Delta,Plumbing,300,,,,\n2026-03-31,Hue,Paint,200,,,,\n2026-04-30,Cool Air,HVAC,500,,,,\n2026-04-30,Delta,Plumbing,300,,,,\n2026-04-30,Hue,Paint,200,,,,\n2026-05-31,Cool Air,HVAC,500,,,,\n2026-05-31,Delta,Plumbing,300,,,,\n2026-05-31,Hue,Paint,200,,,,\n2026-06-30,Cool Air,HVAC,1500,,,,\n2026-06-30,Delta,Plumbing,900,,,,\n2026-06-30,Hue,Paint,200,,,,\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 18,
+    "droppedRows": 0,
+    "netLedger": 7600,
+    "reviewTriggerCount": 2,
+    "window": {
+     "firstDate": "2026-01-31",
+     "lastDate": "2026-06-30",
+     "latestMonth": "2026-06",
+     "baselineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05"
+     ],
+     "partialMonthExcluded": null
+    },
+    "spendTable": [
+     {
+      "category": "HVAC",
+      "thisPeriod": "$1,500",
+      "baseline": "$500",
+      "variancePct": 200,
+      "baselineUsable": true
+     },
+     {
+      "category": "Plumbing",
+      "thisPeriod": "$900",
+      "baseline": "$300",
+      "variancePct": 200,
+      "baselineUsable": true
+     },
+     {
+      "category": "Paint",
+      "thisPeriod": "$200",
+      "baseline": "$200",
+      "variancePct": 0,
+      "baselineUsable": true
+     }
+    ],
+    "findings": [
+     {
+      "id": "f1",
+      "category": "HVAC variance",
+      "title": "HVAC spend in 2026-06 was +200% against its own baseline",
+      "amount": "$1,500",
+      "claimType": "CALCULATION",
+      "include": true,
+      "sourceRows": [
+       17
+      ],
+      "recommendation": "Verify invoice scope and coding. Treat the variance as explained only after confirming whether this was one-time work, recurring work, or a miscoded charge.",
+      "description": "$1,500 in 2026-06 versus a baseline mean of $500. A single $1,500 entry accounts for 100% of the month's hvac spend."
+     },
+     {
+      "id": "f2",
+      "category": "Plumbing variance",
+      "title": "Plumbing spend in 2026-06 was +200% against its own baseline",
+      "amount": "$900",
+      "claimType": "CALCULATION",
+      "include": true,
+      "sourceRows": [
+       18
+      ],
+      "recommendation": "Verify invoice scope and coding. Treat the variance as explained only after confirming whether this was one-time work, recurring work, or a miscoded charge.",
+      "description": "$900 in 2026-06 versus a baseline mean of $300. A single $900 entry accounts for 100% of the month's plumbing spend."
+     }
+    ]
+   },
+   "reviewed": false
+  },
+  {
+   "id": "single-vendor-concentration",
+   "label": "One vendor takes almost all spend",
+   "kind": "flag",
+   "hard": true,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,work_order_id,status,opened_date\n2026-01-05,Mega Repair,HVAC,900,,,,\n2026-01-31,Tiny Co,HVAC,50,,,,\n2026-02-05,Mega Repair,HVAC,900,,,,\n2026-02-28,Tiny Co,HVAC,50,,,,\n2026-03-05,Mega Repair,HVAC,900,,,,\n2026-03-31,Tiny Co,HVAC,50,,,,\n2026-04-05,Mega Repair,HVAC,900,,,,\n2026-04-30,Tiny Co,HVAC,50,,,,\n2026-05-05,Mega Repair,HVAC,900,,,,\n2026-05-31,Tiny Co,HVAC,50,,,,\n2026-06-05,Mega Repair,HVAC,900,,,,\n2026-06-30,Tiny Co,HVAC,50,,,,\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 12,
+    "droppedRows": 0,
+    "netLedger": 5700,
+    "reviewTriggerCount": 1,
+    "window": {
+     "firstDate": "2026-01-05",
+     "lastDate": "2026-06-30",
+     "latestMonth": "2026-06",
+     "baselineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05"
+     ],
+     "partialMonthExcluded": null
+    },
+    "spendTable": [
+     {
+      "category": "HVAC",
+      "thisPeriod": "$950",
+      "baseline": "$950",
+      "variancePct": 0,
+      "baselineUsable": true
+     }
+    ],
+    "findings": [
+     {
+      "id": "f1",
+      "category": "Vendor concentration",
+      "title": "Mega Repair accounts for 94.7% of HVAC spend",
+      "amount": "$5,400",
+      "claimType": "CALCULATION",
+      "include": true,
+      "sourceRows": [
+       2,
+       4,
+       6,
+       8,
+       10,
+       12
+      ],
+      "recommendation": "Compare scope, response time, pricing and backup-vendor capacity before changing procurement.",
+      "description": "$5,400 of $5,700 total hvac spend across 2 vendors in this file. Concentration is a dependency signal, not evidence of bad pricing or misconduct."
+     }
+    ]
+   },
+   "reviewed": false
+  },
+  {
+   "id": "balanced-vendors",
+   "label": "Five vendors share spend evenly",
+   "kind": "answer",
+   "hard": false,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,work_order_id,status,opened_date\n2026-01-01,Vendor A,Repairs,200,,,,\n2026-01-02,Vendor B,Repairs,200,,,,\n2026-01-03,Vendor C,Repairs,200,,,,\n2026-01-04,Vendor D,Repairs,200,,,,\n2026-01-31,Vendor E,Repairs,200,,,,\n2026-02-01,Vendor A,Repairs,200,,,,\n2026-02-02,Vendor B,Repairs,200,,,,\n2026-02-03,Vendor C,Repairs,200,,,,\n2026-02-04,Vendor D,Repairs,200,,,,\n2026-02-28,Vendor E,Repairs,200,,,,\n2026-03-01,Vendor A,Repairs,200,,,,\n2026-03-02,Vendor B,Repairs,200,,,,\n2026-03-03,Vendor C,Repairs,200,,,,\n2026-03-04,Vendor D,Repairs,200,,,,\n2026-03-31,Vendor E,Repairs,200,,,,\n2026-04-01,Vendor A,Repairs,200,,,,\n2026-04-02,Vendor B,Repairs,200,,,,\n2026-04-03,Vendor C,Repairs,200,,,,\n2026-04-04,Vendor D,Repairs,200,,,,\n2026-04-30,Vendor E,Repairs,200,,,,\n2026-05-01,Vendor A,Repairs,200,,,,\n2026-05-02,Vendor B,Repairs,200,,,,\n2026-05-03,Vendor C,Repairs,200,,,,\n2026-05-04,Vendor D,Repairs,200,,,,\n2026-05-31,Vendor E,Repairs,200,,,,\n2026-06-01,Vendor A,Repairs,200,,,,\n2026-06-02,Vendor B,Repairs,200,,,,\n2026-06-03,Vendor C,Repairs,200,,,,\n2026-06-04,Vendor D,Repairs,200,,,,\n2026-06-30,Vendor E,Repairs,200,,,,\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 30,
+    "droppedRows": 0,
+    "netLedger": 6000,
+    "reviewTriggerCount": 0,
+    "window": {
+     "firstDate": "2026-01-01",
+     "lastDate": "2026-06-30",
+     "latestMonth": "2026-06",
+     "baselineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05"
+     ],
+     "partialMonthExcluded": null
+    },
+    "spendTable": [
+     {
+      "category": "Repairs",
+      "thisPeriod": "$1,000",
+      "baseline": "$1,000",
+      "variancePct": 0,
+      "baselineUsable": true
+     }
+    ],
+    "findings": []
+   },
+   "reviewed": false
+  },
+  {
+   "id": "exact-duplicates",
+   "label": "The same invoice appears three times",
+   "kind": "flag",
+   "hard": true,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,work_order_id,status,opened_date\n2026-01-31,Cool Air,HVAC,500,,,,\n2026-02-28,Cool Air,HVAC,500,,,,\n2026-03-31,Cool Air,HVAC,500,,,,\n2026-04-30,Cool Air,HVAC,500,,,,\n2026-05-31,Cool Air,HVAC,500,,,,\n2026-06-30,Cool Air,HVAC,500,,,,\n2026-06-12,Dup Co,Plumbing,410,,,,\n2026-06-12,Dup Co,Plumbing,410,,,,\n2026-06-12,Dup Co,Plumbing,410,,,,\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 9,
+    "droppedRows": 0,
+    "netLedger": 4230,
+    "reviewTriggerCount": 1,
+    "window": {
+     "firstDate": "2026-01-31",
+     "lastDate": "2026-06-30",
+     "latestMonth": "2026-06",
+     "baselineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05"
+     ],
+     "partialMonthExcluded": null
+    },
+    "spendTable": [
+     {
+      "category": "HVAC",
+      "thisPeriod": "$500",
+      "baseline": "$500",
+      "variancePct": 0,
+      "baselineUsable": true
+     },
+     {
+      "category": "Plumbing",
+      "thisPeriod": "$1,230",
+      "baseline": "—",
+      "variancePct": 0,
+      "baselineUsable": false
+     }
+    ],
+    "findings": [
+     {
+      "id": "f1",
+      "category": "Exact duplicate candidates",
+      "title": "1 exact duplicate group(s) found, extra-row face value $820",
+      "amount": "$820",
+      "claimType": "FACT",
+      "include": true,
+      "sourceRows": [
+       8,
+       9,
+       10
+      ],
+      "recommendation": "Match each group to invoice number, work order, unit/location and proof of service before requesting any credit.",
+      "description": "Each group shares an identical date, vendor, category and amount. The ledger has no invoice number or work-order ID, so even an exact match is only a candidate until source documents are checked."
+     }
+    ]
+   },
+   "reviewed": false
+  },
+  {
+   "id": "near-duplicate",
+   "label": "Same vendor and day, different amounts: not a duplicate",
+   "kind": "answer",
+   "hard": false,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,work_order_id,status,opened_date\n2026-01-31,Cool Air,HVAC,500,,,,\n2026-02-28,Cool Air,HVAC,500,,,,\n2026-03-31,Cool Air,HVAC,500,,,,\n2026-04-30,Cool Air,HVAC,500,,,,\n2026-05-31,Cool Air,HVAC,500,,,,\n2026-06-30,Cool Air,HVAC,500,,,,\n2026-06-12,Dup Co,Plumbing,410,,,,\n2026-06-12,Dup Co,Plumbing,411,,,,\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 8,
+    "droppedRows": 0,
+    "netLedger": 3821,
+    "reviewTriggerCount": 0,
+    "window": {
+     "firstDate": "2026-01-31",
+     "lastDate": "2026-06-30",
+     "latestMonth": "2026-06",
+     "baselineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05"
+     ],
+     "partialMonthExcluded": null
+    },
+    "spendTable": [
+     {
+      "category": "HVAC",
+      "thisPeriod": "$500",
+      "baseline": "$500",
+      "variancePct": 0,
+      "baselineUsable": true
+     },
+     {
+      "category": "Plumbing",
+      "thisPeriod": "$821",
+      "baseline": "—",
+      "variancePct": 0,
+      "baselineUsable": false
+     }
+    ],
+    "findings": []
+   },
+   "reviewed": false
+  },
+  {
+   "id": "thin-history",
+   "label": "Two months only: no baseline may be claimed",
+   "kind": "flag",
+   "hard": true,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,work_order_id,status,opened_date\n2026-05-31,Cool Air,HVAC,500,,,,\n2026-05-31,Delta,Plumbing,300,,,,\n2026-06-30,Cool Air,HVAC,500,,,,\n2026-06-30,Delta,Plumbing,300,,,,\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 4,
+    "droppedRows": 0,
+    "netLedger": 1600,
+    "reviewTriggerCount": 0,
+    "window": {
+     "firstDate": "2026-05-31",
+     "lastDate": "2026-06-30",
+     "latestMonth": "2026-06",
+     "baselineMonths": [
+      "2026-05"
+     ],
+     "partialMonthExcluded": null
+    },
+    "spendTable": [
+     {
+      "category": "HVAC",
+      "thisPeriod": "$500",
+      "baseline": "—",
+      "variancePct": 0,
+      "baselineUsable": false
+     },
+     {
+      "category": "Plumbing",
+      "thisPeriod": "$300",
+      "baseline": "—",
+      "variancePct": 0,
+      "baselineUsable": false
+     }
+    ],
+    "findings": []
+   },
+   "reviewed": false
+  },
+  {
+   "id": "partial-trailing-month",
+   "label": "Data stops mid-month: the partial month is excluded and said so",
+   "kind": "flag",
+   "hard": true,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,work_order_id,status,opened_date\n2026-01-31,Cool Air,HVAC,500,,,,\n2026-02-28,Cool Air,HVAC,500,,,,\n2026-03-31,Cool Air,HVAC,500,,,,\n2026-04-30,Cool Air,HVAC,500,,,,\n2026-05-31,Cool Air,HVAC,500,,,,\n2026-06-03,Cool Air,HVAC,4000,,,,\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 6,
+    "droppedRows": 0,
+    "netLedger": 6500,
+    "reviewTriggerCount": 0,
+    "window": {
+     "firstDate": "2026-01-31",
+     "lastDate": "2026-06-03",
+     "latestMonth": "2026-05",
+     "baselineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04"
+     ],
+     "partialMonthExcluded": "2026-06"
+    },
+    "spendTable": [
+     {
+      "category": "HVAC",
+      "thisPeriod": "$500",
+      "baseline": "$500",
+      "variancePct": 0,
+      "baselineUsable": true
+     }
+    ],
+    "findings": []
+   },
+   "reviewed": false
+  },
+  {
+   "id": "credits-offset",
+   "label": "Credits reduce the net ledger",
+   "kind": "answer",
+   "hard": false,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,work_order_id,status,opened_date\n2026-01-31,Cool Air,HVAC,500,,,,\n2026-02-28,Cool Air,HVAC,500,,,,\n2026-03-31,Cool Air,HVAC,500,,,,\n2026-04-30,Cool Air,HVAC,500,,,,\n2026-05-31,Cool Air,HVAC,500,,,,\n2026-06-30,Cool Air,HVAC,500,,,,\n2026-06-15,Cool Air,HVAC,-300,,,,\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 7,
+    "droppedRows": 0,
+    "netLedger": 2700,
+    "reviewTriggerCount": 1,
+    "window": {
+     "firstDate": "2026-01-31",
+     "lastDate": "2026-06-30",
+     "latestMonth": "2026-06",
+     "baselineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05"
+     ],
+     "partialMonthExcluded": null
+    },
+    "spendTable": [
+     {
+      "category": "HVAC",
+      "thisPeriod": "$200",
+      "baseline": "$500",
+      "variancePct": -60,
+      "baselineUsable": true
+     }
+    ],
+    "findings": [
+     {
+      "id": "f1",
+      "category": "Credits and reversals",
+      "title": "1 credit/reversal line(s) totalling -$300",
+      "amount": "-$300",
+      "claimType": "FACT",
+      "include": true,
+      "sourceRows": [
+       8
+      ],
+      "recommendation": "Confirm each credit is matched to the original charge, and that the offset landed in the period you expect.",
+      "description": "Spread across 1 category. Credits offset spend in the same category, which can make a monthly baseline non-positive and its variance unreportable."
+     }
+    ]
+   },
+   "reviewed": false
+  },
+  {
+   "id": "open-work-orders-aged",
+   "label": "Work orders open well beyond the review window",
+   "kind": "flag",
+   "hard": true,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,work_order_id,status,opened_date\n2026-01-31,Cool Air,HVAC,500,,,,\n2026-02-28,Cool Air,HVAC,500,,,,\n2026-03-31,Cool Air,HVAC,500,,,,\n2026-04-30,Cool Air,HVAC,500,,,,\n2026-05-31,Cool Air,HVAC,500,,,,\n2026-06-30,Cool Air,HVAC,500,,,,\n2026-02-01,Delta,Plumbing,200,,WO-1,open,2026-02-01\n2026-03-01,Delta,Plumbing,200,,WO-2,open,2026-03-01\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 8,
+    "droppedRows": 0,
+    "netLedger": 3400,
+    "reviewTriggerCount": 1,
+    "window": {
+     "firstDate": "2026-01-31",
+     "lastDate": "2026-06-30",
+     "latestMonth": "2026-06",
+     "baselineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05"
+     ],
+     "partialMonthExcluded": null
+    },
+    "spendTable": [
+     {
+      "category": "HVAC",
+      "thisPeriod": "$500",
+      "baseline": "$500",
+      "variancePct": 0,
+      "baselineUsable": true
+     },
+     {
+      "category": "Plumbing",
+      "thisPeriod": "$0",
+      "baseline": "$200",
+      "variancePct": -100,
+      "baselineUsable": true
+     }
+    ],
+    "findings": [
+     {
+      "id": "f1",
+      "category": "Open-item aging",
+      "title": "2 open item(s) older than 30 days, totalling $400",
+      "amount": "$400",
+      "claimType": "FACT",
+      "include": true,
+      "sourceRows": [
+       8,
+       9
+      ],
+      "recommendation": "Confirm what 'open' means in the source system -- unpaid, unresolved, awaiting approval or uncleared -- before assigning an operational cause.",
+      "description": "2 are older than 90 days, totalling $400. 2 of 2 are in Plumbing. Age is measured to 2026-08-01."
+     }
+    ]
+   },
+   "reviewed": false
+  },
+  {
+   "id": "closed-work-orders",
+   "label": "Old but closed work orders are not aged findings",
+   "kind": "answer",
+   "hard": false,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,work_order_id,status,opened_date\n2026-01-31,Cool Air,HVAC,500,,,,\n2026-02-28,Cool Air,HVAC,500,,,,\n2026-03-31,Cool Air,HVAC,500,,,,\n2026-04-30,Cool Air,HVAC,500,,,,\n2026-05-31,Cool Air,HVAC,500,,,,\n2026-06-30,Cool Air,HVAC,500,,,,\n2026-02-01,Delta,Plumbing,200,,WO-1,closed,2026-02-01\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 7,
+    "droppedRows": 0,
+    "netLedger": 3200,
+    "reviewTriggerCount": 0,
+    "window": {
+     "firstDate": "2026-01-31",
+     "lastDate": "2026-06-30",
+     "latestMonth": "2026-06",
+     "baselineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05"
+     ],
+     "partialMonthExcluded": null
+    },
+    "spendTable": [
+     {
+      "category": "HVAC",
+      "thisPeriod": "$500",
+      "baseline": "$500",
+      "variancePct": 0,
+      "baselineUsable": true
+     },
+     {
+      "category": "Plumbing",
+      "thisPeriod": "$0",
+      "baseline": "—",
+      "variancePct": 0,
+      "baselineUsable": false
+     }
+    ],
+    "findings": []
+   },
+   "reviewed": false
+  },
+  {
+   "id": "dropped-rows",
+   "label": "Unreadable rows are dropped and counted, never guessed",
+   "kind": "flag",
+   "hard": true,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,work_order_id,status,opened_date\n2026-01-31,Cool Air,HVAC,500,,,,\n2026-02-28,Cool Air,HVAC,500,,,,\n2026-03-31,Cool Air,HVAC,500,,,,\n2026-04-30,Cool Air,HVAC,500,,,,\n2026-05-31,Cool Air,HVAC,500,,,,\n2026-06-30,Cool Air,HVAC,500,,,,\n2026-06-15,Cool Air,HVAC,abc,,,,\n2026-06-16,,HVAC,40,,,,\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 8,
+    "droppedRows": 2,
+    "netLedger": 3000,
+    "reviewTriggerCount": 0,
+    "window": {
+     "firstDate": "2026-01-31",
+     "lastDate": "2026-06-30",
+     "latestMonth": "2026-06",
+     "baselineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05"
+     ],
+     "partialMonthExcluded": null
+    },
+    "spendTable": [
+     {
+      "category": "HVAC",
+      "thisPeriod": "$500",
+      "baseline": "$500",
+      "variancePct": 0,
+      "baselineUsable": true
+     }
+    ],
+    "findings": []
+   },
+   "reviewed": false
+  },
+  {
+   "id": "empty-ledger",
+   "label": "Header only: no window, no findings",
+   "kind": "answer",
+   "hard": true,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,work_order_id,status,opened_date\n\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 0,
+    "droppedRows": 0,
+    "netLedger": 0,
+    "reviewTriggerCount": 0,
+    "window": null,
+    "spendTable": [],
+    "findings": []
+   },
+   "reviewed": false
+  },
+  {
+   "id": "single-row",
+   "label": "One row: nothing can be concluded",
+   "kind": "answer",
+   "hard": true,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,work_order_id,status,opened_date\n2026-06-10,Acme,HVAC,100,,,,\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 1,
+    "droppedRows": 0,
+    "netLedger": 100,
+    "reviewTriggerCount": 0,
+    "window": {
+     "firstDate": "2026-06-10",
+     "lastDate": "2026-06-10",
+     "latestMonth": "2026-06",
+     "baselineMonths": [],
+     "partialMonthExcluded": null
+    },
+    "spendTable": [
+     {
+      "category": "HVAC",
+      "thisPeriod": "$100",
+      "baseline": "—",
+      "variancePct": 0,
+      "baselineUsable": false
+     }
+    ],
+    "findings": []
+   },
+   "reviewed": false
+  },
+  {
+   "id": "same-day-all",
+   "label": "Every row on one day",
+   "kind": "answer",
+   "hard": false,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,work_order_id,status,opened_date\n2026-06-10,Acme,HVAC,100,,,,\n2026-06-10,Beta,Paint,50,,,,\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 2,
+    "droppedRows": 0,
+    "netLedger": 150,
+    "reviewTriggerCount": 0,
+    "window": {
+     "firstDate": "2026-06-10",
+     "lastDate": "2026-06-10",
+     "latestMonth": "2026-06",
+     "baselineMonths": [],
+     "partialMonthExcluded": null
+    },
+    "spendTable": [
+     {
+      "category": "HVAC",
+      "thisPeriod": "$100",
+      "baseline": "—",
+      "variancePct": 0,
+      "baselineUsable": false
+     },
+     {
+      "category": "Paint",
+      "thisPeriod": "$50",
+      "baseline": "—",
+      "variancePct": 0,
+      "baselineUsable": false
+     }
+    ],
+    "findings": []
+   },
+   "reviewed": false
+  },
+  {
+   "id": "new-category-no-baseline",
+   "label": "A category appears only in the latest month: no variance may be invented",
+   "kind": "flag",
+   "hard": true,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,work_order_id,status,opened_date\n2026-01-31,Cool Air,HVAC,500,,,,\n2026-02-28,Cool Air,HVAC,500,,,,\n2026-03-31,Cool Air,HVAC,500,,,,\n2026-04-30,Cool Air,HVAC,500,,,,\n2026-05-31,Cool Air,HVAC,500,,,,\n2026-06-30,Cool Air,HVAC,500,,,,\n2026-06-12,NewCo,Roofing,2000,,,,\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 7,
+    "droppedRows": 0,
+    "netLedger": 5000,
+    "reviewTriggerCount": 0,
+    "window": {
+     "firstDate": "2026-01-31",
+     "lastDate": "2026-06-30",
+     "latestMonth": "2026-06",
+     "baselineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05"
+     ],
+     "partialMonthExcluded": null
+    },
+    "spendTable": [
+     {
+      "category": "HVAC",
+      "thisPeriod": "$500",
+      "baseline": "$500",
+      "variancePct": 0,
+      "baselineUsable": true
+     },
+     {
+      "category": "Roofing",
+      "thisPeriod": "$2,000",
+      "baseline": "—",
+      "variancePct": 0,
+      "baselineUsable": false
+     }
+    ],
+    "findings": []
+   },
+   "reviewed": false
+  },
+  {
+   "id": "single-large-invoice",
+   "label": "One large invoice dominates the latest month",
+   "kind": "flag",
+   "hard": false,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,work_order_id,status,opened_date\n2026-01-31,Cool Air,HVAC,500,,,,\n2026-02-28,Cool Air,HVAC,500,,,,\n2026-03-31,Cool Air,HVAC,500,,,,\n2026-04-30,Cool Air,HVAC,500,,,,\n2026-05-31,Cool Air,HVAC,500,,,,\n2026-06-02,Cool Air,HVAC,2500,,,,\n2026-06-30,Cool Air,HVAC,100,,,,\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 7,
+    "droppedRows": 0,
+    "netLedger": 5100,
+    "reviewTriggerCount": 1,
+    "window": {
+     "firstDate": "2026-01-31",
+     "lastDate": "2026-06-30",
+     "latestMonth": "2026-06",
+     "baselineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05"
+     ],
+     "partialMonthExcluded": null
+    },
+    "spendTable": [
+     {
+      "category": "HVAC",
+      "thisPeriod": "$2,600",
+      "baseline": "$500",
+      "variancePct": 420,
+      "baselineUsable": true
+     }
+    ],
+    "findings": [
+     {
+      "id": "f1",
+      "category": "HVAC variance",
+      "title": "HVAC spend in 2026-06 was +420% against its own baseline",
+      "amount": "$2,600",
+      "claimType": "CALCULATION",
+      "include": true,
+      "sourceRows": [
+       7,
+       8
+      ],
+      "recommendation": "Verify invoice scope and coding. Treat the variance as explained only after confirming whether this was one-time work, recurring work, or a miscoded charge.",
+      "description": "$2,600 in 2026-06 versus a baseline mean of $500. A single $2,500 entry accounts for 96% of the month's hvac spend."
+     }
+    ]
+   },
+   "reviewed": false
+  },
+  {
+   "id": "category-case-differs",
+   "label": "HVAC and hvac spelled differently",
+   "kind": "answer",
+   "hard": false,
+   "input": {
+    "csv": "date,vendor,category,amount,unit,work_order_id,status,opened_date\n2026-01-31,Cool Air,HVAC,500,,,,\n2026-02-28,Cool Air,hvac,500,,,,\n2026-03-31,Cool Air,HVAC,500,,,,\n2026-04-30,Cool Air,hvac,500,,,,\n2026-05-31,Cool Air,HVAC,500,,,,\n2026-06-30,Cool Air,hvac,500,,,,\n",
+    "asOf": "2026-08-01T00:00:00Z"
+   },
+   "expected": {
+    "totalRows": 6,
+    "droppedRows": 0,
+    "netLedger": 3000,
+    "reviewTriggerCount": 0,
+    "window": {
+     "firstDate": "2026-01-31",
+     "lastDate": "2026-06-30",
+     "latestMonth": "2026-06",
+     "baselineMonths": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05"
+     ],
+     "partialMonthExcluded": null
+    },
+    "spendTable": [
+     {
+      "category": "hvac",
+      "thisPeriod": "$500",
+      "baseline": "$500",
+      "variancePct": 0,
+      "baselineUsable": true
+     },
+     {
+      "category": "HVAC",
+      "thisPeriod": "$0",
+      "baseline": "$500",
+      "variancePct": -100,
+      "baselineUsable": true
+     }
+    ],
+    "findings": []
+   },
+   "reviewed": false
+  }
+ ]
+}
