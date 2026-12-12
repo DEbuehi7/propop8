@@ -40,8 +40,8 @@ test("canon: every source cites a known study and a page inside it", () => {
 });
 
 test("canon: every study is integrated (at least three entries each)", () => {
-  assert.equal(STUDIES.length, 25, "the twenty studies of 18 Oct, the façade study of 4 Nov (1.7.0), the context study of 6 Nov (1.8.0) and the Dance8 Atlas proposal of 7 Dec (1.16.0) and the Kirtled player study of 7 Dec (1.18.0) and the AI-drift study of 11 Dec (1.19.0)");
-  assert.equal(new Set(STUDIES.map((s) => s.fileKey)).size, 25, "duplicate study file key");
+  assert.equal(STUDIES.length, 28, "the twenty studies of 18 Oct, the façade study of 4 Nov (1.7.0), the context study of 6 Nov (1.8.0) and the Dance8 Atlas proposal of 7 Dec (1.16.0) and the Kirtled player study of 7 Dec (1.18.0) and the AI-drift study of 11 Dec (1.19.0)");
+  assert.equal(new Set(STUDIES.map((s) => s.fileKey)).size, 28, "duplicate study file key");
   for (const s of STUDIES) {
     const n = CANON_REGISTER.filter((e) => e.sources.some((x) => x.study === s.id)).length;
     assert.ok(n >= 3, `${s.id} has only ${n} canon entries`);
@@ -165,6 +165,20 @@ test("canon: the AI-drift doctrine (GOV-32 to GOV-37) has its vocabularies", () 
   for (const id of ["GOV-32", "GOV-33", "GOV-34", "GOV-35"]) assert.equal(byId.get(id)?.status, "LOCKED", id);
   assert.equal(byId.get("GOV-36")?.status, "SPEC");
   assert.equal(byId.get("GOV-36")?.impl, "not_built", "AIM-DIB is not built");
+  assert.equal(byId.get("ROB-04")?.status, "LOCKED", "robot safety is unchanged");
+});
+
+test("canon: Hanwa, habitat and structural entries (1.20.0) have their vocabularies and statuses", () => {
+  assert.equal(vocab.HIS_DOCUMENTS.length, 8);
+  assert.deepEqual(vocab.REHAB_PRIORITIES.map((p) => p.id), ["P0", "P1", "P2", "P3", "P4", "P5"]);
+  assert.equal(vocab.SURFACE_PRIORITY[0], "Life safety");
+  assert.equal(vocab.SURFACE_PRIORITY.length, 6);
+  const byId = new Map(CANON_REGISTER.map((e) => [e.id, e]));
+  for (const id of ["GOV-38", "GOV-40", "B5R-56", "B5R-57", "B5R-59"]) assert.equal(byId.get(id)?.status, "LOCKED", id);
+  assert.equal(byId.get("GOV-39")?.status, "SPEC");
+  assert.equal(byId.get("GOV-39")?.impl, "not_built", "the HIS documents are not written");
+  for (const id of ["GOV-41", "B5R-61"]) assert.equal(byId.get(id)?.status, "OPEN", id);
+  for (const id of ["B5R-58", "B5R-60"]) assert.equal(byId.get(id)?.status, "RESEARCH", id);
   assert.equal(byId.get("ROB-04")?.status, "LOCKED", "robot safety is unchanged");
 });
 

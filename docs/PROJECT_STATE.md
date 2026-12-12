@@ -32,7 +32,7 @@ Every `export const …VERSION… = "…"` in `lib/`.
 | `API_VERSION` | 2023-06-01 | `lib/b5r/screen/claude.ts` |
 | `SCREEN_VERSION` | aim-b5r-photo-screen-1 | `lib/b5r/screen/report.ts` |
 | `WEATHERING_VERSION` | aim-weathering-0.1.0 | `lib/b5r/weathering/serviceLife.ts` |
-| `CANON_VERSION` | 1.19.0 | `lib/canon/index.ts` |
+| `CANON_VERSION` | 1.20.0 | `lib/canon/index.ts` |
 | `ENGINE_VERSION` | 1.1.0 | `lib/engineVersion.ts` |
 | `PURE_RULES_VERSION` | 1.0.0 | `lib/pure/engine.ts` |
 | `RENT_ROLL_REVIEW_VERSION` | 1.0.0 | `lib/rentRoll/review.ts` |
@@ -156,10 +156,10 @@ Names only, never values (CLAUDE.md rule 2). Where each one is read:
 
 ## Canon
 
-Version 1.19.0: 25 studies, 235 entries.
+Version 1.20.0: 28 studies, 245 entries.
 
-- By status: CONCEPT 10 · LOCKED 159 · OPEN 9 · PROPOSED 15 · RESEARCH 17 · SPEC 25
-- By build state: built 58 · n/a 113 · not_built 33 · partial 25 · unchecked 6
+- By status: CONCEPT 10 · LOCKED 164 · OPEN 11 · PROPOSED 15 · RESEARCH 19 · SPEC 26
+- By build state: built 58 · n/a 122 · not_built 34 · partial 25 · unchecked 6
 
 Locked or specified, but not fully built (what is still missing):
 
@@ -168,7 +168,7 @@ Locked or specified, but not fully built (what is still missing):
 | AIM_B5R | B5R-11, B5R-18, B5R-21, B5R-22, B5R-23, B5R-24, B5R-26, B5R-30, B5R-46, B5R-47, B5R-48, B5R-49, B5R-50 | B5R-02, B5R-16, B5R-19, B5R-20, B5R-45, B5R-55 |
 | DANCE8 | D8-08, D8-13, D8-29, D8-32 | D8-01, D8-10, D8-21, D8-25, D8-26, D8-28, D8-31 |
 | EDO_PATTERN | EDO-10, EDO-12 | none |
-| GOVERNANCE | GOV-05, GOV-11, GOV-36 | GOV-08, GOV-10, GOV-17, GOV-19, GOV-28, GOV-32, GOV-34, GOV-35 |
+| GOVERNANCE | GOV-05, GOV-11, GOV-36, GOV-39 | GOV-08, GOV-10, GOV-17, GOV-19, GOV-28, GOV-32, GOV-34, GOV-35 |
 | MOBILITY | MOB-07 | none |
 | PLATE8 | PL8-01, PL8-02 | none |
 | PROPOPS8 | P8O-03, P8O-04 | P8O-02 |

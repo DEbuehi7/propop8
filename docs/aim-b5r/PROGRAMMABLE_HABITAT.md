@@ -1,6 +1,6 @@
-# AIM-B5R Programmable Habitat (proposed research, not canon)
+# AIM-B5R Programmable Habitat (research; safeguards are canon)
 
-Status: **P2 Preserve, Future Upgrade Vault.** Filed 11 Dec 2026 from a pasted study ("Architecture as a Living Interface"). Nothing here is built, approved as canon, or authorized for development. Canon changes need the owner's approval and a `CANON_VERSION` bump. Customer-phase rules still apply: no new product before the first paying customer (see `docs/handoff/aim-audit-2026-12/16_CUSTOMER_PHASE_EXECUTION_PLAN.md`).
+Status: **P2 Preserve, Future Upgrade Vault.** Made canon by the owner on 11 Dec 2026 (1.20.0): the **safeguards** are locked (B5R-57); the surface families and modes are research (B5R-58); naming conflicts are open (B5R-61). Nothing here is built or authorized for development. Canon changes need the owner's approval and a `CANON_VERSION` bump. Customer-phase rules still apply: no new product before the first paying customer (see `docs/handoff/aim-audit-2026-12/16_CUSTOMER_PHASE_EXECUTION_PLAN.md`).
 
 ## Doctrine (proposed)
 

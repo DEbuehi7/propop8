@@ -17,7 +17,7 @@ status and where it lives in this repo. The full table is
 
 | File | Holds |
 |---|---|
-| `lib/canon/studies.ts` | The 25 studies: id, upload file key, title, dates, page count, the study's own status line |
+| `lib/canon/studies.ts` | The 28 studies: id, upload file key, title, dates, page count, the study's own status line |
 | `lib/canon/register.ts` | 180-plus entries: rules, specs, research, concepts, conflicts and open questions, each with sources |
 | `lib/canon/vocab.ts` | Canonical names and fixed values: EDO genes, families, scales and densities; triadic seed; namespaces; palette and semantic states; evidence axes; build phases; B5R cycle, decision contract and software gates; infrastructure systems; L.E.T. nodes; robot IDs; Plate8 shell; clocks; Kirtled vocabulary |
 | `lib/canon/rules.ts` | The checks the studies asked to be executable: triadic seed test, EDO genome record check, music-to-frame sync grid |
@@ -196,3 +196,4 @@ condition for robotics hardware; EDO-M0 still waits on the H14 approval.
 - 1.17.0, 2026-12-07: Atlas registry completed from the owner's map, approved by the owner: Edmonton and Doha added (18 of 18), twelve nodes given expression words (Lagos DO), six left without one; Kansas City set to Kansas; D8-26's note and `ATLAS_OPEN` updated. No rule changed.
 - 1.18.0, 2026-12-07: the Kirtled Cybernetic Player study added as the 24th source: D8-33 (proposed), D8-34 (open), D8-35 (research), D8-36 (concept boards). No LOCKED entry changed; nothing built.
 - 1.19.0, 2026-12-11: the AI-drift study made canon by the owner as the 25th source (`docs/canon/AI_DRIFT.md`): GOV-32 to GOV-35 locked, GOV-36 (AIM-DIB v0.1, proposed name) as SPEC, GOV-37 as research. `DRIFT_TYPES`, `ANTI_DRIFT_PROTECTIONS`, `PROMOTION_STEPS` and `DIB_LAYERS` added to the vocabulary; `promotionDecision` and `checkGatesExpansion` added to the rules. ROB-04 and GOV-14 unchanged; the replay harness is not built.
+- 1.20.0, 2026-12-11: three studies made canon by the owner ("Canon approved"): Programmable Habitat, Structural Genome and Adaptive Furniture, and the Hanwa founding strategy (28 studies). Locked: GOV-38 (Hanwa and AIM stay separate), GOV-40 (Hanwa restraint), B5R-56 (rehabilitation spending order), B5R-57 (habitat safeguards), B5R-59 (structural and furniture doctrine). SPEC: GOV-39 (HIS-01 to HIS-08, unwritten). Research: B5R-58, B5R-60. Open: GOV-41 (Hanwa legal form), B5R-61 (naming conflicts). `HIS_DOCUMENTS`, `REHAB_PRIORITIES` and `SURFACE_PRIORITY` added to the vocabulary. Nothing built; no incorporation, spending or software authorized. The new locked rules are listed as non-design inputs in the continuity map until the owner decides how they apply to design scopes.

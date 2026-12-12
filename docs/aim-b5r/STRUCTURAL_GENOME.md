@@ -1,6 +1,6 @@
-# AIM-B5R Structural Genome and Adaptive Furniture (proposed research, not canon)
+# AIM-B5R Structural Genome and Adaptive Furniture (research; doctrine is canon)
 
-Status: **P2 Preserve, Future Upgrade Vault.** Filed 11 Dec 2026 from a pasted study ("Structural Intelligence and Adaptive Furniture"). Not canon, not built, no implementation authorization. **This is not engineering.** No finite-element analysis, member sizing, site, or safety system was designed; folded-paper models show intent, not capacity. Any real structure needs a licensed engineer.
+Status: **P2 Preserve, Future Upgrade Vault.** Made canon by the owner on 11 Dec 2026 (1.20.0): the structural and furniture **doctrine** is locked (B5R-59); parameters are research (B5R-60); naming conflicts are open (B5R-61). Not built, no implementation authorization. **This is not engineering.** No finite-element analysis, member sizing, site, or safety system was designed; folded-paper models show intent, not capacity. Any real structure needs a licensed engineer.
 
 ## Doctrine (proposed)
 

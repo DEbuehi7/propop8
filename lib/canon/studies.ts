@@ -48,7 +48,10 @@ export type StudyId =
   | "context-dignity"
   | "dance8-atlas"
   | "kirtled-player"
-  | "ai-drift";
+  | "ai-drift"
+  | "programmable-habitat"
+  | "structural-genome"
+  | "hanwa-strategy";
 
 export const STUDIES: readonly Study[] = [
   { id: "suno-stems", fileKey: "1f816758", title: "Suno Stems, Stuttr, State8 and Dance8 Integration", discussed: "2026-10-17", compiled: "2026-10-17", pages: 5, selfStatus: "Design / workflow summary; no verified cost, performance, regulatory or implementation claims" },
@@ -75,6 +78,9 @@ export const STUDIES: readonly Study[] = [
   { id: "dance8-atlas", fileKey: "d217d261", title: "Dance8 Atlas: KIRTLED Global Resonance Network (ChatGPT proposal, 12 sections)", discussed: "2026-12-07", compiled: "2026-12-07", pages: 12, selfStatus: "Proposed additive module; conceptual previews, illustrative map geometry; not a verified implementation plan. Made canon by the owner 2026-12-07 (1.16.0); pages cite its numbered sections" },
   { id: "kirtled-player", fileKey: "7a60516d", title: "KIRTLED Cybernetic Player: Deep Engineering, Market, Safety, Cost, and Production Study", discussed: "2026-12-07", compiled: "2026-12-07", pages: 20, selfStatus: "Design research; no physical prototype tested; authorizes no build or procurement" },
   { id: "ai-drift", fileKey: "1bd6ab45", title: "Why AI Drifts, and What AlphaZero and Stockfish Can Teach AIM", discussed: "2026-12-11", compiled: "2026-12-11", pages: 10, selfStatus: "Analysis and architecture proposal; nothing implemented or tested by the study; AIM-DIB v0.1 is a proposed name. Made canon by the owner 2026-12-11 (1.19.0); pages cite its numbered sections, 10 being the closing recommendation" },
+  { id: "programmable-habitat", fileKey: "0c57bc60", title: "AIM-B5R Architecture as a Living Interface (Programmable Habitat)", discussed: "2026-12-11", compiled: "2026-12-11", pages: 19, selfStatus: "Proposed research extension (P2); conceptual diagrams, illustrative calculators, no verified structural, material or energy claims. Made canon by the owner 2026-12-11 (1.20.0); pages cite its numbered sections" },
+  { id: "structural-genome", fileKey: "817c9999", title: "AIM-B5R Structural Intelligence and Adaptive Furniture", discussed: "2026-12-11", compiled: "2026-12-11", pages: 16, selfStatus: "Proposed research (P2); assumed loads and illustrative budgets, not engineering; no finite-element analysis or member sizing. Made canon by the owner 2026-12-11 (1.20.0); pages cite its numbered sections" },
+  { id: "hanwa-strategy", fileKey: "2e904049", title: "HANWA Innovation Solutions, Inc.: Founding Strategy v1.0 (with ChatGPT and Gemini follow-ups)", discussed: "2026-12-11", compiled: "2026-12-11", pages: 18, selfStatus: "Founding strategy pending legal review and confirmation of corporate status; hypothetical economics; funding facts and fees not re-checked; not legal advice. Made canon by the owner 2026-12-11 (1.20.0); pages cite its numbered sections" },
   { id: "context-dignity", fileKey: "75bf0861", title: "AIM-B5R Context & Dignity Engine: Locational Intelligence, Sensitive Design & Measurable Outcomes (Design Strategy v1.0)", discussed: "2026-11-06", compiled: "2026-11-06", pages: 15, selfStatus: "Design research v1.0, strategy and concept; concept visualizations, not site surveys; scenario economics hypothetical; OpenAI-assisted" },
 ];
 
