@@ -113,6 +113,8 @@ Status words:
 | [ALBUM_DESK.md](ALBUM_DESK.md) | Stuttr Album Desk: a Suno album in one command, holds, paid-voice plans, Kling clips, drafts | Current |
 | [album-desk/BASELINE.md](album-desk/BASELINE.md) | What existed before the Album Desk, the canon check and the command inventory (10 Nov 2026) | Archive |
 | [LATE8_AUDIOBOOK.md](LATE8_AUDIOBOOK.md) | Publishing the audiobook to R2 and Late8 | Current |
+| [late8/NARRATIVE_INTELLIGENCE.md](late8/NARRATIVE_INTELLIGENCE.md) | Text-first story workflow, rubric and series slate (proposed, P2) | Proposed |
+| [late8/LAUGH8_RECURSIVE_COMEDY.md](late8/LAUGH8_RECURSIVE_COMEDY.md) | Laugh8 recursive comedy techniques and Volume 01 (proposed, P2) | Proposed |
 
 ## Archive
 
