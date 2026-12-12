@@ -283,3 +283,55 @@ deadpan carries the tone across with no explanation.
 
 Owner chooses the dial names and whether D3 exists at all, and which sketches
 get a mature label. See CN-20 for the earlier parking sketch.
+
+---
+
+# Part 4: variations, extensions and languages (owner request, 12 Dec 2026)
+
+Status: proposed design for a writing workflow. No code, schema or route
+changes. Anything that changes the player is a separate P2 decision.
+
+## Variants and extensions: a writing convention, no software
+
+Each sketch has one **master** text (English). Alternates are separate written
+texts with their own approval, tracked on a variant sheet (kept in the private
+sketch doc, not in this repository):
+
+- length: short, standard, extended recursive;
+- ending: A, B, or an alternate with a second punchline;
+- dark level (D0 to D2) and audience (general or mature);
+- language and register;
+- writer, reviewer and approval status.
+
+The first drafted set, "Volume 02, Maximum Respect" (eight L2 sketches, with a
+variant sheet), is a private Claude Doc and not in this repository.
+
+## Languages (Pidgin, English, Spanish, Danish, German, Portuguese, Chinese, Japanese, Edo, Yoruba and others)
+
+The comedy must be **transcreated**, not translated: keep the situation and
+the contradiction, rebuild the wordplay. Pun-based lines (triple sec,
+"security", "the logo", Zone A) will not carry over. Each language needs a
+native writer or reviewer before approval, and Pidgin, Yoruba and Edo need a
+native speaker for both the text and the voice sample. Chinese needs a written
+form chosen (simplified or traditional); Spanish and Portuguese need a regional
+variety chosen first; Japanese needs the honorific levels rebuilt for the status
+jokes. Which languages a voice provider supports (especially Edo, Yoruba and
+Pidgin) is **unverified** and must be checked before any commitment.
+
+## Where it meets the current Late8 player (read from `docs/LATE8_AUDIOBOOK.md`)
+
+Today a chapter folder holds one `chapter.txt`, one final mix, and an optional
+`transcript.txt`; the page offers listen and read-along for the published book.
+There is no language or variant switch. Two ways to add one, in order of cost:
+
+1. **Zero code:** publish each language or variant as its own book folder (for
+   example `laugh8-02-es`), each approved and cleared like any chapter. The
+   page already plays whichever manifest `LATE8_AUDIOBOOK_URL` points to.
+2. **Later, with owner approval:** a language or variant selector on the page
+   and per-language transcript files in the chapter folder. This changes
+   `lib/late8/`, the manifest and the page, so it needs a plan, tests and
+   `npm run verify`, and belongs after the first paying customer.
+
+Rights apply per variant: a new language needs its own voice and likeness
+clearance (canon STU-02). Open question for the owner: whether Edo and Yoruba
+are first-class launch languages or a later extension.
