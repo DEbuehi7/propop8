@@ -203,3 +203,83 @@ writing; P2 preserve extensions; P3 archive the rest.
 - Proposed family colours reuse KIRTLED move colours (CN-19).
 - Cross-franchise comedy specializations and the LAP pairing (Zip and Switch)
   are the study's suggestions and need the character registry (CN-15).
+
+---
+
+# Part 3: dark (black) humor and blending (owner request, 12 Dec 2026)
+
+Status: proposed writing guidance, same as the rest. Dark humor is a **tone
+dial and a shared technique across L1, L2 and L3**, not a fourth family and not
+a software module. Nothing here is canon.
+
+## What "dark" means here
+
+Humor that goes to uncomfortable places (death, failure, money, power,
+surveillance, institutional indifference, the ego) and is funny because it is
+precise, not because it is cruel. It is **intelligent** (the logic holds),
+**intentional** (every dark beat earns its place), **intense** (it commits and
+does not apologize mid-joke) and **creative** (the turn is surprising). The
+Garri Theory already works this way: it lands a bodily-function argument and
+then questions the economic value of a degree.
+
+## Intensity dial (proposed labels, owner approves)
+
+| Level | Feel | Where it may appear |
+|---|---|---|
+| D0 | Light irony, no sting | Everywhere, including family sessions |
+| D1 | Bleak observation: money, bureaucracy, failure, the ego | General audience |
+| D2 | Mortality, loss, systemic cruelty, played deadpan | Mature-labelled sessions only |
+| D3 | The edge: the joke indicts the listener's assumption | Mature-labelled, owner-approved sketch by sketch |
+
+## Guardrails (from the master prompt, applied to dark)
+
+- The target is **behaviour, systems, assumptions and the speaker's own ego**.
+  It is not a group, a disability, poverty, race, or a real person's or
+  community's actual tragedy.
+- No jokes that make self-harm, abuse or a real, identifiable death the
+  punchline. Fictional mortality (a lapsed funeral plan, a will, a ghost
+  tenant) is fine.
+- Dark humor is labelled in the sketch sheet (D-level and audience) so a family
+  session can never pick one up by accident.
+- Cultural and character review applies at every level (CN-20).
+
+## Blending between jokes
+
+Dark lands harder when it arrives through warmth, so sequence and bridge
+instead of stacking.
+
+1. **Word bridge.** The last word of one sketch is the first word of the next
+   ("...a very large withdrawal." / "Withdrawal is also what I call my last
+   family dinner.").
+2. **Tonal handoff.** Let L1 mischief end in silence, hand to an L2 deadpan
+   chime, then drop the dark beat into the quiet. The silence carries it.
+3. **Callback chain.** A harmless early detail (the parking space, the
+   subscription, the logo) returns later with a darker meaning.
+4. **Slow descent.** In a session, order sketches D0, D0, D1, D1, D2, then a
+   D0 palate cleanser. End on a laugh, not a wince.
+5. **Second punchline as the dark turn.** After the audience thinks the joke is
+   over, the second punchline is the uncomfortable truth (the owner's
+   "unexpected second punchline" quality).
+6. **Recurring bridge voice.** One straight-man voice (security guard,
+   building assistant) moves between sketches so the tone shift feels
+   authored. Sound: one triangle chime for a clean beat, a lower note for a
+   dark one.
+
+## Example sketches (original proposals, not approved)
+
+**L2, D2: The Lapsed Plan.** Security guard: "Oga, your funeral plan lapsed
+last month." Oga: "I am not dead." Guard: "Not yet. Your parking permit is
+valid until 2030." Oga: "So I can be buried legally?" Guard: "Only in Zone B."
+Single low chime.
+
+**L3, D1: The Will.** "I left everything to my future self." "And?" "He is
+contesting the will." Silence. "He says the present me was reckless."
+
+**Bridge between them.** After "Only in Zone B", the next sketch opens on a
+woman reading a will aloud: "Zone B is where I hid the spare key." The
+deadpan carries the tone across with no explanation.
+
+## Open items
+
+Owner chooses the dial names and whether D3 exists at all, and which sketches
+get a mature label. See CN-20 for the earlier parking sketch.
