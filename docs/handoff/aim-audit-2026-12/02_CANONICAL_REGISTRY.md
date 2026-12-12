@@ -1,0 +1,42 @@
+# 02 Canonical registry (pointer, not a copy)
+
+The authority is `lib/canon/` (hash-locked by `tests/canon.test.ts`), summarized in `docs/canon/README.md`, full register in `docs/canon/REGISTER.md`. **Canon version 1.19.0**, 235 entries: LOCKED 159, SPEC 25, RESEARCH 17, PROPOSED 15, CONCEPT 10, OPEN 9. A LOCKED entry changes only with the owner's approval and a version bump. This file does not restate the register.
+
+## Versions (Verified, `docs/PROJECT_STATE.md`)
+
+`CANON_VERSION` 1.19.0 · audit `ENGINE_VERSION` 1.1.0 · `RENT_ROLL_REVIEW_VERSION` 1.0.0 · `PURE_RULES_VERSION` 1.0.0 · `PHASE1_RULES_VERSION` phase1-gate-1.0.0 · Next.js 16.4.6 · Node 22 on Netlify.
+
+## Rules most relevant to this audit
+
+| ID | Rule (short) | Status |
+|---|---|---|
+| TRI-13 | G.A.T.E.S. = Genome, AIM, Triadic, EDO, System. No other expansion | LOCKED |
+| TRI-14 | AIM and EDO are never expanded in art, copy or interfaces | LOCKED |
+| GOV-14 | Calculations are deterministic; AI explains, never decides | LOCKED |
+| GOV-15 | Media and property data never merge | LOCKED |
+| GOV-16 | No employer data or imagery without written clearance | LOCKED |
+| GOV-24 | Autonomy stays bounded; prove the first property decision before 99% autonomy | LOCKED |
+| GOV-32 to 35 | AI proposes, deterministic validation decides; seven drift types; five protections; promotion gate | LOCKED |
+| GOV-36 | AIM-DIB v0.1 (proposed name) | SPEC, not built |
+| GOV-37 | Chess-engine and hardware analogies | RESEARCH |
+| P8O-02, GOV-10 | No new major features past the Phase 0D gate until it passes | SPEC (partial) |
+| ROB-04 | Robot safety: no cloud-dependent stop, independent local stop | LOCKED |
+| D8-26 to D8-32 | Dance8 Atlas (KA Initiate, RA Adapt, LA Express, TI Transition, DO Resolve; IR = reflect, integrate, regenerate, not a note) | LOCKED/SPEC (D8-29, D8-32 not built) |
+| KIRTLED | Y of three 120 degree arms, 24 StrikeCells; KA SPIN, RA ROLL, LA FLIP (magenta), TI JUMP (gold), DO STOMP (teal); DASH FREEZE has no Atlas meaning | Canon (Dance8 entries) |
+
+## Conflict Nodes (not resolved here)
+
+| Node | Source A | Source B | Decision needed from the owner |
+|---|---|---|---|
+| CN-01 | The master audit prompt names **Architecture Moves Slow, Wisdom Moves Slow, Dot State, Night Shift, Power of Threes, Don't-overdevelop** as canon | Searched `lib/` and `docs/`: **no match** for those terms (Verified, grep, 11 Dec) | Which document is authoritative for each? Until named, reviewers must not treat them as repo canon |
+| CN-02 | Same prompt defines **EDO as Execute, Delegate, Outsource** with numeric thresholds | TRI-14: EDO is never expanded in art, copy or interfaces. No Execute/Delegate/Outsource text found in canon | Is E/D/O a private operating rule (keep out of public copy) or a canon entry to add? |
+| CN-03 | Privacy policy (`lib/legal-content.ts`) says uploads are deleted 30 days after upload | Nothing enforces it (audit finding R1) | Run and schedule the purge, or change the wording |
+| CN-04 | Privacy policy names n8n | No code in this repo uses n8n (`docs/security/VENDORS.md`) | Confirm or remove |
+| CN-05 | Privacy policy omits Netlify | Netlify hosts the site and holds every server secret | Add or confirm with counsel |
+| CN-06 | AAR spec lists IR as "Reflect" | Canon: reflect, integrate, regenerate | Canon wins; spec text to be corrected |
+| CN-07 | Atlas open item | Edmonton and Doha are registered nodes in no route | Assign or leave unrouted |
+| CN-08 | An earlier review calls a rap album "The World Got Bars" | The rap album built here is titled *Broken Car, Golden Sky* | Owner names it; no canon impact |
+
+## Precedence used
+
+The most recent explicitly approved canon entry beats older discussion, generated art and unapproved proposals. Where unclear, a Conflict Node is opened and nothing is silently merged.

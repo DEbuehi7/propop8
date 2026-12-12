@@ -1,0 +1,81 @@
+{
+  "handoff_version": "1.0.0-draft",
+  "created": "2026-12-11",
+  "repository": {
+    "name": "DEbuehi7/propop8",
+    "visibility_at_creation": "public",
+    "base_branch": "main",
+    "base_commit": "d08acfb37176f0f85c2364ab4ec6baaf50e3f13c",
+    "handoff_branch": "docs/aim-handoff-package",
+    "open_pull_requests_not_in_base": ["#97 registry schemas and audit replay fixtures"]
+  },
+  "canonical_source_versions": {
+    "canon": "1.19.0",
+    "audit_engine": "1.1.0",
+    "rent_roll_review": "1.0.0",
+    "pure_rules": "1.0.0",
+    "phase1_rules": "phase1-gate-1.0.0",
+    "next": "16.4.6",
+    "node_on_netlify": "22"
+  },
+  "documents": [
+    "00_READ_ME_FIRST.md", "01_AIM_EXECUTIVE_STATE.md", "02_CANONICAL_REGISTRY.md",
+    "03_ECOSYSTEM_INVENTORY.md", "04_ARCHITECTURE_AND_DEPENDENCIES.md", "05_CUSTOMER_READINESS.md",
+    "06_DEVELOPMENT_TRIAGE.md", "07_EVIDENCE_AND_TEST_REPORT.md", "08_RISK_AND_CONFLICT_REGISTRY.md",
+    "09_RESOURCE_AND_COST_REPORT.md", "10_FUTURE_UPGRADE_VAULT.md", "11_ARCHIVE_INDEX.md",
+    "12_GEMINI_REVIEW_PROMPT.md", "13_CHATGPT_REVIEW_PROMPT.md", "14_COPILOT_REVIEW_PROMPT.md",
+    "15_REVIEW_CONSOLIDATION_TEMPLATE.md", "16_CUSTOMER_PHASE_EXECUTION_PLAN.md",
+    "CONSOLIDATED_EXTERNAL.md", "build_consolidated.sh"
+  ],
+  "evidence_references": [
+    "docs/PROJECT_STATE.md",
+    "docs/canon/README.md",
+    "docs/canon/REGISTER.md",
+    "docs/canon/AI_DRIFT.md",
+    "docs/audit/RENT_ROLL_REVIEW_SOP.md",
+    "docs/audit/PROPOPS8_PRODUCTION_AUDIT_2026-10-10.md",
+    "docs/security/README.md",
+    "docs/security/VENDORS.md",
+    "docs/security/RESTORE_TEST.md",
+    "docs/handoff/CHATGPT_UPDATE.md",
+    "lib/products.ts",
+    "lib/legal-content.ts",
+    "tests/routeAuth.test.ts"
+  ],
+  "verification": {
+    "command": "npm run verify",
+    "on": "main at d08acfb",
+    "tests": 650,
+    "pass": 650,
+    "fail": 0,
+    "scope": "code only; no live system was inspected"
+  },
+  "component_classification": {
+    "P1_perfect": ["rent_roll_integrity_review_offer", "operations_audit_path", "privacy_retention_legal_wording", "phase_0d_security_gate", "fixture_review"],
+    "P2_preserve": ["aim_b5r", "aim_dib_and_replay_harness", "dance8_engine_and_atlas", "pure_ai", "stuttr", "plate8", "ocular_oi12", "dance8_avx", "antipodal_reciprocity", "recert_and_calculator_tools", "registry_json_schemas"],
+    "P3_archive_recommended": ["superseded_handoff_notes", "stale_remote_branch_feat_registry_schemas", "concept_hardware_as_active_work"]
+  },
+  "redaction": {
+    "tier": "A",
+    "secrets": "none included; environment variables listed by name only",
+    "personal_identifiers": "none included",
+    "tenant_employer_brokerage_data": "none included",
+    "customer_files": "none exist in the package",
+    "tier_b_internal_evidence": "not created",
+    "transmitted_to_outside_services": false
+  },
+  "known_limitations": [
+    "No live system inspected (Netlify, Supabase, Stripe, Tally, Gumroad, Resend)",
+    "Costs, subscriptions and revenue are Unknown",
+    "46 replay fixture cases are unreviewed by the owner",
+    "Doctrines named in the master prompt are not found in repo canon (conflict nodes CN-01, CN-02)",
+    "Engineering evidence was largely produced by one AI (Claude)",
+    "Readiness scores are an assessment convention, not canon"
+  ],
+  "review_status": {
+    "gemini": "not started",
+    "chatgpt": "not started",
+    "copilot": "not started",
+    "owner_approval": "pending"
+  }
+}
