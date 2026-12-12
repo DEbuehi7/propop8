@@ -34,6 +34,8 @@ Status words:
 |---|---|---|
 | [aim-dataset/CONTRACT.md](aim-dataset/CONTRACT.md) | Dataset contract: tables, allowed values, gates G0–G6, evidence rules | Reference (draft contract) |
 | [../data/aim-b5r/phase1/README.md](../data/aim-b5r/phase1/README.md) | Phase 1 identity kit for the Kern/Fresno pilot (G0) | Current |
+| [aim-b5r/PROGRAMMABLE_HABITAT.md](aim-b5r/PROGRAMMABLE_HABITAT.md) | Proposed research: programmable surfaces, privacy-first sensing (P2, not canon) | Proposed (11 Dec 2026) |
+| [aim-b5r/STRUCTURAL_GENOME.md](aim-b5r/STRUCTURAL_GENOME.md) | Proposed research: structural bay, adaptive furniture (P2, not engineering) | Proposed (11 Dec 2026) |
 | [aim-b5r/PHOTO_SCREEN.md](aim-b5r/PHOTO_SCREEN.md) | Photo screen: photos in, a first-look report out | Current |
 | [aim-b5r/FACADE_INTELLIGENCE.md](aim-b5r/FACADE_INTELLIGENCE.md) | Façade Intelligence System: audit, rules, E/S/C register, next decision | Current |
 | [aim-b5r/CONTEXT_DIGNITY.md](aim-b5r/CONTEXT_DIGNITY.md) | Context & Dignity Engine study: how it fits canon, conflicts, checked numbers, the Atlantic atlas review | Research (canon 1.8.0, proposed) |

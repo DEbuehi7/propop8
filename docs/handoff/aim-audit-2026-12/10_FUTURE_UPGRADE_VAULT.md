@@ -15,6 +15,9 @@ A preserved item is **not** a development commitment. Each has an activation con
 | Digital twins, EDO Droid, AI glasses, digital dreads, modular staff | Concept | Canon and memory notes | Validated use case and budget | Canon safety gates |
 | AIM-B5R screens, Phase 1 gates G1 to G6 | Partly specified | `docs/aim-dataset/CONTRACT.md`, `data/aim-b5r/phase1/` | First sale made and an acquisition workflow is chosen | Source registry, signed gate decisions |
 | Additional replay fixtures (B5R screens, Dance8 decisions) | Not built | Pattern in `lib/canon/replay.ts` | The workflow itself goes live | Reviewed cases |
+| Programmable Habitat (six-surface room, eight surface families, privacy-first sensing) | Proposed research (P2) | `docs/aim-b5r/PROGRAMMABLE_HABITAT.md` | Customer need, research budget or operating benefit; start with digital visualization | Canon B5R-27 tiers (CN-09), GOV-15, GOV-16, life safety independent of displays |
+| Structural Genome and Adaptive Furniture | Proposed research (P2); not engineering | `docs/aim-b5r/STRUCTURAL_GENOME.md` | Funded project with a licensed engineer | Rename gates and codes first (CN-11, CN-12); deterministic furniture control, ROB-04 |
+| Hanwa nonprofit housing initiative | Proposed, entity status unresolved (CN-10) | Private analysis; not in this repository | Attorney review, entity decision, owner approval | Separation from AIM: no grant-funded transfer of AIM IP, conflict-of-interest rules, GOV-16 |
 | Plate8 monitoring (P8O-04) | SPEC | `app/plate8/monitoring` | After the Phase 0D gate | Own Supabase project |
 
 Rule: before any item is activated, restate the reduction questions (file 06) and get the owner's written approval.

@@ -17,6 +17,8 @@ Severity: Critical, High, Medium, Low, Research. A failed critical security, pri
 | RK-11 | Engineering | Fixtures captured from current engine, unreviewed; could freeze a bug as expected | Medium | `docs/canon/AI_DRIFT.md` | Owner reviews hard cases first | Yes |
 | RK-12 | Process | Stacked pull requests lost twice when a base branch was deleted | Low | GitHub history (#92, #95, #96) | Merge in order; keep base branches until merged | No |
 | RK-13 | Scope | Large unbuilt research surface competes with the first sale | High | file 03, canon not_built counts | Development freeze (file 06) | Yes |
+| RK-15 | Legal | Hanwa nonprofit plans could blur charitable and private benefit if funds or grant-built IP flow to AIM; entity status unresolved | High if pursued | CN-10, studies filed 11 Dec | Attorney first; keep the two separate; no filing until resolved | Yes |
+| RK-16 | Safety | Structural and furniture-automation studies contain assumed loads and illustrative budgets that could be mistaken for engineering | Medium | `docs/aim-b5r/STRUCTURAL_GENOME.md` | Marked not-engineering; no build without a licensed engineer | No |
 | RK-14 | Financial | Spend and subscriptions Unknown | Medium | file 09 | Fill the table | Yes |
 
 ## Conflict Nodes
