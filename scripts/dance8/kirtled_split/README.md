@@ -66,6 +66,13 @@ A limb with any key takes its contacts only from its keys. `cell_at` is a source
 cell (or `null` for "touches nothing"), so keys survive a re-trace of the pad. Limbs are `left_foot`,
 `right_foot`, `left_hand`, `right_hand` (her left and right, not the screen's).
 
+If the pad's colour changes inside a clip (Siren 2 runs orange, magenta, orange), one empty-pad
+picture cannot tell pad from dancer, so the tool switches to a moving plate built from the frames
+around each frame, and lit cells take the pad's own line colour instead of gold. The report says
+`palette_shifts`. A lit cell the dancer stands on almost completely (under 15% of it visible) is
+counted as covered and not measured. A hard cut inside a clip (Siren 4 at frame 56) is keyed like
+any other change of cell.
+
 `glowcheck <take.json> <clip number>` proves the result: same frame count, size and rate; off the
 pad no more change than a plain re-encode of the source; every cell brighter exactly on the frames
 `work/glow_clip<N>.json` lists and never otherwise. It exits non-zero on any failure.

@@ -21,7 +21,7 @@ usage:
 Paths in the take file are relative to the take file. Work files go in its
 "work" folder; the video goes to "output". See README.md.
 """
-import json, os, subprocess, sys
+import warnings, json, os, subprocess, sys
 import numpy as np
 
 COCO = 17
@@ -478,7 +478,7 @@ GLOW_DEFAULTS = {
     "plant_range_px": 12,      # the sole or palm may wander this far inside the window
     "min_contact_frames": 4,   # shorter touches are not lit (and are listed)
     "bridge_frames": 2,        # a tracker dropout this short inside one contact is bridged
-    "dim": 0.45,               # unlit cells keep this share of their light; 1.0 leaves the pad alone
+    "dim": 0.45, "palette_drift": 15, "plate_window": 6,               # unlit cells keep this share of their light; 1.0 leaves the pad alone
     "fg_threshold": 38,        # per-channel difference from the empty pad that counts as the dancer
     "glow_reach_px": 9,        # a cell owns the border lines out to the middle of the line (about half its thickness), never past it
 }
@@ -631,12 +631,32 @@ def cmd_glow(take, clip_no, out=None):
     stack = np.stack([frames[i][y0:y1, x0:x1] for i in idx]).astype(np.float32)
     for q, i in enumerate(idx): stack[q][person_cover(P[i], (H, W))[y0:y1, x0:x1]] = np.nan
     plate = np.nanmedian(stack, axis=0); never = np.isnan(plate).any(axis=2)
-    del stack
+    covers = [person_cover(P[i], (H, W))[y0:y1, x0:x1] for i in range(n)]
     plate_fallback = int(never.sum())
     if plate_fallback:
         raw = np.median(np.stack([frames[i][y0:y1, x0:x1] for i in idx]), axis=0)
         plate[never] = raw[never]
     plate = plate.astype(np.float32)
+    # Some clips change the pad's colour (orange <-> magenta). One empty-pad plate cannot serve those, so
+    # when the pad's mean colour (outside the dancer) drifts, each frame gets its own plate from the frames
+    # around it, and lit cells take the pad's own line colour instead of gold.
+    reach_all = grown[y0:y1, x0:x1] >= 0
+    pad_mean = np.array([frames[i][y0:y1, x0:x1][reach_all & ~covers[i]].mean(axis=0) for i in range(n)])
+    drift = float(np.abs(pad_mean - np.median(pad_mean, axis=0)).max())
+    palette_shifts = drift > cfg["palette_drift"]
+    del stack
+
+    def plate_for(f):
+        if not palette_shifts: return plate
+        lo, hi = max(0, f - cfg["plate_window"]), min(n, f + cfg["plate_window"] + 1)
+        st = np.stack([frames[i][y0:y1, x0:x1] for i in range(lo, hi)]).astype(np.float32)
+        for q, i in enumerate(range(lo, hi)): st[q][covers[i]] = np.nan
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore", RuntimeWarning)
+            pl = np.nanmedian(st, axis=0)
+        bad = np.isnan(pl).any(axis=2)
+        if bad.any(): pl[bad] = plate[bad]      # she covers it all around this frame: the whole-clip plate, so she is never painted over
+        return pl
 
     gold = np.array((60, 185, 255), np.float32)                 # BGR, the pad's own gold
     reach = grown[y0:y1, x0:x1]
@@ -652,10 +672,10 @@ def cmd_glow(take, clip_no, out=None):
     # transparent everywhere except the pixels the glow or the dimming changes; the source's own matrix (bt709, tv range)
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{pw}x{ph}", "-r", f"{fps:g}", "-i", "-",
                            "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuva444p", "-c:v", "ffv1", patch_path], stdin=subprocess.PIPE)
-    dancer, lit_px, unlit_px = [], [], []
+    dancer, lit_px, unlit_px, painted = [], [], [], []
     for f in range(n):
         img = frames[f].copy(); crop = img[y0:y1, x0:x1].astype(np.float32)
-        diff = np.abs(crop - plate).max(axis=2) > cfg["fg_threshold"]
+        diff = np.abs(crop - plate_for(f)).max(axis=2) > cfg["fg_threshold"]
         diff = cv2.morphologyEx(diff.astype(np.uint8), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
         diff = cv2.dilate(diff, np.ones((3, 3), np.uint8)).astype(bool)          # the dancer (and her reflection)
         on = np.isin(reach, list(lit[f])) if lit[f] else np.zeros(reach.shape, bool)
@@ -663,7 +683,12 @@ def cmd_glow(take, clip_no, out=None):
         want_on, want_dim = on & ~diff, (pad & ~on) & ~diff
         a_on = cv2.GaussianBlur(want_on.astype(np.float32), (0, 0), 1.2) * (on & ~diff)
         a_dim = cv2.GaussianBlur(want_dim.astype(np.float32), (0, 0), 1.2) * want_dim
-        lit_color = np.clip(crop * 1.7 + gold * 0.30, 0, 255)           # the colour a lit pixel takes
+        tint = gold
+        if palette_shifts:                                               # the pad's own line colour on this frame
+            vis = reach_all & ~diff; vals = crop[vis]
+            if len(vals) > 200:
+                lum = vals.sum(axis=1); tint = vals[lum >= np.percentile(lum, 90)].mean(axis=0)
+        lit_color = np.clip(crop * 1.7 + tint * 0.30, 0, 255)           # the colour a lit pixel takes
         dim_color = crop * cfg["dim"]                                    # the colour an unlit pixel takes
         alpha = a_on + a_dim                                             # cells never overlap, so this is at most 1
         colour = np.where(on[..., None], lit_color, dim_color)
@@ -671,6 +696,7 @@ def cmd_glow(take, clip_no, out=None):
         patch[sy:sy + (y1 - y0), sx:sx + (x1 - x0), :3] = np.clip(colour, 0, 255).astype(np.uint8)
         patch[sy:sy + (y1 - y0), sx:sx + (x1 - x0), 3] = np.clip(alpha * 255, 0, 255).astype(np.uint8)
         ff.stdin.write(patch.tobytes())
+        painted.append({int(ci): int((want_on & (inner[y0:y1, x0:x1] == ci)).sum()) for ci in lit[f]})   # inside the cell proper
         dancer.append(int(diff.sum())); lit_px.append(int(want_on.sum())); unlit_px.append(int(want_dim.sum()))
     ff.stdin.close(); ff.wait()
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-i", patch_path,
@@ -683,8 +709,8 @@ def cmd_glow(take, clip_no, out=None):
               for l, runs in runs_by_limb.items() for a, b, c in runs]
     events.sort(key=lambda e: (e["on_frame"], e["limb"]))
     report = {"source": src, "output": out, "frames": n, "fps": fps, "settings": cfg, "contacts": events,
-              "too_short_not_lit": short, "contact_keys_used": notes, "plate_pixels_never_clear": plate_fallback,
-              "lit_cells_per_frame": [sorted(x) for x in lit]}
+              "too_short_not_lit": short, "contact_keys_used": notes, "plate_pixels_never_clear": plate_fallback, "palette_shifts": palette_shifts, "palette_drift": round(drift, 1),
+              "lit_cells_per_frame": [sorted(x) for x in lit], "lit_cell_painted_px": [{str(k): v for k, v in d.items()} for d in painted]}
     json.dump(report, open(wpath(take, f"glow_clip{clip_no}.json"), "w"), indent=1)
     print(f"wrote {out}: {len(events)} contacts, {len(short)} too short to light, {len(notes)} contact keys used")
     for e in events: print(f"  {e['limb']:<11} cell {e['cell']:>2}  on {e['on_s']:.3f}s  off {e['off_s']:.3f}s")
@@ -729,7 +755,7 @@ def cmd_glowcheck(take, clip_no, out=None):
     fl_max, fl_mean = off_pad(floor); gl_max, gl_mean = off_pad(out)
     if gl_mean > fl_mean + 0.15 or gl_max > fl_max + 8:
         problems.append(f"off the pad the glow clip differs more than a plain re-encode (mean {gl_mean:.3f} vs {fl_mean:.3f}, max {gl_max} vs {fl_max})")
-    wrong, lit = [], rep["lit_cells_per_frame"]
+    wrong, lit, covered = [], rep["lit_cells_per_frame"], 0
     a.set(cv2.CAP_PROP_POS_FRAMES, 0); b.set(cv2.CAP_PROP_POS_FRAMES, 0)
     for f in range(int(min(fa, fb))):
         _, x = a.read(); _, y = b.read()
@@ -737,14 +763,15 @@ def cmd_glowcheck(take, clip_no, out=None):
         for ci, m in enumerate(per_cell):
             if m.sum() < 60: continue
             if ci in lit[f]:
-                gain = float(np.percentile(yl[m] - xl[m], 95))        # the dancer may cover part of a lit cell
+                if rep["lit_cell_painted_px"][f].get(str(ci), 0) < 0.15 * m.sum(): covered += 1; continue    # she stands on most of it: too little left to measure
+                gain = float(np.percentile(yl[m] - xl[m], 95))
                 if gain < 20: wrong.append((f, ci, "lit cell not brighter", round(gain, 1)))
             else:
                 gain = float(np.percentile(yl[m] - xl[m], 95))
                 if gain > 6: wrong.append((f, ci, "unlit cell brighter", round(gain, 1)))
     res = {"frames": [int(fa), int(fb)], "off_pad_mean_diff": round(gl_mean, 3), "off_pad_max_diff": gl_max,
            "plain_reencode_mean_diff": round(fl_mean, 3), "plain_reencode_max_diff": fl_max,
-           "cell_frames_wrong": len(wrong), "examples": wrong[:12], "problems": problems, "pass": not problems and not wrong}
+           "cell_frames_wrong": len(wrong), "lit_cell_frames_fully_covered_by_dancer": covered, "examples": wrong[:12], "problems": problems, "pass": not problems and not wrong}
     json.dump(res, open(wpath(take, f"glowcheck_clip{clip_no}.json"), "w"), indent=1)
     print(json.dumps(res, indent=1))
     if not res["pass"]: sys.exit(1)

@@ -291,6 +291,235 @@
         534
       ],
       "why": "read from the frames: fingertips rest on this cell from f98 to the end; f91-f97 is the hand crossing the shared corner, so neither cell is lit"
+    },
+    {
+      "clip": 2,
+      "limb": "right_hand",
+      "frames": [
+        0,
+        34
+      ],
+      "cell_at": [
+        428,
+        508
+      ],
+      "why": "read from the frames: fingers flat on the cell through f34, fingertips lifting f35"
+    },
+    {
+      "clip": 2,
+      "limb": "right_foot",
+      "frames": [
+        0,
+        43
+      ],
+      "cell_at": [
+        357,
+        498
+      ],
+      "why": "read from the frames: boot flat on the cell through f41, heel lifts f42-43, in the air f44-47"
+    },
+    {
+      "clip": 2,
+      "limb": "right_foot",
+      "frames": [
+        48,
+        120
+      ],
+      "cell_at": [
+        428,
+        508
+      ],
+      "why": "read from the frames: boot lands flat on the cell f48 and stays"
+    },
+    {
+      "clip": 2,
+      "limb": "left_foot",
+      "frames": [
+        0,
+        37
+      ],
+      "cell_at": [
+        862,
+        510
+      ],
+      "why": "read from the frames: toe on the cell through f37, repositions f38-39"
+    },
+    {
+      "clip": 2,
+      "limb": "left_foot",
+      "frames": [
+        40,
+        120
+      ],
+      "cell_at": [
+        819,
+        505
+      ],
+      "why": "read from the frames: boot settled on the cell from f40 and stays"
+    },
+    {
+      "clip": 3,
+      "limb": "right_foot",
+      "frames": [
+        0,
+        30
+      ],
+      "cell_at": [
+        428,
+        508
+      ],
+      "why": "read from the frames: boot flat on the cell, heel lifts f30, in the air f32"
+    },
+    {
+      "clip": 3,
+      "limb": "right_foot",
+      "frames": [
+        34,
+        120
+      ],
+      "cell_at": [
+        522,
+        524
+      ],
+      "why": "read from the frames: lands on the cell f34 and stays"
+    },
+    {
+      "clip": 3,
+      "limb": "left_foot",
+      "frames": [
+        0,
+        38
+      ],
+      "cell_at": [
+        819,
+        505
+      ],
+      "why": "read from the frames: boot on the cell through f38, in the air f40"
+    },
+    {
+      "clip": 3,
+      "limb": "left_foot",
+      "frames": [
+        42,
+        120
+      ],
+      "cell_at": [
+        739,
+        526
+      ],
+      "why": "read from the frames: lands on the cell f42 and stays"
+    },
+    {
+      "clip": 4,
+      "limb": "right_foot",
+      "frames": [
+        0,
+        55
+      ],
+      "cell_at": [
+        522,
+        524
+      ],
+      "why": "read from the frames: boot on the cell until the hard cut at f56"
+    },
+    {
+      "clip": 4,
+      "limb": "right_foot",
+      "frames": [
+        56,
+        120
+      ],
+      "cell_at": [
+        576,
+        524
+      ],
+      "why": "read from the frames: after the cut at f56 the boot is on this cell and stays"
+    },
+    {
+      "clip": 4,
+      "limb": "left_foot",
+      "frames": [
+        0,
+        55
+      ],
+      "cell_at": [
+        739,
+        526
+      ],
+      "why": "read from the frames: boot on the cell until the hard cut at f56"
+    },
+    {
+      "clip": 4,
+      "limb": "left_foot",
+      "frames": [
+        56,
+        120
+      ],
+      "cell_at": [
+        697,
+        523
+      ],
+      "why": "read from the frames: after the cut at f56 the boot is on this cell and stays"
+    },
+    {
+      "clip": 1,
+      "limb": "left_hand",
+      "frames": [
+        0,
+        120
+      ],
+      "cell_at": null,
+      "why": "read from the frames: this hand touches the pad nowhere in the clip"
+    },
+    {
+      "clip": 2,
+      "limb": "left_hand",
+      "frames": [
+        0,
+        120
+      ],
+      "cell_at": null,
+      "why": "read from the frames: this hand touches the pad nowhere in the clip"
+    },
+    {
+      "clip": 3,
+      "limb": "left_hand",
+      "frames": [
+        0,
+        120
+      ],
+      "cell_at": null,
+      "why": "read from the frames: this hand touches the pad nowhere in the clip"
+    },
+    {
+      "clip": 3,
+      "limb": "right_hand",
+      "frames": [
+        0,
+        120
+      ],
+      "cell_at": null,
+      "why": "read from the frames: this hand touches the pad nowhere in the clip"
+    },
+    {
+      "clip": 4,
+      "limb": "left_hand",
+      "frames": [
+        0,
+        120
+      ],
+      "cell_at": null,
+      "why": "read from the frames: this hand touches the pad nowhere in the clip"
+    },
+    {
+      "clip": 4,
+      "limb": "right_hand",
+      "frames": [
+        0,
+        120
+      ],
+      "cell_at": null,
+      "why": "read from the frames: this hand touches the pad nowhere in the clip"
     }
   ]
 }
