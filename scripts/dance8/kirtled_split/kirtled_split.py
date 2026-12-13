@@ -463,6 +463,293 @@ def cmd_render(take, t_start=None, t_end=None):
     print(f"wrote {out}: {len(pk)} dips, median {report['dip_to_beat_median_s']:.3f}s from a beat")
 
 
+# -------------------------------------------------------------------- glow
+# One clip in, the same clip out, with a pad cell lit only while a foot or hand
+# is planted on it: on at touch, off at lift, never sliding from cell to cell.
+# Nothing else in the picture changes (checked frame by frame afterwards).
+LIMBS_GLOW = {"left_foot": (L_AN, L_KN), "right_foot": (R_AN, R_KN),
+              "left_hand": (L_WR, L_EL), "right_hand": (R_WR, R_EL)}
+GLOW_DEFAULTS = {
+    "foot_k": 0.42,            # sole = ankle + foot_k * (ankle - knee)
+    "palm_k": 0.35,            # palm = wrist + palm_k * (wrist - elbow)
+    "box_half_px": 14,         # contact box around the sole or palm
+    "min_cell_frac": 0.25,     # share of the box that must lie on one cell
+    "plant_window": 7,         # frames looked at to call a limb planted
+    "plant_range_px": 12,      # the sole or palm may wander this far inside the window
+    "min_contact_frames": 4,   # shorter touches are not lit (and are listed)
+    "bridge_frames": 2,        # a tracker dropout this short inside one contact is bridged
+    "dim": 0.45,               # unlit cells keep this share of their light; 1.0 leaves the pad alone
+    "fg_threshold": 38,        # per-channel difference from the empty pad that counts as the dancer
+    "glow_reach_px": 9,        # a cell owns the border lines out to the middle of the line (about half its thickness), never past it
+}
+
+
+def contact_points(k, limb, cfg):
+    """Sole (feet) or palm (hands) point per frame, from the tracked joints. k: (n, 17, 3)."""
+    a, b = LIMBS_GLOW[limb]
+    f = cfg["foot_k"] if "foot" in limb else cfg["palm_k"]
+    return k[:, a, :2] + f * (k[:, a, :2] - k[:, b, :2]), k[:, a, 2]
+
+
+def planted_mask(pts, conf, window, max_range, min_conf=0.3):
+    """True where the point stays within max_range px for the whole window around the frame.
+    Unknown (low confidence) is never planted."""
+    n, h = len(pts), window // 2
+    out = np.zeros(n, bool)
+    for i in range(n):
+        lo, hi = max(0, i - h), min(n, i + h + 1)
+        if hi - lo <= h: continue
+        w = pts[lo:hi]
+        out[i] = conf[lo:hi].min() >= min_conf and np.hypot(np.ptp(w[:, 0]), np.ptp(w[:, 1])) <= max_range
+    return out
+
+
+def cell_under(labels, pt, half, min_frac):
+    """Index of the cell holding at least min_frac of the (2*half)-square box around pt, else -1."""
+    H, W = labels.shape
+    x0, x1 = int(round(pt[0])) - half, int(round(pt[0])) + half
+    y0, y1 = int(round(pt[1])) - half, int(round(pt[1])) + half
+    x0c, x1c, y0c, y1c = max(0, x0), min(W, x1), max(0, y0), min(H, y1)
+    if x1c <= x0c or y1c <= y0c: return -1
+    box = labels[y0c:y1c, x0c:x1c].ravel(); box = box[box >= 0]
+    if box.size == 0: return -1
+    cnt = np.bincount(box); c = int(np.argmax(cnt))
+    return c if cnt[c] >= min_frac * (2 * half) ** 2 else -1
+
+
+def contact_runs(cell_ids, min_len, bridge):
+    """Per-frame cell ids (-1 = not touching) -> [(first_frame, last_frame, cell)].
+    Same cell only: a foot that moves to the next cell is a new contact, never a slide."""
+    n, runs, i = len(cell_ids), [], 0
+    while i < n:
+        if cell_ids[i] < 0: i += 1; continue
+        j = i
+        while j + 1 < n and cell_ids[j + 1] == cell_ids[i]: j += 1
+        runs.append([i, j, int(cell_ids[i])]); i = j + 1
+    merged = []
+    for r in runs:
+        if merged and merged[-1][2] == r[2] and r[0] - merged[-1][1] - 1 <= bridge: merged[-1][1] = r[1]
+        else: merged.append(r)
+    return [tuple(r) for r in merged if r[1] - r[0] + 1 >= min_len], [tuple(r) for r in merged if r[1] - r[0] + 1 < min_len]
+
+
+def apply_contact_keys(ids, keys, limb, clip_no, resolve):
+    """Contacts the owner read off the frames (take file "contacts"). A limb with any key for this
+    clip takes its contacts ONLY from its keys: frames no key covers mean no contact, whatever the
+    tracker says. A key names the cell by a point inside it ("cell_at": [x, y], source pixels), so
+    it survives a re-trace of the pad; "cell_at": null means the limb touches nothing there.
+    Returns (keyed, notes)."""
+    mine = [k for k in keys if k["clip"] == clip_no and k["limb"] == limb]
+    if not mine: return False, []
+    ids[:] = -1; notes = []
+    for key in mine:
+        a, b = key["frames"]
+        cell = -1 if key["cell_at"] is None else resolve(key["cell_at"])
+        if cell is None: sys.exit(f"contact key for {limb}, frames {a}-{b}: no pad cell at {key['cell_at']}")
+        ids[a:b + 1] = cell
+        notes.append(f"{limb}, frames {a}-{b}: {'no contact' if cell < 0 else 'cell ' + str(cell)} ({key['why']})")
+    return True, notes
+
+
+def lit_frames(runs_by_limb, n):
+    """lit[f] = set of cells lit on frame f. Hard on at the first planted frame, hard off after the last."""
+    lit = [set() for _ in range(n)]
+    for runs in runs_by_limb.values():
+        for a, b, c in runs:
+            for f in range(a, b + 1): lit[f].add(c)
+    return lit
+
+
+def person_cover(k, shape):
+    """A deliberately generous mask of where the dancer can be, from her joints. Used only to
+    keep her out of the empty-pad plate; never drawn."""
+    import cv2
+    m = np.zeros(shape, np.uint8); ok = k[:, 2] > 0.2
+    for a, b in ((5, 7), (7, 9), (6, 8), (8, 10), (11, 13), (13, 15), (12, 14), (14, 16), (5, 6), (11, 12), (5, 11), (6, 12)):
+        if ok[a] and ok[b]: cv2.line(m, (int(k[a, 0]), int(k[a, 1])), (int(k[b, 0]), int(k[b, 1])), 1, 70)
+    for j, r in ((15, 70), (16, 70), (9, 55), (10, 55), (0, 60)):
+        if ok[j]: cv2.circle(m, (int(k[j, 0]), int(k[j, 1])), r, 1, -1)
+    return m.astype(bool)
+
+
+def cmd_glow(take, clip_no, out=None):
+    import cv2
+    cfg = dict(GLOW_DEFAULTS); cfg.update(take.get("glow", {}))
+    src = take["clips"][clip_no - 1]
+    out = out or wpath(take, os.path.splitext(os.path.basename(src))[0] + "-glow.mp4")
+    P = np.array(json.load(open(wpath(take, "pose.json")))[str(clip_no - 1)])
+    cells_xy = json.load(open(wpath(take, "cells.json")))["cells"]
+    cap = cv2.VideoCapture(src); fps = cap.get(cv2.CAP_PROP_FPS)
+    frames = []
+    while True:
+        ok, f = cap.read()
+        if not ok: break
+        frames.append(f)
+    cap.release()
+    n, (H, W) = len(frames), frames[0].shape[:2]
+    if len(P) != n: sys.exit(f"pose has {len(P)} frames but the clip has {n}; run track again")
+
+    cells = [np.round(np.array(c)).astype(np.int32) for c in cells_xy]
+    inner = np.full((H, W), -1, np.int32)
+    for ci, poly in enumerate(cells): cv2.fillPoly(inner, [poly], ci)
+    bg = (inner < 0).astype(np.uint8)
+    dist, lbl = cv2.distanceTransformWithLabels(bg, cv2.DIST_L2, 5, labelType=cv2.DIST_LABEL_PIXEL)
+    owner = np.full(lbl.max() + 1, -1, np.int32)
+    ys_, xs_ = np.where(bg == 0); owner[lbl[ys_, xs_]] = inner[ys_, xs_]
+    grown = owner[lbl]; grown[dist > cfg["glow_reach_px"]] = -1     # each cell's own area plus its border lines
+
+    def resolve(pt):
+        """The pad cell holding this source pixel, or the nearest cell within 12 px."""
+        x, y = int(round(pt[0])), int(round(pt[1]))
+        if 0 <= y < H and 0 <= x < W and grown[y, x] >= 0: return int(grown[y, x])
+        best, bd = None, -12.0
+        for ci, poly in enumerate(cells):
+            d = cv2.pointPolygonTest(poly, (float(pt[0]), float(pt[1])), True)
+            if d > bd: best, bd = ci, d
+        return best
+
+    # ---- contacts: planted limb + the one cell under it, per frame
+    runs_by_limb, short, notes = {}, [], []
+    keys = take.get("contacts", [])
+    for limb in LIMBS_GLOW:
+        pts, conf = contact_points(P, limb, cfg)
+        planted = planted_mask(pts, conf, cfg["plant_window"], cfg["plant_range_px"])
+        ids = np.full(n, -1, np.int32)
+        for f in range(n):
+            if planted[f]: ids[f] = cell_under(grown, pts[f], cfg["box_half_px"], cfg["min_cell_frac"])
+        keyed, kn = apply_contact_keys(ids, keys, limb, clip_no, resolve)
+        notes += kn
+        runs, dropped = contact_runs(ids, cfg["min_contact_frames"], cfg["bridge_frames"])
+        runs_by_limb[limb] = runs
+        short += [{"limb": limb, "frames": [a, b], "cell": c} for a, b, c in dropped]
+    lit = lit_frames(runs_by_limb, n)
+
+    # ---- the empty pad, from the frames where she is not over each pixel
+    ys, xs = np.where(grown >= 0)
+    y0, y1, x0, x1 = max(0, ys.min() - 12), min(H, ys.max() + 13), max(0, xs.min() - 12), min(W, xs.max() + 13)
+    idx = list(range(0, n, 2))
+    stack = np.stack([frames[i][y0:y1, x0:x1] for i in idx]).astype(np.float32)
+    for q, i in enumerate(idx): stack[q][person_cover(P[i], (H, W))[y0:y1, x0:x1]] = np.nan
+    plate = np.nanmedian(stack, axis=0); never = np.isnan(plate).any(axis=2)
+    del stack
+    plate_fallback = int(never.sum())
+    if plate_fallback:
+        raw = np.median(np.stack([frames[i][y0:y1, x0:x1] for i in idx]), axis=0)
+        plate[never] = raw[never]
+    plate = plate.astype(np.float32)
+
+    gold = np.array((60, 185, 255), np.float32)                 # BGR, the pad's own gold
+    reach = grown[y0:y1, x0:x1]
+    dancer, lit_px, unlit_px = [], [], []
+    # Only the pad's rectangle is redrawn, as a lossless patch laid over the untouched source, so the
+    # rest of the picture never takes a colour round trip. Even offsets and sizes keep chroma aligned.
+    px0, py0 = x0 - x0 % 2, y0 - y0 % 2
+    px1, py1 = x1 + (x1 - px0) % 2, y1 + (y1 - py0) % 2
+    px1, py1 = min(px1, W - (W - px0) % 2), min(py1, H - (H - py0) % 2)
+    patch_path = os.path.splitext(out)[0] + ".patch.mkv"
+    sx, sy = x0 - px0, y0 - py0
+    pw, ph = px1 - px0, py1 - py0
+    # transparent everywhere except the pixels the glow or the dimming changes; the source's own matrix (bt709, tv range)
+    ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{pw}x{ph}", "-r", f"{fps:g}", "-i", "-",
+                           "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuva444p", "-c:v", "ffv1", patch_path], stdin=subprocess.PIPE)
+    dancer, lit_px, unlit_px = [], [], []
+    for f in range(n):
+        img = frames[f].copy(); crop = img[y0:y1, x0:x1].astype(np.float32)
+        diff = np.abs(crop - plate).max(axis=2) > cfg["fg_threshold"]
+        diff = cv2.morphologyEx(diff.astype(np.uint8), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
+        diff = cv2.dilate(diff, np.ones((3, 3), np.uint8)).astype(bool)          # the dancer (and her reflection)
+        on = np.isin(reach, list(lit[f])) if lit[f] else np.zeros(reach.shape, bool)
+        pad = reach >= 0
+        want_on, want_dim = on & ~diff, (pad & ~on) & ~diff
+        a_on = cv2.GaussianBlur(want_on.astype(np.float32), (0, 0), 1.2) * (on & ~diff)
+        a_dim = cv2.GaussianBlur(want_dim.astype(np.float32), (0, 0), 1.2) * want_dim
+        lit_color = np.clip(crop * 1.7 + gold * 0.30, 0, 255)           # the colour a lit pixel takes
+        dim_color = crop * cfg["dim"]                                    # the colour an unlit pixel takes
+        alpha = a_on + a_dim                                             # cells never overlap, so this is at most 1
+        colour = np.where(on[..., None], lit_color, dim_color)
+        patch = np.zeros((ph, pw, 4), np.uint8)
+        patch[sy:sy + (y1 - y0), sx:sx + (x1 - x0), :3] = np.clip(colour, 0, 255).astype(np.uint8)
+        patch[sy:sy + (y1 - y0), sx:sx + (x1 - x0), 3] = np.clip(alpha * 255, 0, 255).astype(np.uint8)
+        ff.stdin.write(patch.tobytes())
+        dancer.append(int(diff.sum())); lit_px.append(int(want_on.sum())); unlit_px.append(int(want_dim.sum()))
+    ff.stdin.close(); ff.wait()
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-i", patch_path,
+                    "-filter_complex", f"[0:v]setpts=N/({fps:g}*TB)[a];[1:v]setpts=N/({fps:g}*TB)[b];[a][b]overlay={px0}:{py0}:format=yuv420:shortest=1[v]",
+                    "-map", "[v]", "-map", "0:a?", "-r", f"{fps:g}", "-fps_mode", "cfr", "-c:v", "libx264", "-preset", "slow", "-crf", "8", "-pix_fmt", "yuv420p",
+                    "-c:a", "copy", "-movflags", "+faststart", out], check=True)
+    os.remove(patch_path)
+
+    events = [{"limb": l, "cell": c, "on_frame": a, "off_frame": b + 1, "on_s": round(a / fps, 3), "off_s": round((b + 1) / fps, 3)}
+              for l, runs in runs_by_limb.items() for a, b, c in runs]
+    events.sort(key=lambda e: (e["on_frame"], e["limb"]))
+    report = {"source": src, "output": out, "frames": n, "fps": fps, "settings": cfg, "contacts": events,
+              "too_short_not_lit": short, "contact_keys_used": notes, "plate_pixels_never_clear": plate_fallback,
+              "lit_cells_per_frame": [sorted(x) for x in lit]}
+    json.dump(report, open(wpath(take, f"glow_clip{clip_no}.json"), "w"), indent=1)
+    print(f"wrote {out}: {len(events)} contacts, {len(short)} too short to light, {len(notes)} contact keys used")
+    for e in events: print(f"  {e['limb']:<11} cell {e['cell']:>2}  on {e['on_s']:.3f}s  off {e['off_s']:.3f}s")
+
+
+def cmd_glowcheck(take, clip_no, out=None):
+    """Prove the glow clip changed nothing but the pad: same frames, size and rate; off the pad no
+    change beyond what a plain re-encode of the source does; every cell brighter exactly on the
+    frames the report lists and never brighter otherwise."""
+    import cv2
+    src = take["clips"][clip_no - 1]
+    out = out or wpath(take, os.path.splitext(os.path.basename(src))[0] + "-glow.mp4")
+    rep = json.load(open(wpath(take, f"glow_clip{clip_no}.json")))
+    cells = [np.round(np.array(c)).astype(np.int32) for c in json.load(open(wpath(take, "cells.json")))["cells"]]
+    floor = wpath(take, "floor_reencode.mp4")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-map", "0:v", "-c:v", "libx264", "-preset", "slow", "-crf", "8",
+                    "-pix_fmt", "yuv420p", floor], check=True)
+    a, b = cv2.VideoCapture(src), cv2.VideoCapture(out)
+    fa, fb = a.get(cv2.CAP_PROP_FRAME_COUNT), b.get(cv2.CAP_PROP_FRAME_COUNT)
+    problems = []
+    if fa != fb: problems.append(f"frame count {int(fa)} -> {int(fb)}")
+    if (a.get(cv2.CAP_PROP_FRAME_WIDTH), a.get(cv2.CAP_PROP_FRAME_HEIGHT)) != (b.get(cv2.CAP_PROP_FRAME_WIDTH), b.get(cv2.CAP_PROP_FRAME_HEIGHT)):
+        problems.append("size changed")
+    if abs(a.get(cv2.CAP_PROP_FPS) - b.get(cv2.CAP_PROP_FPS)) > 1e-6: problems.append("frame rate changed")
+    _, f0 = a.read(); H, W = f0.shape[:2]; a.set(cv2.CAP_PROP_POS_FRAMES, 0)
+    zone = np.zeros((H, W), np.uint8)
+    for c in cells: cv2.fillPoly(zone, [c], 1)
+    zone = cv2.dilate(zone, np.ones((25, 25), np.uint8)).astype(bool)             # the pad and a margin
+    per_cell = []
+    for c in cells:
+        m = np.zeros((H, W), np.uint8); cv2.fillPoly(m, [c], 1); per_cell.append(cv2.erode(m, np.ones((3, 3), np.uint8)).astype(bool))
+
+    def off_pad(path):
+        s_, o_ = cv2.VideoCapture(src), cv2.VideoCapture(path); mx, tot, k = 0, 0.0, 0
+        while True:
+            ok1, x = s_.read(); ok2, y = o_.read()
+            if not (ok1 and ok2): break
+            d = np.abs(x.astype(np.int16) - y.astype(np.int16)).max(axis=2)[~zone]
+            mx = max(mx, int(d.max())); tot += float(d.mean()); k += 1
+        return mx, tot / max(1, k)
+
+    fl_max, fl_mean = off_pad(floor); gl_max, gl_mean = off_pad(out)
+    if gl_mean > fl_mean + 0.15 or gl_max > fl_max + 8:
+        problems.append(f"off the pad the glow clip differs more than a plain re-encode (mean {gl_mean:.3f} vs {fl_mean:.3f}, max {gl_max} vs {fl_max})")
+    wrong, lit = [], rep["lit_cells_per_frame"]
+    a.set(cv2.CAP_PROP_POS_FRAMES, 0); b.set(cv2.CAP_PROP_POS_FRAMES, 0)
+    for f in range(int(min(fa, fb))):
+        _, x = a.read(); _, y = b.read()
+        xl, yl = x.astype(np.float32).mean(axis=2), y.astype(np.float32).mean(axis=2)
+        for ci, m in enumerate(per_cell):
+            if m.sum() < 60: continue
+            if ci in lit[f]:
+                gain = float(np.percentile(yl[m] - xl[m], 95))        # the dancer may cover part of a lit cell
+                if gain < 20: wrong.append((f, ci, "lit cell not brighter", round(gain, 1)))
+            else:
+                gain = float(np.percentile(yl[m] - xl[m], 95))
+                if gain > 6: wrong.append((f, ci, "unlit cell brighter", round(gain, 1)))
+    res = {"frames": [int(fa), int(fb)], "off_pad_mean_diff": round(gl_mean, 3), "off_pad_max_diff": gl_max,
+           "plain_reencode_mean_diff": round(fl_mean, 3), "plain_reencode_max_diff": fl_max,
+           "cell_frames_wrong": len(wrong), "examples": wrong[:12], "problems": problems, "pass": not problems and not wrong}
+    json.dump(res, open(wpath(take, f"glowcheck_clip{clip_no}.json"), "w"), indent=1)
+    print(json.dumps(res, indent=1))
+    if not res["pass"]: sys.exit(1)
+
+
 if __name__ == "__main__":
     cmd, take = sys.argv[1], load_take(sys.argv[2])
     if cmd == "analyse": cmd_analyse(take)
@@ -471,4 +758,6 @@ if __name__ == "__main__":
     elif cmd == "proof": cmd_proof(take)
     elif cmd == "cells": cmd_cells(take)
     elif cmd == "render": cmd_render(take, *(float(x) for x in sys.argv[3:5]))
+    elif cmd == "glow": cmd_glow(take, int(sys.argv[3]), *sys.argv[4:5])
+    elif cmd == "glowcheck": cmd_glowcheck(take, int(sys.argv[3]), *sys.argv[4:5])
     else: sys.exit(__doc__)

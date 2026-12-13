@@ -212,5 +212,85 @@
         }
       }
     }
+  ],
+  "contacts": [
+    {
+      "clip": 1,
+      "limb": "left_foot",
+      "frames": [
+        0,
+        28
+      ],
+      "cell_at": [
+        697,
+        523
+      ],
+      "why": "read from the frames (4x zoom): boots flat on the pad through f28, first move at f29, in the air from f30; her left foot is the right boot on screen"
+    },
+    {
+      "clip": 1,
+      "limb": "left_foot",
+      "frames": [
+        38,
+        120
+      ],
+      "cell_at": [
+        802,
+        514
+      ],
+      "why": "read from the frames: toe lands on this cell at f38 and the boot stays there to the end"
+    },
+    {
+      "clip": 1,
+      "limb": "right_foot",
+      "frames": [
+        0,
+        28
+      ],
+      "cell_at": [
+        571,
+        524
+      ],
+      "why": "read from the frames (4x zoom): boots flat on the pad through f28, first move at f29, in the air from f30; her right foot is the left boot on screen"
+    },
+    {
+      "clip": 1,
+      "limb": "right_foot",
+      "frames": [
+        42,
+        120
+      ],
+      "cell_at": [
+        410,
+        512
+      ],
+      "why": "read from the frames: boot planted over this cell from f42 to the end; the tracker's ankle drifts in the lunge, so the tracker is not used for this limb"
+    },
+    {
+      "clip": 1,
+      "limb": "right_hand",
+      "frames": [
+        78,
+        90
+      ],
+      "cell_at": [
+        571,
+        524
+      ],
+      "why": "read from the frames: fingertips touch this cell from f78; by f92 they have moved onto the corner shared with the next cell"
+    },
+    {
+      "clip": 1,
+      "limb": "right_hand",
+      "frames": [
+        98,
+        120
+      ],
+      "cell_at": [
+        644,
+        534
+      ],
+      "why": "read from the frames: fingertips rest on this cell from f98 to the end; f91-f97 is the hand crossing the shared corner, so neither cell is lit"
+    }
   ]
 }

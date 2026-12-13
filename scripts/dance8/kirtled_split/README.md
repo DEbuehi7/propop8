@@ -49,6 +49,28 @@ You also need ffmpeg and the pose model `yolo11m-pose.pt` from the ultralytics/a
    ```
    Add a start and end time in seconds (for example `0 24`) for a quick test. The finished run writes `work/render_report.json`: how many dips there are, how close they land to the beat, and the hand keys used.
 
+## Glow on contact (`glow`, `glowcheck`)
+
+`glow <take.json> <clip number>` lights a pad cell the frame a foot or hand lands on it and turns it
+off the frame the limb lifts. Hard on, hard off: the glow never fades, never slides to the next cell,
+and a limb that moves to a new cell starts a new contact. Every other pad cell is dimmed to
+`glow.dim` (default 0.45) so a lit cell reads. Nothing outside the pad changes: only the pad
+rectangle is re-drawn (a transparent-except-changed patch overlaid on the untouched source, one
+x264 encode), and the dancer and her reflection are never painted over (the glow uses a plate of the
+empty pad to tell pad from dancer).
+
+Contacts come from the tracked joints, but the tracker's ankles jitter in deep lunges, so a take
+file can carry a top-level `"contacts"` list that the owner reads off the frames:
+`{"clip": 1, "limb": "left_foot", "frames": [first, last], "cell_at": [x, y], "why": "..."}`.
+A limb with any key takes its contacts only from its keys. `cell_at` is a source pixel inside the
+cell (or `null` for "touches nothing"), so keys survive a re-trace of the pad. Limbs are `left_foot`,
+`right_foot`, `left_hand`, `right_hand` (her left and right, not the screen's).
+
+`glowcheck <take.json> <clip number>` proves the result: same frame count, size and rate; off the
+pad no more change than a plain re-encode of the source; every cell brighter exactly on the frames
+`work/glow_clip<N>.json` lists and never otherwise. It exits non-zero on any failure.
+Tunables live under `"glow"` in the take file (see `GLOW_DEFAULTS`).
+
 ## A new dancer or a new pad
 
 - **Same set and camera:** copy the take file, change the clips, song, stems and hand keys.
