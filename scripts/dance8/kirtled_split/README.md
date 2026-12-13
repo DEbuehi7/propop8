@@ -49,6 +49,39 @@ You also need ffmpeg and the pose model `yolo11m-pose.pt` from the ultralytics/a
    ```
    Add a start and end time in seconds (for example `0 24`) for a quick test. The finished run writes `work/render_report.json`: how many dips there are, how close they land to the beat, and the hand keys used.
 
+## Glow on contact (`glow`, `glowcheck`)
+
+`glow <take.json> <clip number>` lights a pad cell the frame a foot or hand lands on it and turns it
+off the frame the limb lifts. Hard on, hard off: the glow never fades, never slides to the next cell,
+and a limb that moves to a new cell starts a new contact. A lit cell's own lines are brightened
+toward gold and its inside gets a light gold fill; nothing else is dimmed or lit. **Pad lock:** the
+pad and its rails (the pad outline grown `glow.zone_grow_px`, feathered) are replaced in every clip by
+one reference picture of the empty pad, taken from `glow.reference_clip` (clip 1 saves
+`work/pad_reference.npy`; run clip 1 first), so the instrument looks identical in all four clips.
+Nothing outside that zone changes: only the pad area is re-drawn (a transparent-except-changed patch overlaid on the untouched source, one
+x264 encode), and the dancer and her reflection are never painted over (the glow uses a plate of the
+empty pad to tell pad from dancer).
+
+Contacts come from the tracked joints, but the tracker's ankles jitter in deep lunges, so a take
+file can carry a top-level `"contacts"` list that the owner reads off the frames:
+`{"clip": 1, "limb": "left_foot", "frames": [first, last], "cell_at": [x, y], "why": "..."}`.
+A limb with any key takes its contacts only from its keys. `cell_at` is a source pixel inside the
+cell (or `null` for "touches nothing"), so keys survive a re-trace of the pad. Limbs are `left_foot`,
+`right_foot`, `left_hand`, `right_hand` (her left and right, not the screen's).
+
+If the pad's colour changes inside a clip (Siren 2 runs orange, magenta, orange), one empty-pad
+picture cannot tell pad from dancer, so the tool finds her with a moving plate built from the frames
+around each frame. Where the swing is mild her joints also keep a core mask so a still boot is never
+taken for pad; where it is strong (`glow.core_max_drift`) a little of her pink pad light can show as a
+soft halo. The report says `palette_shifts`. A lit cell the dancer stands on almost completely (under 15% of it visible) is
+counted as covered and not measured. A hard cut inside a clip (Siren 4 at frame 56) is keyed like
+any other change of cell.
+
+`glowcheck <take.json> <clip number>` proves the result: same frame count, size and rate; off the
+pad no more change than a plain re-encode of the source; on the pad every cell equals the reference
+instrument except exactly on the frames `work/glow_clip<N>.json` lists, where it is brighter. It exits non-zero on any failure.
+Tunables live under `"glow"` in the take file (see `GLOW_DEFAULTS`).
+
 ## A new dancer or a new pad
 
 - **Same set and camera:** copy the take file, change the clips, song, stems and hand keys.
@@ -59,3 +92,12 @@ You also need ffmpeg and the pose model `yolo11m-pose.pt` from the ultralytics/a
 - Four clips of 121 frames at 24 fps (5 s each) and one dancer per clip.
 - The tracker struggles with deep side lunges and crossed limbs. That is what hand keys are for; never hide a wrong joint.
 - Kling decides what the pad and lighting do in the clips. This tool only adds the glow.
+
+## Split-screen render
+
+`render` shows the Siren clip (already carrying its baked glow, no second glow is drawn on it unless
+`render.left_glow` is true) beside a mesh-body wireframe figure drawn from the tracked joints. The
+right-hand cells light from the same keyed contacts as the glow clips (`work/glow_clip<N>.json`, copied
+next to the take), hard on and off. Joints are smoothed per continuous run (`render.smooth_frames`,
+default 9) and the figure is nudged (at most `render.lock_max_px`, default 30 px) so a planted sole lands
+inside its lit cell. It is an approximation of the Kling wireframe look, not those clips.

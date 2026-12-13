@@ -2,7 +2,7 @@
 import json, os, sys, unittest
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from kirtled_split import beat_grid, vocal_pauses, plan_segments, apply_hand_keys, pad_cells, R_KN
+from kirtled_split import beat_grid, vocal_pauses, plan_segments, apply_hand_keys, pad_cells, R_KN, planted_mask, cell_under, contact_runs, apply_contact_keys, lit_frames
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -50,6 +50,56 @@ class TimingTests(unittest.TestCase):
         self.assertEqual(len(cells), 10 + 10 + 9 + 1)
         self.assertEqual(len(outline), 11)
         for h in take["hand_keys"]: self.assertTrue(h["why"])
+
+
+class GlowContactTests(unittest.TestCase):
+    def test_runs_never_slide_to_a_neighbour(self):
+        runs, short = contact_runs([3, 3, 3, 3, 3, 4, 4, 4, 4, 4], 4, 2)
+        self.assertEqual(runs, [(0, 4, 3), (5, 9, 4)])      # two contacts, each hard on and hard off
+        self.assertEqual(short, [])
+
+    def test_short_runs_are_reported_not_lit(self):
+        runs, short = contact_runs([-1, 2, 2, -1, -1, 5, 5, 5, 5, 5], 4, 0)
+        self.assertEqual(runs, [(5, 9, 5)])
+        self.assertEqual(short, [(1, 2, 2)])
+
+    def test_a_flicker_inside_one_cell_is_bridged_but_a_lift_is_not(self):
+        runs, _ = contact_runs([1, 1, 1, -1, 1, 1, 1], 4, 2)
+        self.assertEqual(runs, [(0, 6, 1)])
+        runs, _ = contact_runs([1, 1, 1, 1, -1, -1, -1, -1, 1, 1, 1, 1], 4, 2)
+        self.assertEqual(runs, [(0, 3, 1), (8, 11, 1)])
+
+    def test_lit_frames_is_exactly_the_runs(self):
+        lit = lit_frames({"a": [(0, 1, 7)], "b": [(1, 2, 8)]}, 4)
+        self.assertEqual(lit, [{7}, {7, 8}, {8}, set()])
+
+    def test_planted_needs_a_still_confident_window(self):
+        pts = np.zeros((9, 2)); pts[6:, 0] = np.arange(3) * 30
+        conf = np.ones(9)
+        got = planted_mask(pts, conf, 3, 5)
+        self.assertTrue(got[1] and got[2]); self.assertFalse(got[7])
+        self.assertFalse(planted_mask(pts, np.zeros(9), 3, 5).any())
+
+    def test_cell_under_needs_enough_of_the_box(self):
+        lab = -np.ones((40, 40), int); lab[:, :20] = 0; lab[:, 20:] = 1
+        self.assertEqual(cell_under(lab, (5, 20), 4, 0.25), 0)
+        self.assertEqual(cell_under(lab, (35, 20), 4, 0.25), 1)
+        self.assertEqual(cell_under(-np.ones((40, 40), int), (20, 20), 4, 0.25), -1)
+
+    def test_keys_replace_the_tracker_for_that_limb_only(self):
+        keys = [{"clip": 1, "limb": "left_foot", "frames": [1, 3], "cell_at": [5, 5], "why": "read from frames"},
+                {"clip": 2, "limb": "left_foot", "frames": [0, 9], "cell_at": [5, 5], "why": "other clip"}]
+        ids = np.full(6, 9)
+        keyed, notes = apply_contact_keys(ids, keys, "left_foot", 1, lambda p: 4)
+        self.assertTrue(keyed); self.assertEqual(list(ids), [-1, 4, 4, 4, -1, -1]); self.assertEqual(len(notes), 1)
+        ids = np.full(6, 9)
+        keyed, _ = apply_contact_keys(ids, keys, "right_foot", 1, lambda p: 4)
+        self.assertFalse(keyed); self.assertEqual(list(ids), [9] * 6)
+
+    def test_a_key_pointing_at_no_cell_stops_the_run(self):
+        keys = [{"clip": 1, "limb": "left_hand", "frames": [0, 1], "cell_at": [1, 1], "why": "x"}]
+        with self.assertRaises(SystemExit):
+            apply_contact_keys(np.zeros(3, int), keys, "left_hand", 1, lambda p: None)
 
 
 if __name__ == "__main__":
