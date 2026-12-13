@@ -381,9 +381,9 @@ def cmd_render(take, t_start=None, t_end=None):
         for c, e in enumerate(glow):
             if e >= 0.5: hit |= masks[c]
         if hit.any():                                   # a light-gold wash inside the lit triangle only; nothing darkened, nothing spilling
-            wash = np.zeros(img.shape, np.float32); wash[hit] = (110, 215, 255)
+            wash = np.zeros(img.shape, np.float32); wash[hit] = (70, 190, 255)
             soft = cv2.GaussianBlur(wash, (0, 0), 1.5); soft[~hit] = 0
-            img[:] = np.clip(img.astype(np.float32) * (1 - 0.35 * hit[..., None]) + soft * 0.65 * strength, 0, 255).astype(np.uint8)
+            img[:] = np.clip(img.astype(np.float32) * (1 - 0.6 * hit[..., None]) + soft * 1.1 * strength, 0, 255).astype(np.uint8)
 
     base = np.zeros((PH, PW, 3), np.uint8)
     for y in range(PH): base[y] = np.array((22, 10, 14)) * (1 - y / PH) + np.array((8, 6, 10))
@@ -543,10 +543,12 @@ GLOW_DEFAULTS = {
     "palette_drift": 15, "plate_window": 6,
     "reference_clip": 1,       # every clip shows this clip's empty pad: one instrument for the whole video
     "zone_grow_px": 48, "zone_feather_px": 10,   # the pad zone is the pad outline grown to take in its rails and base
+    "overlay": True,          # draw only on the lit cells, on the untouched source, behind a person matte (no pad replacement)
+    "matte_grow_px": 9, "seg_model": "yolo11m-seg.pt", "seg_conf": 0.2,
     "core_max_drift": 40,      # beyond this the pad colour swings so hard the core would keep a halo of the wrong palette
     "core_scale": 0.65,        # share of the generous dancer mask that is always kept as she is
-    "line_bgr": (190, 235, 255), "fill_bgr": (70, 185, 255),   # the highlight: the cell's own lines in warm gold, a light fill
-    "line_mix": 0.85, "fill_mix": 0.36, "line_lo": 70, "line_span": 110,
+    "line_bgr": (190, 235, 255), "fill_bgr": (30, 165, 255),   # the highlight: the cell's own lines in warm gold, a light fill
+    "line_mix": 1.0, "fill_mix": 0.55, "line_lo": 70, "line_span": 110,
     "fg_threshold": 38,        # per-channel difference from the empty pad that counts as the dancer
     "glow_reach_px": 9,        # a cell owns the border lines out to the middle of the line (about half its thickness), never past it
 }
@@ -646,6 +648,23 @@ def person_cover(k, shape, scale=1.0):
     for j, r in ((15, 70), (16, 70), (9, 55), (10, 55), (0, 60)):
         if ok[j]: cv2.circle(m, (int(k[j, 0]), int(k[j, 1])), max(1, int(r * scale)), 1, -1)
     return m.astype(bool)
+
+
+def person_matte(frames, P, box, cfg, scale=0.45):
+    """Per-frame mask of the dancer from a segmentation model plus her joints, grown a little so a boot
+    edge is never taken for pad. Cropped to box. Used only to keep the overlay off her."""
+    import cv2
+    from ultralytics import YOLO
+    x0, y0, x1, y1 = box; H, W = frames[0].shape[:2]; model = YOLO(cfg["seg_model"]); out = []
+    k = np.ones((2 * cfg["matte_grow_px"] + 1,) * 2, np.uint8)
+    for f, fr in enumerate(frames):
+        m = np.zeros((H, W), np.uint8)
+        res = model.predict(fr, classes=[0], conf=cfg["seg_conf"], verbose=False)[0]
+        if res.masks is not None:
+            for mm in res.masks.data.cpu().numpy(): m |= cv2.resize(mm.astype(np.uint8), (W, H), interpolation=cv2.INTER_NEAREST)
+        m |= person_cover(P[f], (H, W), scale).astype(np.uint8)
+        out.append(cv2.dilate(m, k)[y0:y1, x0:x1].astype(bool))
+    return out
 
 
 def cmd_glow(take, clip_no, out=None):
@@ -761,6 +780,7 @@ def cmd_glow(take, clip_no, out=None):
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{pw}x{ph}", "-r", f"{fps:g}", "-i", "-",
                            "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuva444p", "-c:v", "ffv1", patch_path], stdin=subprocess.PIPE)
     dancer, lit_px, unlit_px, painted, dmasks = [], [], [], [], []
+    mattes = person_matte(frames, P, (x0, y0, x1, y1), cfg) if cfg["overlay"] else None
     for f in range(n):
         crop = frames[f][y0:y1, x0:x1].astype(np.float32)
         diff = np.abs(crop - plate_for(f)).max(axis=2) > cfg["fg_threshold"]
@@ -768,12 +788,17 @@ def cmd_glow(take, clip_no, out=None):
         diff = cv2.dilate(diff, np.ones((5, 5), np.uint8)).astype(bool)          # the dancer, her reflection and her light
         if drift < cfg["core_max_drift"]: diff |= cores[f]                                                         # and wherever her joints say she is, so a still boot is never taken for pad
         on = np.isin(reach, list(lit[f])) if lit[f] else np.zeros(reach.shape, bool)
+        if cfg["overlay"]:
+            diff = mattes[f]; ref = crop; ref_lum = crop.mean(axis=2)
+            line_w = np.clip((ref_lum - cfg["line_lo"]) / cfg["line_span"], 0, 1)[..., None]
+            zsoft = np.ones(on.shape, np.float32)
         # the cell highlight, drawn on the reference: its own lines brightened to gold, a light gold fill inside the cell
         lit_img = ref * (1 - cfg["line_mix"] * line_w) + gold_line * (cfg["line_mix"] * line_w)
         lit_img = np.where(inner_c[..., None], lit_img * (1 - cfg["fill_mix"]) + gold_fill * cfg["fill_mix"], lit_img)
         base = np.where(on[..., None], lit_img, ref)
         free = cv2.GaussianBlur((~diff).astype(np.float32), (0, 0), 1.2)           # 1 where the pad is bare, soft at her edge
         alpha = zsoft * free
+        if cfg["overlay"]: alpha = cv2.GaussianBlur((on & ~diff).astype(np.float32), (0, 0), 0.8) * (1 if on.any() else 0)   # only the lit cell, never on her
         patch = np.zeros((ph, pw, 4), np.uint8)
         patch[sy:sy + (y1 - y0), sx:sx + (x1 - x0), :3] = np.clip(base, 0, 255).astype(np.uint8)
         patch[sy:sy + (y1 - y0), sx:sx + (x1 - x0), 3] = np.clip(alpha * 255, 0, 255).astype(np.uint8)
@@ -822,9 +847,10 @@ def cmd_glowcheck(take, clip_no, out=None):
     _, f0 = a.read(); H, W = f0.shape[:2]; a.set(cv2.CAP_PROP_POS_FRAMES, 0)
     cfg = {**GLOW_DEFAULTS, **take.get("glow", {})}
     _, outline_xy = pad_cells(take["pad"])
-    zone = pad_zone_mask(outline_xy, (H, W), cfg["zone_grow_px"] + cfg["zone_feather_px"] + 6).astype(bool)   # the locked pad area and its feather
+    zone = pad_zone_mask(outline_xy, (H, W), cfg["zone_grow_px"] + cfg["zone_feather_px"] + 6).astype(bool)   # the pad area and its margin
     dz = np.load(wpath(take, f"glow_clip{clip_no}_dancer.npz")); shp = tuple(int(v) for v in dz["shape"]); x0, y0, x1, y1 = [int(v) for v in dz["box"]]
-    ref = np.load(wpath(take, "pad_reference.npy")).astype(np.float32).mean(axis=2)
+    overlay = cfg["overlay"]
+    ref = None if overlay else np.load(wpath(take, "pad_reference.npy")).astype(np.float32).mean(axis=2)
     per_cell = []
     for c in cells:
         m = np.zeros((H, W), np.uint8); cv2.fillPoly(m, [c], 1); per_cell.append(cv2.erode(m, np.ones((3, 3), np.uint8))[y0:y1, x0:x1].astype(bool))
@@ -843,9 +869,11 @@ def cmd_glowcheck(take, clip_no, out=None):
         problems.append(f"off the pad the glow clip differs more than a plain re-encode (mean {gl_mean:.3f} vs {fl_mean:.3f}, max {gl_max} vs {fl_max})")
     # on the pad the picture must equal the one reference instrument; a cell differs from it exactly while lit
     wrong, lit, covered = [], rep["lit_cells_per_frame"], 0
-    b.set(cv2.CAP_PROP_POS_FRAMES, 0)
+    b.set(cv2.CAP_PROP_POS_FRAMES, 0); a.set(cv2.CAP_PROP_POS_FRAMES, 0)
     for f in range(int(min(fa, fb))):
-        _, y = b.read(); yl = y[y0:y1, x0:x1].astype(np.float32).mean(axis=2)
+        _, y = b.read(); _, xs_ = a.read()
+        if overlay: ref = xs_[y0:y1, x0:x1].astype(np.float32).mean(axis=2)     # overlay mode: the reference is the source itself
+        yl = y[y0:y1, x0:x1].astype(np.float32).mean(axis=2)
         dm = np.unpackbits(dz["masks"][f])[:shp[0] * shp[1]].reshape(shp).astype(np.uint8)
         dm = cv2.dilate(dm, np.ones((9, 9), np.uint8)).astype(bool)
         for ci, m in enumerate(per_cell):
@@ -854,7 +882,7 @@ def cmd_glowcheck(take, clip_no, out=None):
             if vis.sum() < 0.15 * m.sum(): covered += ci in lit[f]; continue          # she stands on most of it: too little left to measure
             d = yl[vis] - ref[vis]
             if ci in lit[f]:
-                if float(np.median(d)) < 10: wrong.append((f, ci, "lit cell not brighter than the reference", round(float(np.median(d)), 1)))
+                if float(np.median(d)) < (4 if overlay else 10): wrong.append((f, ci, "lit cell not brighter than the reference", round(float(np.median(d)), 1)))
             elif abs(float(np.median(d))) > 6 or float(np.percentile(np.abs(d), 90)) > 28:
                 wrong.append((f, ci, "unlit cell differs from the reference", round(float(np.median(d)), 1)))
     res = {"frames": [int(fa), int(fb)], "off_pad_mean_diff": round(gl_mean, 3), "off_pad_max_diff": gl_max,

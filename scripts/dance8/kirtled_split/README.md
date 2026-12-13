@@ -101,3 +101,11 @@ right-hand cells light from the same keyed contacts as the glow clips (`work/glo
 next to the take), hard on and off. Joints are smoothed per continuous run (`render.smooth_frames`,
 default 9) and the figure is nudged (at most `render.lock_max_px`, default 30 px) so a planted sole lands
 inside its lit cell. It is an approximation of the Kling wireframe look, not those clips.
+
+### Overlay mode (default, `glow.overlay`)
+
+v2's pad lock repainted the whole pad zone and could erase boots and keep her pink light as a halo, so
+overlay mode replaces it: the source pixels are never touched except inside a lit cell, and there the
+cell's own lines go gold and a gold fill is added, behind a per-frame person matte (YOLO segmentation
+plus her joints, grown `glow.matte_grow_px`). Set `"overlay": false` for the old pad lock. `glowcheck`
+then compares against the source itself. Where a boot covers most of a cell, only the visible part lights.
