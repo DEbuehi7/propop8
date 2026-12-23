@@ -665,8 +665,14 @@ clips and placed in the mix, not left to a song generator.
 Notes on the language order:
 
 - Spanish, French, German and Chinese (Mandarin) already have hooks above.
-- Italian and Danish have no hooks yet; each needs one built on a real feature
-  of the language, with a native reviewer (Part 4 transcreation rule).
+- Italian and Danish hooks were drafted on 22 Dec 2026 (lyrics private), each
+  on a real feature of the language; both still need a native reviewer (Part 4
+  transcreation rule):
+
+| Language | Hook | Check |
+|---|---|---|
+| Italian | *ciao* is both hello and goodbye ("coming or going?"); *caro* is both "dear" and "expensive"; *pesca* is both "peach" and "fishing" | All correct. Standard Italian says *pèsca* (peach, open e) and *pésca* (fishing, closed e), but many regions pronounce them alike, so the pun works in writing everywhere and in speech for most listeners |
+| Danish | *hej* means hello, *hej hej* means goodbye (repetition changes the meaning, a natural COPY cue); *gift* means "married" and "poison" in Danish, "a present" in English | Correct. *Rødgrød med fløde* (red berry pudding with cream) is a tongue-twister Danes themselves use to test visitors; use it as a shared joke, never to mock an accent |
 - Edo needs a native writer and speaker for both text and voice, and whether a
   voice provider supports Edo is unverified (Part 4).
 - The Pidgin, Japanese and Swahili hooks stay in the set and in the approved
