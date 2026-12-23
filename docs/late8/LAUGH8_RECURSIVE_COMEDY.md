@@ -335,3 +335,115 @@ There is no language or variant switch. Two ways to add one, in order of cost:
 Rights apply per variant: a new language needs its own voice and likeness
 clearance (canon STU-02). Open question for the owner: whether Edo and Yoruba
 are first-class launch languages or a later extension.
+
+---
+
+# Part 5: Laugh8 Nostalgia, "Pasadena: Before the Algorithm" (pasted 22 Dec 2026)
+
+Status: proposed creative material, P2 vault. Source: a ChatGPT reply built on
+the owner's own memories of growing up in Pasadena and Southern California,
+1990 to 2010, pasted on 22 Dec 2026. The full routine text is in the source
+paste, not in this public repository. Same rules as the rest of this document:
+no voice generation, credits, rendering, publishing or code changes until the
+owner approves the written routine (master prompt, Part 2).
+
+Working title: **STUTTR Presents: Pasadena, Before the Algorithm (1990 to
+2010), "Nah Ahhhh, Did Too!"** The paste proposes Laugh8 Nostalgia as a
+recurring series, with "Nah-ahhhh! Did too!" as its series-wide callback.
+
+## Routine inventory (12 acts)
+
+| Act | Title | Paste's label | Nearest Part 2 family | Core turn |
+|---|---|---|---|---|
+| 01 | Nah Ahhhh! Did Too! | Lexicon | L3 Stupidly Intelligent | A four-phrase "dispute-resolution system"; the longest "nah-ah" is the Supreme Court |
+| 02 | The Summer Warfare Department | Physical | L1 Cool Kids | Super Soaker arms race; goggles and towel capes; bonfire ghost story ends on the sprinklers |
+| 03 | Dad's Transportation Empire | Absurd | L2 Status | Truck, trailer, jet skis, ATVs, family somewhere underneath; four hours reversing at Tahoe |
+| 04 | The Winter Uniform | Observe | L1 | Seven layers, then "I gotta pee"; toes form a collective bargaining unit |
+| 05 | The Backpack Was Bigger Than the Child | Physical | L1 | The Sherpa student; homework found in the wrong class |
+| 06 | Academic Front Row, Fashion Back Row | Characters | L3 | Supply and demand explained through new Jordans; prom branding before LinkedIn |
+| 07 | Nahhh, Just Playing | Characters, Physical | L2 | Threat to hug in 0.8 seconds, framed as the AIM decision loop |
+| 08 | Child. Girl. Okay. | Sound, Flow | L3 | Three words, meaning set by pitch and head direction |
+| 09 | The Timberland Protection Program | Absurd, Edge | L2 | The scuffed Tim's inspected like an insurance claim; shoe kit in the backpack |
+| 10 | The Ross Return Policy | Recursive | L3 | "Can't crease 'em"; fashion as a service, tags attached |
+| 11 | The OG Transportation Department | Urban | L2 | Impala bass you feel in your organs; "is beige available?" |
+| 12 | Before the Algorithm | Nostalgia, Callback | L3 | Neighbourhood intelligence before AI; three AIs disagree, Pasadena already solved it |
+
+The paste's eleven labels are its own; the family column is a suggested fit to
+the Part 2 families (L1 to L3), not a decision. Whether Nostalgia becomes a
+fourth family or a series that draws on all three is open (see below).
+
+## Pronunciation and performance registry (proposed)
+
+These are intentional spellings for delivery and must not be corrected by
+transcription or grammar tools. Lock each from the owner's own voice reference
+before any narration (same rule as Part 2).
+
+| Expression | Delivery |
+|---|---|
+| Nah ahhhh | Second vowel extended into a rising objection; three escalating levels, the last is final |
+| Uh huhhhh | Accelerates into a decisive final accent |
+| Did too! | Sharp, immediate |
+| Did NOT! | Hard stress on NOT |
+| Daaaaamn! | Rising admiration, sustained vowel |
+| Child | Low, deliberate, knowing |
+| Girrrrl | Pitch varies: greeting, disbelief, skeptical review |
+| Okaaay | Meaning set by pitch, length and head direction |
+| Cuz | Quiet warning, then a pause |
+| I'muh | Compressed "I'm going to" |
+| Jusssst playin' | Sudden switch from confrontation to affection |
+| Mm-HMMM | Resonant agreement, skepticism or judgment |
+| Can't crease 'em | Whispered, repeated three times |
+
+## Production notes from the paste (not yet authorized)
+
+- **Voice:** an ElevenLabs prompt for a warm low-mid stand-up voice with
+  distinct character voices, no celebrity impersonation, no ethnic
+  caricature, silence carrying the punchlines, clean isolated voice. Use is
+  blocked until the routine is approved; the owner's own voice reference sets
+  the pronunciations.
+- **Music:** a Suno instrumental, 96 BPM, Rhodes, mouth percussion, playful
+  bass, sudden rests, KIRTLED triadic motifs.
+- **Six album concepts:** Nah Ahhhh! Did Too!; Dad, Are We There Yet?; Thems
+  the New Tim's; OG Transportation; Four Seasons, One Childhood; Before the
+  Algorithm. Proposals only; no covers generated.
+
+## Review flags
+
+- **Framing (keep):** the paste presents these as STUTTR's own recollections
+  and exaggerated fictional characters, not as how any ethnic group behaves.
+  Keep that framing in every intro and description.
+- **Act 08 (Child. Girl. Okay.):** the head-direction bit is close to a
+  familiar stereotype of Black women. It works as one specific friend
+  performed with affection; keep it to her and avoid an exaggerated neck-roll
+  in any visual or voice direction.
+- **Acts 09 and 11 (Cuz, colours and codes):** gang-adjacent references stay
+  light and self-deprecating ("is beige available?"). Keep it that way: no
+  gang names, signs or real neighbourhoods.
+- **Act 06 (front row and back row):** cast both rows as mixed in any visual
+  so the contrast is ambition, not race.
+- **Profanity:** Act 06 ("get my shit lined right") and Act 07 ("big ass")
+  need a mature label or a clean variant (for example "get my line-up right")
+  before any general-audience release (variant sheet, Part 4).
+- **Fact check:** there was no plain "Super Soaker 3000". Larami's
+  constant-pressure CPS 2000 came out in 1996 and the CPS 3000 in 1998
+  ([Super Soaker CPS releases](https://nerfpedialegacy.fandom.com/wiki/CPS)).
+  "Super Soaker CPS 2000" is the iconic one; "the Super Soaker 3000" still
+  reads naturally. Other references (South Park backpacks from 1997, Karl
+  Kani, Nautica, Tommy Hilfiger, Tims, Jordans) fit 1990 to 2010.
+- **Brand names in titles:** "Thems the New Tim's" and "The Ross Return
+  Policy" put trademarks in commercial titles. Fine in a routine; check before
+  using them as album or product names.
+- **Named AI products (Act 12):** Claude, Gemini and ChatGPT appear as
+  characters. Commentary, but decide before public release.
+- **Property tie-ins:** Act 09 ("property managers could learn something")
+  and Act 07 (the AIM decision loop) are jokes, not data. No employer,
+  property or tenant material belongs in this series (GOV-15, GOV-16).
+
+## Open items for the owner
+
+1. Laugh8 Nostalgia as a fourth family (with its own colour, avoiding the
+   KIRTLED move colours, CN-19) or as a series that uses L1 to L3.
+2. Which of the six album concepts is Volume 01, and how it relates to the
+   two existing Volume 01 plans (CN-16).
+3. Mature or clean master for Acts 06 and 07.
+4. Approve the written routine before any voice, music or video work.
