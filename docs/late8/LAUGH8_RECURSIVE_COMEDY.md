@@ -560,16 +560,17 @@ looks at a human failing to remember a password and asks how that's going.
 
 ---
 
-# Part 7: LINGO8, "Gwood With Words" (pasted 22 Dec 2026)
+# Part 7: "Gwood With Words" (pasted 22 Dec 2026)
 
 Status: proposed creative material, P2 vault. Source: a ChatGPT reply that
-names the owner's "gwood" idea (GWOOD = Good With WORDS) and proposes LINGO8 as
-a language-play strand for Laugh8, Dance8 and AIMedia music. The full scripts
+names the owner's "gwood" idea (GWOOD = Good With WORDS) as a language-play
+strand for Laugh8, Dance8 and AIMedia music (the paste proposed the name
+"LINGO8"; the owner chose "Gwood With Words"). The full scripts
 and lyrics stay in the private source; this part records the framework only.
 Same approval gate: no voice, music, publishing or code until the owner
 approves the written material.
 
-**Scope:** the paste calls LINGO8 a "living language engine". Under the
+**Scope:** the paste calls it a "living language engine". Under the
 don't-overdevelop doctrine it is recorded here as a **writing technique set**
 inside Laugh8, not a new engine, app or runtime component.
 
@@ -584,7 +585,7 @@ pronunciation registry.
 
 ## Eight methods, mapped to the Part 2 techniques
 
-| LINGO8 method | Example | Nearest Part 2 technique |
+| Method | Example | Nearest Part 2 technique |
 |---|---|---|
 | Elasticity | Good → Gwooooood! | Controlled stutter, strategic silence |
 | Atomic reduction | I thought → I throughout → I threw out | Embedded words |
@@ -652,9 +653,23 @@ clips and placed in the mix, not left to a song generator.
 - **Ocular and GATES in the flowchart** describe fiction about language play;
   they claim no real capability and must not appear in product copy.
 
-## Open items for the owner
+## Decisions (owner, 22 Dec 2026)
 
-1. Approve the LINGO8 name, or keep it as "Gwood With Words" inside Laugh8.
-2. Choose the first language to record after English.
-3. Approve the coined-word list as house vocabulary.
-4. Approve "Oh My Gwoodness!" lyrics before any Suno or voice work.
+| Item | Decision |
+|---|---|
+| Name | **Gwood With Words**, inside Laugh8 (the name LINGO8 is not adopted) |
+| Coined vocabulary | Approved as house vocabulary; still search each word before using it as a title, product or mark |
+| "Oh My Gwoodness!" lyrics | Approved; Suno and voice work may start |
+| Languages after English | Spanish, French, German, Italian, Danish, Chinese, Edo, then others |
+
+Notes on the language order:
+
+- Spanish, French, German and Chinese (Mandarin) already have hooks above.
+- Italian and Danish have no hooks yet; each needs one built on a real feature
+  of the language, with a native reviewer (Part 4 transcreation rule).
+- Edo needs a native writer and speaker for both text and voice, and whether a
+  voice provider supports Edo is unverified (Part 4).
+- The Pidgin, Japanese and Swahili hooks stay in the set and in the approved
+  song; they come after the listed languages for any standalone pieces.
+- Native-speaker review of the non-English lines is still advised before
+  commercial release of the song.
