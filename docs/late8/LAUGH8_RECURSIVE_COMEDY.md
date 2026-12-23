@@ -447,3 +447,103 @@ before any narration (same rule as Part 2).
    two existing Volume 01 plans (CN-16).
 3. Mature or clean master for Acts 06 and 07.
 4. Approve the written routine before any voice, music or video work.
+
+---
+
+# Part 6: "The City That Roasts You", comic universe (pasted 22 Dec 2026)
+
+Status: proposed creative material, P2 vault, with four first-generation
+concept sheets (cast, eight sets, episodes 01 to 04, episodes 05 to 08). The
+sheets are not stored in this repository and are not approved masters (the
+paste itself puts them under the NO VISUAL DRIFT rule). Same approval gate as
+Parts 2 and 5: no voice, animation, publishing or code until the owner approves
+the written episodes and the cast.
+
+The paste proposes Laugh8 as AIMedia's flagship comedy franchise: eight new
+Laugh8-only characters, eight recurring architectural sets, and Season One as
+eight three-panel strips, each paired with a short audio scene. The existing
+canon characters (Stuttr, EDO EDO BOY, Siren, the Trio, the Quad) stay
+unchanged and may appear only as guests in their approved designs.
+
+## Comedy genome (eight strands, as pasted)
+
+Human stupidity; AI literalism; hostile architecture; physical comedy (Dance8
+timing); wordplay; nostalgia (links to Part 5); dark absurdity (bureaucracy,
+technology); animal wisdom. Every strip uses the triadic shape set-up,
+escalation, reversal, which matches the expectation, contradiction, resolution
+engine in Part 2.
+
+## Cast (proposed, needs the character registry, CN-15)
+
+| Character | Role | Signature comedy |
+|---|---|---|
+| DOSA | Ambitious architect and inventor | Over-engineers simple things |
+| Vera Volt | Ocular auditor | Ends an argument in four words, deadpan |
+| KLIK | Small maintenance droid | Takes slang and instructions literally |
+| Auntie K | Resourceful elder | Beats expensive technology with common sense |
+| SK8 | Botanical cybernetic skateboarder | Athletic confidence, spectacular miscalculation |
+| Mr. Form | Bureaucratic mastermind | Every solution needs another application |
+| Pip | Tiny white finch | Innocent instigator |
+| Zest | Tiny yellow finch | Merciless critic of humans, robots and Pip |
+
+Pip and Zest are proposed as a spin-off ("Pip & Zest").
+
+## Sets and Season One
+
+| # | Episode | Set | Mechanism | Punchline |
+|---|---|---|---|---|
+| 001 | A Guy Walks Into a Bar | The Bar | Wordplay | "You walked into a bar." / "I was expecting a different setup." |
+| 002 | Department Closed | Department Closed | Bureaucracy | Closed for customer-service training |
+| 003 | The Sock Exchange | Sock Exchange | Economic satire | The lost sock is an appreciating asset |
+| 004 | The Democratic Bench | Democratic Bench | Local fallback | Auntie K: "Mine works offline." |
+| 005 | The Mud Butt Protocol | Sensor Suite | Gross-out | "Preliminary classification: fart." / "Mud butt." |
+| 006 | The Ultimate Escape Artist | Exit Arena | Dance8 slapstick | "Fastest surrender ever." |
+| 007 | The Dolphin Department | Dolphin Desk | Animal absurdism | "ON VACATION!" / "Even the dolphins have better benefits." |
+| 008 | American Camping | Seasonal Highway | Pasadena nostalgia | "Camping. Allegedly." / Zest: "They forgot the house." |
+
+Proposed spin-offs: Pip & Zest; KLIK Happens; The Department of Nothing;
+Auntie K vs. Technology; Pasadena Chronicles (Part 5); SK8 Into Trouble;
+DOSA's Brilliant Ideas; Vera's Final Word. Formats: single panel, three-panel
+strip, audio segment, animated short, later longer animation. The final panel
+should appear at the moment the audio delivers the punchline, with captions,
+audio description and a silent reading mode.
+
+## Review flags
+
+- **Character names:** owner to confirm the names DOSA and SK8 before
+  approval. "SK8" also sits next to Skate8, an existing Plate8 instrument.
+- **Sheets do not match the scripts (fix before approval):**
+  - 005: the first panel already shows the "Mud butt." bubble, spoiling the
+    punchline (the paste flags this too).
+  - 002: Mr. Form's closing line and KLIK's charging station are missing from
+    the strip; the strip ends on Dosa's "...".
+  - 006: the script calls SK8 "he", while the cast and strip art read as
+    female. Choose one and lock it in the registry. The opponent is drawn as
+    a training dummy, not a fighter.
+  - 008: Zest's line ("They forgot the house.") is not in the strip.
+  - 001 and 004: Dosa's reply and the bench's account and two-factor build-up
+    are in the script but not drawn; fine as audio-only lines if intended.
+- **Episode 004 label "AIM-B5R":** B5R is the real-estate underwriting engine.
+  A comedy label is not data, but it blurs the product. Suggest "Local
+  fallback" instead (GOV-15).
+- **Music motif:** the paste refers to "the existing Laugh8 four-bar C–D♭–G
+  motif". No such motif is recorded in this repository or canon; treat it as
+  unverified until the owner confirms it.
+- **Mud Butt (005):** keep as an opt-in, gross-out labelled episode, as decided
+  for the earlier version of the joke.
+- **Characters and care:** Auntie K wins every time, which keeps the elder
+  character dignified; Mr. Form is satire of process, not of a group. Keep
+  both that way in later episodes.
+- **Ocular in comedy:** the six comic uses (spatial memory, temporal
+  comparison, acoustic perception, predictive simulation, confidence analysis,
+  local fallback) are fiction about a fictional Ocular; they claim no real
+  capability and must not appear in product copy.
+
+## Open items for the owner
+
+1. Approve or rename the cast (especially DOSA and SK8), and SK8's gender.
+2. Whether "The City That Roasts You" is the flagship world and Part 5
+   Nostalgia a strand inside it, or two separate series.
+3. Which spin-off, if any, comes first (Pip & Zest is the cheapest to make).
+4. Fix the four strip mismatches above, then approve Season One's text before
+   any voice, animation or publishing.
