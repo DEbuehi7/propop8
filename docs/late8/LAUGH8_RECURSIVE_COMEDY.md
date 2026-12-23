@@ -477,11 +477,11 @@ engine in Part 2.
 
 | Character | Role | Signature comedy |
 |---|---|---|
-| DOSA | Ambitious architect and inventor | Over-engineers simple things |
+| ARCHIE-8 | Ambitious architect and inventor | Over-engineers everything |
 | Vera Volt | Ocular auditor | Ends an argument in four words, deadpan |
 | KLIK | Small maintenance droid | Takes slang and instructions literally |
 | Auntie K | Resourceful elder | Beats expensive technology with common sense |
-| SK8 | Botanical cybernetic skateboarder | Athletic confidence, spectacular miscalculation |
+| FLORA FLUX | Botanical cybernetic skateboarder (female) | Athletic confidence, spectacular miscalculation |
 | Mr. Form | Bureaucratic mastermind | Every solution needs another application |
 | Pip | Tiny white finch | Innocent instigator |
 | Zest | Tiny yellow finch | Merciless critic of humans, robots and Pip |
@@ -502,35 +502,34 @@ Pip and Zest are proposed as a spin-off ("Pip & Zest").
 | 008 | American Camping | Seasonal Highway | Pasadena nostalgia | "Camping. Allegedly." / Zest: "They forgot the house." |
 
 Proposed spin-offs: Pip & Zest; KLIK Happens; The Department of Nothing;
-Auntie K vs. Technology; Pasadena Chronicles (Part 5); SK8 Into Trouble;
-DOSA's Brilliant Ideas; Vera's Final Word. Formats: single panel, three-panel
+Auntie K vs. Technology; Pasadena Chronicles (Part 5); Flora Flux Into Trouble;
+ARCHIE-8's Brilliant Ideas; Vera's Final Word. Formats: single panel, three-panel
 strip, audio segment, animated short, later longer animation. The final panel
 should appear at the moment the audio delivers the punchline, with captions,
 audio description and a silent reading mode.
 
-## Review flags
+## Decisions (owner, 22 Dec 2026)
 
-- **Character names:** owner to confirm the names DOSA and SK8 before
-  approval. "SK8" also sits next to Skate8, an existing Plate8 instrument.
-- **Sheets do not match the scripts (fix before approval):**
-  - 005: the first panel already shows the "Mud butt." bubble, spoiling the
-    punchline (the paste flags this too).
-  - 002: Mr. Form's closing line and KLIK's charging station are missing from
-    the strip; the strip ends on Dosa's "...".
-  - 006: the script calls SK8 "he", while the cast and strip art read as
-    female. Choose one and lock it in the registry. The opponent is drawn as
-    a training dummy, not a fighter.
-  - 008: Zest's line ("They forgot the house.") is not in the strip.
-  - 001 and 004: Dosa's reply and the bench's account and two-factor build-up
-    are in the script but not drawn; fine as audio-only lines if intended.
-- **Episode 004 label "AIM-B5R":** B5R is the real-estate underwriting engine.
-  A comedy label is not data, but it blurs the product. Suggest "Local
-  fallback" instead (GOV-15).
-- **Music motif:** the paste refers to "the existing Laugh8 four-bar C–D♭–G
-  motif". No such motif is recorded in this repository or canon; treat it as
-  unverified until the owner confirms it.
-- **Mud Butt (005):** keep as an opt-in, gross-out labelled episode, as decided
-  for the earlier version of the joke.
+Recorded when the owner merged PR #106. The new names are working names, not
+trademark-cleared. Everything else (identities, signature clothing, sets,
+palettes) stays as drawn.
+
+| Item | Decision |
+|---|---|
+| DOSA | Renamed **ARCHIE-8**, the architect who over-engineers everything. Visual design kept. |
+| SK8 | Renamed **FLORA FLUX**, distinct from the Plate8 instrument Skate8. Locked as female. |
+| Episode 002 | Restore Mr. Form's line: "The Department of Customer Service is closed for customer-service training." |
+| Episode 004 | Category renamed **Local Fallback** (was "AIM-B5R"). Democratic-space design kept. |
+| Episode 005 | Remove the premature "Mud butt." bubble from panel 1. Opt-in gross-out label kept. |
+| Episode 006 | Flora Flux referred to as "she" in the script, matching the art. |
+| Episode 008 | Add Zest's line: "They forgot the house." |
+| Music motif (C–D♭–G) | Provisional until authorship and provenance are confirmed. |
+
+The concept sheets are private and are corrected outside this repository.
+Episodes 001 and 004 keep their undrawn lines as audio-only.
+
+## Other notes kept from review
+
 - **Characters and care:** Auntie K wins every time, which keeps the elder
   character dignified; Mr. Form is satire of process, not of a group. Keep
   both that way in later episodes.
@@ -538,12 +537,23 @@ audio description and a silent reading mode.
   comparison, acoustic perception, predictive simulation, confidence analysis,
   local fallback) are fiction about a fictional Ocular; they claim no real
   capability and must not appear in product copy.
+- **Name check:** before any public release, search ARCHIE-8 and FLORA FLUX
+  for existing marks and characters.
+
+## First spin-off: Pip & Zest
+
+Lowest-cost launch: short two-voice audio conversations, each with one
+three-panel strip, before any animation. Same approval gate as the rest of
+this document.
+
+Pilot, "Artificial Intelligence vs. Avian Intelligence" (text in the private
+scripts): Pip explains that humans invented AI to make better decisions; Zest
+looks at a human failing to remember a password and asks how that's going.
 
 ## Open items for the owner
 
-1. Approve or rename the cast (especially DOSA and SK8), and SK8's gender.
-2. Whether "The City That Roasts You" is the flagship world and Part 5
+1. Whether "The City That Roasts You" is the flagship world and Part 5
    Nostalgia a strand inside it, or two separate series.
-3. Which spin-off, if any, comes first (Pip & Zest is the cheapest to make).
-4. Fix the four strip mismatches above, then approve Season One's text before
-   any voice, animation or publishing.
+2. Approve Season One's text and the Pip & Zest pilot before any voice,
+   animation or publishing.
+3. Confirm the music motif's authorship.
