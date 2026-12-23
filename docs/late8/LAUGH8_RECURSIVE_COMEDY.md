@@ -557,3 +557,104 @@ looks at a human failing to remember a password and asks how that's going.
 2. Approve Season One's text and the Pip & Zest pilot before any voice,
    animation or publishing.
 3. Confirm the music motif's authorship.
+
+---
+
+# Part 7: LINGO8, "Gwood With Words" (pasted 22 Dec 2026)
+
+Status: proposed creative material, P2 vault. Source: a ChatGPT reply that
+names the owner's "gwood" idea (GWOOD = Good With WORDS) and proposes LINGO8 as
+a language-play strand for Laugh8, Dance8 and AIMedia music. The full scripts
+and lyrics stay in the private source; this part records the framework only.
+Same approval gate: no voice, music, publishing or code until the owner
+approves the written material.
+
+**Scope:** the paste calls LINGO8 a "living language engine". Under the
+don't-overdevelop doctrine it is recorded here as a **writing technique set**
+inside Laugh8, not a new engine, app or runtime component.
+
+## Performance states of one word
+
+One word carries several meanings through delivery alone: Good (neutral),
+Gooood (slow admiration), G-G-Good! (stutter excitement), Gwood! (punchy
+"good with words"), Gwooooood! (rising astonishment), Gwoodness gracious!
+(comic disbelief), Good?! (sharp challenge), "Too gwood for your own good"
+(deadpan warning). Lock each from the owner's voice reference, like the Part 5
+pronunciation registry.
+
+## Eight methods, mapped to the Part 2 techniques
+
+| LINGO8 method | Example | Nearest Part 2 technique |
+|---|---|---|
+| Elasticity | Good → Gwooooood! | Controlled stutter, strategic silence |
+| Atomic reduction | I thought → I throughout → I threw out | Embedded words |
+| Word fusion | Sarcastic + fantastic = sarcastastic | Simultaneous words |
+| Word separation | Understand → under stand | Literal interpretation |
+| Sonic ambiguity | A loan → alone | Double meaning |
+| Rhythmic mutation | Seriously → SE-RI-OUS-LY?! | Controlled stutter |
+| Language collision | Oui × we | (new: cross-language homophones) |
+| Recursive comedy | I misunderstood my misunderstanding | Recursive comedy (Part 1) |
+
+Only language collision is new; the rest extend techniques already in Parts 1
+and 2. Record them as one list, not two.
+
+## Coined vocabulary (proposed)
+
+Gwood, wordrobe, sarcastastic, laughitecture, excuseology, con-fusion,
+overthinkology, procrastin8, questionable intelligence, mistakery, flawsophy,
+regreducation, dramatics, hearitage, optimystic, laughorithm, and the
+"ad-minutes-tration" exchange between Mr. Form and Auntie K.
+
+## Eight-language set (proposed)
+
+English, Nigerian Pidgin, Spanish, French, German, Japanese, Mandarin and
+Swahili, each with its own groove and one hook built on a real feature of the
+language. The paste's rule is kept: the joke comes from sounds and meanings
+colliding between languages, never from mocking an accent.
+
+| Language | Hook | Check |
+|---|---|---|
+| Nigerian Pidgin | "How far?" (a greeting) read as distance; "I dey", "no wahala", "small small" | Correct usage; native Pidgin reviewer still required |
+| Spanish | casa (house) / caza (hunting) | Homophones only where s and z merge (most of Latin America, southern Spain); distinct in central and northern Spain. The paste notes this. |
+| French | verre / vert / vers (glass, green, toward) | Correct homophones (ver, worm, also sounds the same) |
+| German | nine / nein, then "alle" | Correct; a bilingual sound joke, not German wordplay |
+| Japanese | 橋 hashi (bridge) / 箸 hashi (chopsticks) | Standard Tokyo Japanese separates them by pitch accent (bridge rises at the end, chopsticks starts high); Kansai patterns differ. The paste's "in some dialects" undersells it. |
+| Mandarin | 买 mǎi (buy, third tone) / 卖 mài (sell, fourth tone); 好 hǎo | Correct. Sung melody overrides tones, so the buy/sell line must be spoken or clearly pitched |
+| Swahili | pole pole (slowly), twende (let's go), sawa (okay) | Correct |
+
+Every language still needs a native writer or reviewer before recording (Part
+4 transcreation rule).
+
+## Flagship song (proposed)
+
+"Oh My Gwoodness!": multilingual comedy rap, Afro-funk, boom-bap, stutter flow,
+with a spoken intro, two verses, a stuttering bridge, a comedy break for KLIK
+and Vera, and a Pip & Zest outro. The lyrics are in the private source. The
+character lines (KLIK, Vera, Pip, Zest) are best recorded as separate voice
+clips and placed in the mix, not left to a song generator.
+
+## Review flags
+
+- **"EDO-3 dynamic voice system":** EDO-3 is the engineering allocation route
+  (execute, delegate, outsource) and is kept out of the runtime domain
+  (`lib/dance8/contracts/decision.ts`; decision of 21 Dec 2026). Call the
+  speed, sound and flow controls "voice controls" instead. Canon also never
+  expands EDO in art or copy (TRI-14, CN-17).
+- **Character name:** scenario 2 still says "Dosa's renamed architect"; it is
+  **ARCHIE-8** (Part 6 decisions).
+- **Coinages are not all new:** "optimystic" and "sarcastastic" already
+  circulate as common puns, and "Procrastin8" may already be in use. Treat the
+  list as house vocabulary, and search each word before using it as a title,
+  product or mark.
+- **Brand in a joke:** scenario 4 ("Excel-lent", software that charges rent
+  every month) names a Microsoft product; fine as commentary, check before
+  using it as a title.
+- **Ocular and GATES in the flowchart** describe fiction about language play;
+  they claim no real capability and must not appear in product copy.
+
+## Open items for the owner
+
+1. Approve the LINGO8 name, or keep it as "Gwood With Words" inside Laugh8.
+2. Choose the first language to record after English.
+3. Approve the coined-word list as house vocabulary.
+4. Approve "Oh My Gwoodness!" lyrics before any Suno or voice work.
