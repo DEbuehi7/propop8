@@ -380,6 +380,9 @@ export const ROBOT_IDS = [
   { id: "EDO-DI", mission: "Indoor protected microdrone inspection; separate flight safety case" },
   { id: "EDO-DX", mission: "Exterior supervised inspection/mapping drone" },
   { id: "EDO-I", mission: "Integrated building robot: rails, gantries, docks and service nodes (added 2026-10-18)" },
+  { id: "EDO-MV", mission: "Mover: low shared base that docks under passive furniture modules and cargo bins and moves only unoccupied modules on authorized routes (added 2026-12-25)" },
+  { id: "EDO-AE", mission: "Aero: exterior inspection drone with swappable RGB, thermal and mapping pods and a rooftop dock; exterior only (added 2026-12-25)" },
+  { id: "EDO-OV", mission: "OVO: egg-bodied wheeled service robot with detachable arms, interchangeable end tools and three battery cartridges (added 2026-12-25)" },
 ] as const;
 
 /** Older names that point at an agreed ID. */

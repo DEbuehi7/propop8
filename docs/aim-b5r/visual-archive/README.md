@@ -26,7 +26,7 @@ All indexed images are `TAGGED`; none is reviewed or approved yet.
 Technical: everything is `CONCEPT` except the three Fresno portal screenshots
 (`REQUIRES_VALIDATION`, provisional; no parcel was selected in them).
 
-116 images are indexed:
+134 images are indexed:
 
 - AIMV-001 to 046: received 7 to 9 Oct.
 - AIMV-047 to 072: received 11 Oct, daytime. Triadic Planet boards, EDO robots,
@@ -73,6 +73,21 @@ Technical: everything is `CONCEPT` except the three Fresno portal screenshots
   crew cards came with them (EDO EDO BOY, NIKA NIKA, MEI MEI, SOL SOL); like
   the trio's cards (D8-22) they stay with the owner and are not registered.
   The check is in `docs/DANCE8_SERIES.md`.
+- AIMV-117 to 130: received 25 Dec. AIM-B5R robotics and civic boards: the
+  Democratic Garden (117), Eon Lab (118), Urban Mining (119), the Aero
+  inspection dock (120), Mobility Fabric (121), Flex Courtyard (122), the OVO
+  service core (123) and a screenshot of a ChatGPT OVO diagram (124), and the
+  Sky-Slot (125, 128, 130) and Roseline (126, 127, 129) concept studies. Robot
+  names Mover, Aero and OVO are not agreed IDs (ROB-02); the Eon Lab drone pad
+  conflicts with LET-03; the Roseline boards use Pasadena City College's name.
+  Two "GATES Atlas of Adaptive Intelligence" portfolio mock-ups came with them;
+  they carry a résumé card and stay with the owner, unregistered. The check is
+  in `docs/aim-b5r/ROBOTICS_CIVIC_BOARDS.md`.
+- AIMV-131 to 134: received 25 Dec, second batch. Four digital-twin plates:
+  building intelligence LOD 2 to 3 (131), democratic space twin (132), Eon Lab
+  twin (133) and DTLA district intelligence LOD 0 to 1 (134). All carry
+  "concept / simulated data, not live"; 134 still labels geometry "surveyed".
+  Same check document.
 
 Duplicates and derivatives:
 

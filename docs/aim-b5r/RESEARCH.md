@@ -35,6 +35,17 @@ RESEARCH     Markets   Instruments Finance        Building tech     Finance (cal
 Dance8 and STUTTR are adjacent projects with their own brands and media colour
 rules. They are tracked in their own folders, outside AIM-B5R decisions.
 
+## Studies in the research segment
+
+| Study | Lane | Stage | Cap | Joined |
+|---|---|---|---|---|
+| Sky-Slot (vertical civic commons over a daylit street; AIMV-125, 128, 130) | DES, BLD | R0 Idea | Owner to set | 25 Dec 2026, owner ("join") |
+| Roseline (reversible linear grandstand, Colorado Boulevard; AIMV-126, 127, 129) | DES, BLD | R0 Idea | Owner to set | 25 Dec 2026, owner ("join") |
+
+Both are concept studies: presentation only, never evidence (DES lane rule), and
+each needs a written question, kill criteria and a cap before leaving R0. The
+canon checks are in `ROBOTICS_CIVIC_BOARDS.md`.
+
 ## Stages
 
 Every R&D item carries one of these stages.
