@@ -26,7 +26,7 @@ All indexed images are `TAGGED`; none is reviewed or approved yet.
 Technical: everything is `CONCEPT` except the three Fresno portal screenshots
 (`REQUIRES_VALIDATION`, provisional; no parcel was selected in them).
 
-130 images are indexed:
+134 images are indexed:
 
 - AIMV-001 to 046: received 7 to 9 Oct.
 - AIMV-047 to 072: received 11 Oct, daytime. Triadic Planet boards, EDO robots,
@@ -83,6 +83,11 @@ Technical: everything is `CONCEPT` except the three Fresno portal screenshots
   Two "GATES Atlas of Adaptive Intelligence" portfolio mock-ups came with them;
   they carry a résumé card and stay with the owner, unregistered. The check is
   in `docs/aim-b5r/ROBOTICS_CIVIC_BOARDS.md`.
+- AIMV-131 to 134: received 25 Dec, second batch. Four digital-twin plates:
+  building intelligence LOD 2 to 3 (131), democratic space twin (132), Eon Lab
+  twin (133) and DTLA district intelligence LOD 0 to 1 (134). All carry
+  "concept / simulated data, not live"; 134 still labels geometry "surveyed".
+  Same check document.
 
 Duplicates and derivatives:
 
