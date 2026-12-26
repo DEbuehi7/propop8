@@ -827,3 +827,77 @@ which covers two of the six afterlife drafts.
 1. Approve the eight mechanisms as Laugh8 techniques (alongside L1 to L3).
 2. Approve the intensity to D-level mapping.
 3. Review the 54 drafts (private catalog) before any recording.
+
+---
+
+# Part 10: cross-cultural layer and series map (pasted 26 Dec 2026)
+
+Status: proposed framework, P2 vault. Source: a ChatGPT reply ("CULTURE8"). The
+eight sketches stay in the private source. Same approval gate as every part.
+
+## The layer
+
+Cross-cultural comedy is recorded as a **layer across the existing mechanisms**
+(Part 9), not a new family, matching the paste's own advice. It extends the
+Part 4 transcreation rule: adapt the meaning and the pivot, never translate a
+joke word for word, and have a fluent speaker review every language.
+
+| Mechanism | Example idea |
+|---|---|
+| Cultural transposition | Same situation, another culture's setting |
+| Code-switching | Changing language or register mid-conversation |
+| False friends | Similar words, different meanings ("salsa": sauce or dance) |
+| Shared family experiences | The family group chat that explodes after "good morning" |
+| Cultural misunderstandings | Two people working from different assumptions |
+| Multilingual wordplay | One word doing different work across languages |
+| Generational crossover | Custom meets technology ("Is common sense on the App Store?") |
+| Reverse culture shock | Coming home and being the outsider |
+
+Tagging dimensions proposed per joke: location, language, era, format, delivery,
+audience (general, family or mature opt-in) and feedback (Part 9 reactions).
+
+## What else the franchise needs (as proposed)
+
+Physical, visual, musical, storytelling, social satire, intellectual,
+wholesome and participatory comedy. Proposed series: The City That Roasts You,
+Dead Serious, Oh My Gwoodness, The Past Called, Lost in Translation, Family
+Worldwide, AI Needs Therapy, Dance8 Out of Step. Recurring characters cross
+series in their approved designs (NO VISUAL DRIFT).
+
+## Facts checked (26 Dec 2026)
+
+- **6.2%** is the average estimated African ancestry among self-identified
+  Latinos in a US genetic study, not a share of people who identify as Black.
+- **Mexico, 2020 census:** 2.0% (about 2.5 million) self-identified as
+  Afro-Mexican or Afro-descendant.
+- **Mexico, Intercensal Survey 2025** (released 22 Sep 2026): 1.6% (2.1
+  million), per INEGI's results report.
+- **Friday (1995):** Craig's father was played by John Witherspoon.
+
+## Review flags
+
+- **Sketch 02 ("international five minutes")** rests on lateness as a trait of
+  ethnic groups ("ahorita", "oya"). That targets groups, against the Part 2
+  guardrail. Keep the words, which are accurate (*ahorita* can mean now or a
+  vague later; *oya* urges moving), but make the stalling everyone's, or one
+  named character's habit.
+- **Sketch 01 (gross-out bathroom)** echoes a famous film scene; keep the lines
+  original, label it opt-in like Mud Butt, and do not reuse the film's dialogue.
+- **Sketch 05 (coffee)** draws on the Ethiopian coffee ceremony; affectionate,
+  but needs an Ethiopian reviewer.
+- **Characters before culture:** each character needs their own history and
+  habits, never just an ethnicity (the paste says the same).
+- **Names:** "CULTURE8" adds another engine-style name; record it as the
+  cross-cultural layer unless the owner wants the name. Sketch 03 says "WORD8
+  emergency mode"; the strand is Gwood With Words. "Lost in Translation" is a
+  well-known film title; check before using it as a series name.
+- **Edo and Amharic** need native writers and speakers; voice support for Edo
+  is unverified (Part 4).
+- **Social satire on politics** stays even-handed: target systems and
+  contradictions, not parties or people.
+
+## Open items for the owner
+
+1. Approve the cross-cultural layer and its name.
+2. Approve the series list, or choose the first two.
+3. Rewrite sketch 02; approve the others for drafting with reviewers.
