@@ -749,9 +749,81 @@ word used as a pun), aightitude, butterference, through-out.
 - **Set art:** the paste mentions afterlife-set visuals that were not
   received; any set needs the NO VISUAL DRIFT review.
 
+## Decisions (owner, 25 Dec 2026)
+
+| Item | Decision |
+|---|---|
+| Dead Serious | Approved as a Laugh8 format, with the D-levels above |
+| Sketch 04 | Rewritten without the gang or substances: an adult on a roof after a 30-day affirmation course (text private) |
+| Sketch 07 | Rewritten with an invented building brand; AIM is not named or expanded (text private) |
+| Street-language strand | Inside Gwood With Words (owner: "gwood"); the name WORD8 is not adopted |
+| Coinages | Approved as house vocabulary: nahment, damnation, aightitude, butterference, through-out |
+
+Still to settle: one spelling for "through out" / "throughout" across Parts 7 and 8.
+
+---
+
+# Part 9: modular comedy genome and response selector (pasted 25 Dec 2026)
+
+Status: proposed framework, P2 vault. A ChatGPT reply plus a private development
+package (a template bank, a 54-joke draft catalog, a standard-library selector
+with 10 passing tests, and a draft import adapter). The package and every joke
+stay private, as its own README requires; this part records only the
+framework. Nothing is wired into any app; no audio, sensing or publishing.
+
+## Eight families (proposed) and how they fit
+
+| Family | Mechanism | Fit with Parts 1 to 8 |
+|---|---|---|
+| TIME8 | Anachronism: an object or idea in the wrong era | New |
+| CALL8 | "X called, it wants its Y back", and the reverse | New |
+| EXAG8 | Exaggeration and escalation | Part 2 escalation |
+| MIRROR8 | Comparison to an original archetype (objects and behaviour, never real people) | New |
+| GLITCH8 | Technology versus behaviour, machine literalism | City That Roasts You (AI literalism) |
+| META8 | Anti-jokes and recovering from a joke that didn't land | Part 1 recursive comedy |
+| WORD8 | Language and delivery | **Gwood With Words** (owner decision; ID kept only for stable joke IDs) |
+| DEAD8 | Fictional afterlife, absurd consequences | **Dead Serious** (Part 8), always opt-in |
+
+The "families" here are mechanisms, so they sit across the Part 2 voice
+families (L1 to L3) rather than replacing them. DEAD8 is not a separate family
+in Part 3's sense: dark humor stays a dial, and DEAD8 material is gated by it.
+Past, present and future are creative modes (craft, connection, co-creation),
+not a historical taxonomy.
+
+## Response rules (as built in the private prototype)
+
+- **Explicit reactions only:** start, laugh, groan, silent, confused, skip, stop.
+  No microphone, camera, emotion or demographic inference; no audience data
+  kept. Any future live signal needs consent and must default to "no
+  observation".
+- **Dark is opt-in:** dark material appears only when switched on, and recovery
+  after a groan, silence, confusion or skip always goes clean.
+- **Repair:** a weak response gets a gentler, clearer joke or a self-directed
+  line ("It's currently circling the airport"); skip changes family; stop ends
+  the session.
+- **No repeats:** no joke twice per session, no back-to-back template.
+- **Callbacks:** a payoff needs its seed and at least two jokes in between.
+- **Traceable:** every pick returns its reasons; the engine never claims a joke
+  is funny or predicts laughter.
+
+## Mapping to the dark dial
+
+The prototype's intensity 1 to 3 is separate from Part 3's D0 to D3. Proposed
+mapping: clean intensity 1 = D0, clean intensity 2 = D1, dark intensity 2 = D2,
+dark intensity 3 = D3. D3 items need owner approval sketch by sketch (Part 3),
+which covers two of the six afterlife drafts.
+
+## Review notes
+
+- Fixed in the private copy: two machine lines ended in ".." (GLITCH8 future
+  drafts); the WORD8 family label now reads Gwood With Words.
+- The draft import adapter has not been checked against the live Laugh8 data
+  format; it is additive and changes no existing IDs.
+- Estimated durations use a rough words-per-minute rule; real timing only
+  after recording.
+
 ## Open items for the owner
 
-1. Approve Dead Serious as a Laugh8 format, and the D-levels above.
-2. Rewrites for sketches 04 and 07.
-3. Street-language strand: inside Gwood With Words, or its own strand.
-4. Approve the coinages as house vocabulary.
+1. Approve the eight mechanisms as Laugh8 techniques (alongside L1 to L3).
+2. Approve the intensity to D-level mapping.
+3. Review the 54 drafts (private catalog) before any recording.
