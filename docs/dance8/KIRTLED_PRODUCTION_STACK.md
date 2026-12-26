@@ -1,6 +1,6 @@
 # KIRTLED production stack: LIVE and CINEMA (proposed, 26 Dec 2026)
 
-Status: **proposal, not canon.** Recorded from an outside review the owner shared
+Status: **approved by the owner as a plan (26 Dec 2026), not canon.** Recorded from an outside review the owner shared
 on 26 Dec 2026. Nothing here is built, subscribed to or paid for. Customer-phase
 rule applies: free trials only, no new product build before the first paying
 customer.
@@ -69,8 +69,8 @@ trial output exists (GOV-01, GOV-17).
   EDO EDO BOY.
 - **SIREN** keeps her locked look; Dance8 choreography and Kirtled performance
   match canon.
-- **ZĀRIYÀ** is listed in the review as "solo performance", but the owner moved
-  her to Stuttr's duo on 3 Dec 2026. Canon wins until the owner says otherwise.
+- **ZĀRIYÀ** stays in Stuttr's duo (owner, 3 Dec 2026, confirmed 26 Dec 2026);
+  the review's "solo performance" role is dropped.
 - **MEI MEI and SOL SOL** are the EDO Fusion crew names (the review shortens
   them to MEI and SOL); they belong to the four-singer crew, not the trio.
 - **Voices** come only from the private, approved voice map. A platform's
@@ -88,9 +88,12 @@ terms. Treat "consistent characters" as a claim to test, not a guarantee
 (NO VISUAL DRIFT). Upload only approved assets. No employer data or imagery
 (GOV-16).
 
-## Open items for the owner
+## Decisions (owner, 26 Dec 2026)
 
-1. Approve LIVE and CINEMA as the two KIRTLED modes.
-2. Choose which free trials to run first (proposed: Freebeat with Seventh
-   Heaven, then Mage Space for the trio).
-3. Confirm ZĀRIYÀ's role: Stuttr's duo, as in canon, or solo.
+| Item | Decision |
+|---|---|
+| Two modes | Approved: KIRTLED LIVE and KIRTLED CINEMA |
+| First trial | Freebeat, with Seventh Heaven and its approved assets, on the free sign-up credits only |
+| ZĀRIYÀ | Stays in Stuttr's duo, as in canon; the review's "solo" role is dropped |
+
+The other platforms stay untested until the Freebeat trial is scored.
