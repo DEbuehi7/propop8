@@ -901,3 +901,16 @@ series in their approved designs (NO VISUAL DRIFT).
 1. Approve the cross-cultural layer and its name.
 2. Approve the series list, or choose the first two.
 3. Rewrite sketch 02; approve the others for drafting with reviewers.
+
+## Decisions (owner, 26 Dec 2026)
+
+| Item | Decision |
+|---|---|
+| Layer and name | Approved: the cross-cultural layer is named **CULTURE8** |
+| First two series | Left to Claude: **The City That Roasts You** (Part 6 decisions and the Pip & Zest pilot are already approved) and **Oh My Gwoodness** (song and draft music video exist; Gwood With Words carries the multilingual hooks). The other six stay proposed |
+| Sketch 02 | Rewrite: the stalling becomes everyone's habit in the family group chat, each person in their own language, so no group is the target. *Ahorita* and *oya* stay, used accurately. The rewrite lives in the private source |
+| Other sketches | Approved for drafting with the reviewers named in the flags above |
+
+The naming flag above is closed by the owner's choice. "WORD8 emergency mode"
+in sketch 03 still reads Gwood With Words, and "Lost in Translation" still needs
+a title check before use.
