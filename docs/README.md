@@ -114,7 +114,7 @@ Status words:
 | [album-desk/BASELINE.md](album-desk/BASELINE.md) | What existed before the Album Desk, the canon check and the command inventory (10 Nov 2026) | Archive |
 | [LATE8_AUDIOBOOK.md](LATE8_AUDIOBOOK.md) | Publishing the audiobook to R2 and Late8 | Current |
 | [late8/NARRATIVE_INTELLIGENCE.md](late8/NARRATIVE_INTELLIGENCE.md) | Text-first story workflow, rubric and series slate (proposed, P2) | Proposed |
-| [late8/LAUGH8_RECURSIVE_COMEDY.md](late8/LAUGH8_RECURSIVE_COMEDY.md) | Laugh8 recursive comedy techniques, Volume 01, the Nostalgia series, the City That Roasts You comic universe and Gwood With Words language play (proposed, P2) | Proposed |
+| [late8/LAUGH8_RECURSIVE_COMEDY.md](late8/LAUGH8_RECURSIVE_COMEDY.md) | Laugh8 recursive comedy techniques, Volume 01, the Nostalgia series, the City That Roasts You comic universe, Gwood With Words and Dead Serious (proposed, P2) | Proposed |
 
 ## Archive
 

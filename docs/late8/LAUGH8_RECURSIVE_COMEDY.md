@@ -679,3 +679,79 @@ Notes on the language order:
   song; they come after the listed languages for any standalone pieces.
 - Native-speaker review of the non-English lines is still advised before
   commercial release of the song.
+
+---
+
+# Part 8: "Dead Serious" and street language (pasted 25 Dec 2026)
+
+Status: proposed creative material, P2 vault. Source: a ChatGPT reply (it calls
+this "Part 7"; Part 7 is Gwood With Words). Scripts stay in the private source;
+this part records the framework, levels and review flags. Same approval gate:
+no voice, music, animation or publishing until the owner approves the text.
+
+## The format
+
+**Dead Serious**: a deadpan interviewer in a bureaucratic afterlife reception
+asks newly arrived ghosts "How did you die?"; every episode closes on "Next! How
+did YOU die?". The building is intelligent, customer service is terrible, the
+security guard still checks IDs. It is dark humor under Part 3: fictional
+mortality, the target is behaviour, systems and technology, every sketch gets a
+D-level and an audience label.
+
+| # | Sketch | Turn | Proposed level |
+|---|---|---|---|
+| 01 | The Mask | A pandemic mask rule meets a robber's mask; the ghost only came to dispute a $12 charge | D2, mature |
+| 02 | A Guy Walks Into a Bar | Callback to City episode 001: "Steel." | D1 |
+| 03 | I Thought. I Through Out. | Thought leaves by the emergency exit; Gwood callback | D1 |
+| 04 | (rewrite needed, see flags) | Thought he could fly; gravity is undefeated | D2, mature |
+| 05 | Super Bowl Sunday | Slept through the game, and the week; the subscription renewed | D2 |
+| 06 | Life Sentence | "The judge gave me life" read as a gift | D2 |
+| 07 | The Smart Building (rewrite needed, see flags) | The apartment saw he wasn't moving and switched to energy saving | D2 |
+| 08 | Customer Service | On hold long enough to become an ancestor | D1 |
+
+## Street-language strand
+
+One word, many meanings by delivery (the eight readings of "shit", like the
+Part 7 performance states of "good"), and eight sketches built on everyday
+speech: You Know, But, We Was Fit To, Aight, Hella Tight, Holler At, Everything,
+Like Literally Like. Worked examples: the Hunan Chicken Incident, the Aight
+Review, Put That On Everything. Proposed coinages: nahment, damnation (a real
+word used as a pun), aightitude, butterference, through-out.
+
+## Review flags
+
+- **Sketch 07 expands AIM** ("Artificial Intelligence Multifamily"). Canon never
+  expands AIM or EDO (TRI-14, CN-17). It also shows an AIM building letting a
+  resident die, which contradicts life safety as the first priority in the
+  robot and building rules (ROB-04). Use a fictional building brand instead.
+- **Sketch 04 breaks the Part 5 rule** (no gang names, signs or real
+  neighbourhoods): it makes the ghost a "young recruit" of a named street gang,
+  close to real Los Angeles gang names, and ties his death to drug use. Rewrite
+  without the gang, keep the character clearly an adult, and keep the joke on
+  "mentally? absolutely; physically? discrepancies".
+- **All deaths stay accidental or absurd:** no suicide, overdose, real
+  tragedies or identifiable victims (Part 3 guardrail). Sketch 01 implies a
+  robbery with a killing; keep it off-stage and mature-labelled.
+- **WORD8** is proposed as another engine name. The owner chose "Gwood With
+  Words" over LINGO8 on 22 Dec 2026; fold this strand into Gwood With Words
+  rather than adding a name.
+- **Written dialect:** spellings like "Ka borro couple dollas" read as
+  caricature on the page. Perform the voice from the owner's own delivery
+  reference; write scripts in standard spelling with delivery notes (Part 5
+  pronunciation registry).
+- **Profanity:** the "shit" set and several lines need the mature label or a
+  clean variant (Part 4).
+- **Trademark:** "Super Bowl" is a protected mark; fine in a spoken routine,
+  check before using it in a title or description ("the big game" is the
+  usual workaround).
+- **Spelling consistency:** sketch 03 uses "through out"; Part 7 uses "I
+  throughout / I threw out". Pick one.
+- **Set art:** the paste mentions afterlife-set visuals that were not
+  received; any set needs the NO VISUAL DRIFT review.
+
+## Open items for the owner
+
+1. Approve Dead Serious as a Laugh8 format, and the D-levels above.
+2. Rewrites for sketches 04 and 07.
+3. Street-language strand: inside Gwood With Words, or its own strand.
+4. Approve the coinages as house vocabulary.
