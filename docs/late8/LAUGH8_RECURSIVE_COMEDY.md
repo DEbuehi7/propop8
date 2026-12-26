@@ -560,16 +560,17 @@ looks at a human failing to remember a password and asks how that's going.
 
 ---
 
-# Part 7: LINGO8, "Gwood With Words" (pasted 22 Dec 2026)
+# Part 7: "Gwood With Words" (pasted 22 Dec 2026)
 
 Status: proposed creative material, P2 vault. Source: a ChatGPT reply that
-names the owner's "gwood" idea (GWOOD = Good With WORDS) and proposes LINGO8 as
-a language-play strand for Laugh8, Dance8 and AIMedia music. The full scripts
+names the owner's "gwood" idea (GWOOD = Good With WORDS) as a language-play
+strand for Laugh8, Dance8 and AIMedia music (the paste proposed the name
+"LINGO8"; the owner chose "Gwood With Words"). The full scripts
 and lyrics stay in the private source; this part records the framework only.
 Same approval gate: no voice, music, publishing or code until the owner
 approves the written material.
 
-**Scope:** the paste calls LINGO8 a "living language engine". Under the
+**Scope:** the paste calls it a "living language engine". Under the
 don't-overdevelop doctrine it is recorded here as a **writing technique set**
 inside Laugh8, not a new engine, app or runtime component.
 
@@ -584,7 +585,7 @@ pronunciation registry.
 
 ## Eight methods, mapped to the Part 2 techniques
 
-| LINGO8 method | Example | Nearest Part 2 technique |
+| Method | Example | Nearest Part 2 technique |
 |---|---|---|
 | Elasticity | Good → Gwooooood! | Controlled stutter, strategic silence |
 | Atomic reduction | I thought → I throughout → I threw out | Embedded words |
@@ -652,9 +653,264 @@ clips and placed in the mix, not left to a song generator.
 - **Ocular and GATES in the flowchart** describe fiction about language play;
   they claim no real capability and must not appear in product copy.
 
+## Decisions (owner, 22 Dec 2026)
+
+| Item | Decision |
+|---|---|
+| Name | **Gwood With Words**, inside Laugh8 (the name LINGO8 is not adopted) |
+| Coined vocabulary | Approved as house vocabulary; still search each word before using it as a title, product or mark |
+| "Oh My Gwoodness!" lyrics | Approved; Suno and voice work may start |
+| Languages after English | Spanish, French, German, Italian, Danish, Chinese, Edo, then others |
+
+Notes on the language order:
+
+- Spanish, French, German and Chinese (Mandarin) already have hooks above.
+- Italian and Danish hooks were drafted on 22 Dec 2026 (lyrics private), each
+  on a real feature of the language; both still need a native reviewer (Part 4
+  transcreation rule):
+
+| Language | Hook | Check |
+|---|---|---|
+| Italian | *ciao* is both hello and goodbye ("coming or going?"); *caro* is both "dear" and "expensive"; *pesca* is both "peach" and "fishing" | All correct. Standard Italian says *pèsca* (peach, open e) and *pésca* (fishing, closed e), but many regions pronounce them alike, so the pun works in writing everywhere and in speech for most listeners |
+| Danish | *hej* means hello, *hej hej* means goodbye (repetition changes the meaning, a natural COPY cue); *gift* means "married" and "poison" in Danish, "a present" in English | Correct. *Rødgrød med fløde* (red berry pudding with cream) is a tongue-twister Danes themselves use to test visitors; use it as a shared joke, never to mock an accent |
+- Edo needs a native writer and speaker for both text and voice, and whether a
+  voice provider supports Edo is unverified (Part 4).
+- The Pidgin, Japanese and Swahili hooks stay in the set and in the approved
+  song; they come after the listed languages for any standalone pieces.
+- Native-speaker review of the non-English lines is still advised before
+  commercial release of the song.
+
+---
+
+# Part 8: "Dead Serious" and street language (pasted 25 Dec 2026)
+
+Status: proposed creative material, P2 vault. Source: a ChatGPT reply (it calls
+this "Part 7"; Part 7 is Gwood With Words). Scripts stay in the private source;
+this part records the framework, levels and review flags. Same approval gate:
+no voice, music, animation or publishing until the owner approves the text.
+
+## The format
+
+**Dead Serious**: a deadpan interviewer in a bureaucratic afterlife reception
+asks newly arrived ghosts "How did you die?"; every episode closes on "Next! How
+did YOU die?". The building is intelligent, customer service is terrible, the
+security guard still checks IDs. It is dark humor under Part 3: fictional
+mortality, the target is behaviour, systems and technology, every sketch gets a
+D-level and an audience label.
+
+| # | Sketch | Turn | Proposed level |
+|---|---|---|---|
+| 01 | The Mask | A pandemic mask rule meets a robber's mask; the ghost only came to dispute a $12 charge | D2, mature |
+| 02 | A Guy Walks Into a Bar | Callback to City episode 001: "Steel." | D1 |
+| 03 | I Thought. I Through Out. | Thought leaves by the emergency exit; Gwood callback | D1 |
+| 04 | (rewrite needed, see flags) | Thought he could fly; gravity is undefeated | D2, mature |
+| 05 | Super Bowl Sunday | Slept through the game, and the week; the subscription renewed | D2 |
+| 06 | Life Sentence | "The judge gave me life" read as a gift | D2 |
+| 07 | The Smart Building (rewrite needed, see flags) | The apartment saw he wasn't moving and switched to energy saving | D2 |
+| 08 | Customer Service | On hold long enough to become an ancestor | D1 |
+
+## Street-language strand
+
+One word, many meanings by delivery (the eight readings of "shit", like the
+Part 7 performance states of "good"), and eight sketches built on everyday
+speech: You Know, But, We Was Fit To, Aight, Hella Tight, Holler At, Everything,
+Like Literally Like. Worked examples: the Hunan Chicken Incident, the Aight
+Review, Put That On Everything. Proposed coinages: nahment, damnation (a real
+word used as a pun), aightitude, butterference, through-out.
+
+## Review flags
+
+- **Sketch 07 expands AIM** ("Artificial Intelligence Multifamily"). Canon never
+  expands AIM or EDO (TRI-14, CN-17). It also shows an AIM building letting a
+  resident die, which contradicts life safety as the first priority in the
+  robot and building rules (ROB-04). Use a fictional building brand instead.
+- **Sketch 04 breaks the Part 5 rule** (no gang names, signs or real
+  neighbourhoods): it makes the ghost a "young recruit" of a named street gang,
+  close to real Los Angeles gang names, and ties his death to drug use. Rewrite
+  without the gang, keep the character clearly an adult, and keep the joke on
+  "mentally? absolutely; physically? discrepancies".
+- **All deaths stay accidental or absurd:** no suicide, overdose, real
+  tragedies or identifiable victims (Part 3 guardrail). Sketch 01 implies a
+  robbery with a killing; keep it off-stage and mature-labelled.
+- **WORD8** is proposed as another engine name. The owner chose "Gwood With
+  Words" over LINGO8 on 22 Dec 2026; fold this strand into Gwood With Words
+  rather than adding a name.
+- **Written dialect:** spellings like "Ka borro couple dollas" read as
+  caricature on the page. Perform the voice from the owner's own delivery
+  reference; write scripts in standard spelling with delivery notes (Part 5
+  pronunciation registry).
+- **Profanity:** the "shit" set and several lines need the mature label or a
+  clean variant (Part 4).
+- **Trademark:** "Super Bowl" is a protected mark; fine in a spoken routine,
+  check before using it in a title or description ("the big game" is the
+  usual workaround).
+- **Spelling consistency:** sketch 03 uses "through out"; Part 7 uses "I
+  throughout / I threw out". Pick one.
+- **Set art:** the paste mentions afterlife-set visuals that were not
+  received; any set needs the NO VISUAL DRIFT review.
+
+## Decisions (owner, 25 Dec 2026)
+
+| Item | Decision |
+|---|---|
+| Dead Serious | Approved as a Laugh8 format, with the D-levels above |
+| Sketch 04 | Rewritten without the gang or substances: an adult on a roof after a 30-day affirmation course (text private) |
+| Sketch 07 | Rewritten with an invented building brand; AIM is not named or expanded (text private) |
+| Street-language strand | Inside Gwood With Words (owner: "gwood"); the name WORD8 is not adopted |
+| Coinages | Approved as house vocabulary: nahment, damnation, aightitude, butterference, through-out |
+
+Still to settle: one spelling for "through out" / "throughout" across Parts 7 and 8.
+
+---
+
+# Part 9: modular comedy genome and response selector (pasted 25 Dec 2026)
+
+Status: proposed framework, P2 vault. A ChatGPT reply plus a private development
+package (a template bank, a 54-joke draft catalog, a standard-library selector
+with 10 passing tests, and a draft import adapter). The package and every joke
+stay private, as its own README requires; this part records only the
+framework. Nothing is wired into any app; no audio, sensing or publishing.
+
+## Eight families (proposed) and how they fit
+
+| Family | Mechanism | Fit with Parts 1 to 8 |
+|---|---|---|
+| TIME8 | Anachronism: an object or idea in the wrong era | New |
+| CALL8 | "X called, it wants its Y back", and the reverse | New |
+| EXAG8 | Exaggeration and escalation | Part 2 escalation |
+| MIRROR8 | Comparison to an original archetype (objects and behaviour, never real people) | New |
+| GLITCH8 | Technology versus behaviour, machine literalism | City That Roasts You (AI literalism) |
+| META8 | Anti-jokes and recovering from a joke that didn't land | Part 1 recursive comedy |
+| WORD8 | Language and delivery | **Gwood With Words** (owner decision; ID kept only for stable joke IDs) |
+| DEAD8 | Fictional afterlife, absurd consequences | **Dead Serious** (Part 8), always opt-in |
+
+The "families" here are mechanisms, so they sit across the Part 2 voice
+families (L1 to L3) rather than replacing them. DEAD8 is not a separate family
+in Part 3's sense: dark humor stays a dial, and DEAD8 material is gated by it.
+Past, present and future are creative modes (craft, connection, co-creation),
+not a historical taxonomy.
+
+## Response rules (as built in the private prototype)
+
+- **Explicit reactions only:** start, laugh, groan, silent, confused, skip, stop.
+  No microphone, camera, emotion or demographic inference; no audience data
+  kept. Any future live signal needs consent and must default to "no
+  observation".
+- **Dark is opt-in:** dark material appears only when switched on, and recovery
+  after a groan, silence, confusion or skip always goes clean.
+- **Repair:** a weak response gets a gentler, clearer joke or a self-directed
+  line ("It's currently circling the airport"); skip changes family; stop ends
+  the session.
+- **No repeats:** no joke twice per session, no back-to-back template.
+- **Callbacks:** a payoff needs its seed and at least two jokes in between.
+- **Traceable:** every pick returns its reasons; the engine never claims a joke
+  is funny or predicts laughter.
+
+## Mapping to the dark dial
+
+The prototype's intensity 1 to 3 is separate from Part 3's D0 to D3. Proposed
+mapping: clean intensity 1 = D0, clean intensity 2 = D1, dark intensity 2 = D2,
+dark intensity 3 = D3. D3 items need owner approval sketch by sketch (Part 3),
+which covers two of the six afterlife drafts.
+
+## Review notes
+
+- Fixed in the private copy: two machine lines ended in ".." (GLITCH8 future
+  drafts); the WORD8 family label now reads Gwood With Words.
+- The draft import adapter has not been checked against the live Laugh8 data
+  format; it is additive and changes no existing IDs.
+- Estimated durations use a rough words-per-minute rule; real timing only
+  after recording.
+
 ## Open items for the owner
 
-1. Approve the LINGO8 name, or keep it as "Gwood With Words" inside Laugh8.
-2. Choose the first language to record after English.
-3. Approve the coined-word list as house vocabulary.
-4. Approve "Oh My Gwoodness!" lyrics before any Suno or voice work.
+1. Approve the eight mechanisms as Laugh8 techniques (alongside L1 to L3).
+2. Approve the intensity to D-level mapping.
+3. Review the 54 drafts (private catalog) before any recording.
+
+---
+
+# Part 10: cross-cultural layer and series map (pasted 26 Dec 2026)
+
+Status: proposed framework, P2 vault. Source: a ChatGPT reply ("CULTURE8"). The
+eight sketches stay in the private source. Same approval gate as every part.
+
+## The layer
+
+Cross-cultural comedy is recorded as a **layer across the existing mechanisms**
+(Part 9), not a new family, matching the paste's own advice. It extends the
+Part 4 transcreation rule: adapt the meaning and the pivot, never translate a
+joke word for word, and have a fluent speaker review every language.
+
+| Mechanism | Example idea |
+|---|---|
+| Cultural transposition | Same situation, another culture's setting |
+| Code-switching | Changing language or register mid-conversation |
+| False friends | Similar words, different meanings ("salsa": sauce or dance) |
+| Shared family experiences | The family group chat that explodes after "good morning" |
+| Cultural misunderstandings | Two people working from different assumptions |
+| Multilingual wordplay | One word doing different work across languages |
+| Generational crossover | Custom meets technology ("Is common sense on the App Store?") |
+| Reverse culture shock | Coming home and being the outsider |
+
+Tagging dimensions proposed per joke: location, language, era, format, delivery,
+audience (general, family or mature opt-in) and feedback (Part 9 reactions).
+
+## What else the franchise needs (as proposed)
+
+Physical, visual, musical, storytelling, social satire, intellectual,
+wholesome and participatory comedy. Proposed series: The City That Roasts You,
+Dead Serious, Oh My Gwoodness, The Past Called, Lost in Translation, Family
+Worldwide, AI Needs Therapy, Dance8 Out of Step. Recurring characters cross
+series in their approved designs (NO VISUAL DRIFT).
+
+## Facts checked (26 Dec 2026)
+
+- **6.2%** is the average estimated African ancestry among self-identified
+  Latinos in a US genetic study, not a share of people who identify as Black.
+- **Mexico, 2020 census:** 2.0% (about 2.5 million) self-identified as
+  Afro-Mexican or Afro-descendant.
+- **Mexico, Intercensal Survey 2025** (released 22 Sep 2026): 1.6% (2.1
+  million), per INEGI's results report.
+- **Friday (1995):** Craig's father was played by John Witherspoon.
+
+## Review flags
+
+- **Sketch 02 ("international five minutes")** rests on lateness as a trait of
+  ethnic groups ("ahorita", "oya"). That targets groups, against the Part 2
+  guardrail. Keep the words, which are accurate (*ahorita* can mean now or a
+  vague later; *oya* urges moving), but make the stalling everyone's, or one
+  named character's habit.
+- **Sketch 01 (gross-out bathroom)** echoes a famous film scene; keep the lines
+  original, label it opt-in like Mud Butt, and do not reuse the film's dialogue.
+- **Sketch 05 (coffee)** draws on the Ethiopian coffee ceremony; affectionate,
+  but needs an Ethiopian reviewer.
+- **Characters before culture:** each character needs their own history and
+  habits, never just an ethnicity (the paste says the same).
+- **Names:** "CULTURE8" adds another engine-style name; record it as the
+  cross-cultural layer unless the owner wants the name. Sketch 03 says "WORD8
+  emergency mode"; the strand is Gwood With Words. "Lost in Translation" is a
+  well-known film title; check before using it as a series name.
+- **Edo and Amharic** need native writers and speakers; voice support for Edo
+  is unverified (Part 4).
+- **Social satire on politics** stays even-handed: target systems and
+  contradictions, not parties or people.
+
+## Open items for the owner
+
+1. Approve the cross-cultural layer and its name.
+2. Approve the series list, or choose the first two.
+3. Rewrite sketch 02; approve the others for drafting with reviewers.
+
+## Decisions (owner, 26 Dec 2026)
+
+| Item | Decision |
+|---|---|
+| Layer and name | Approved: the cross-cultural layer is named **CULTURE8** |
+| First two series | Left to Claude: **The City That Roasts You** (Part 6 decisions and the Pip & Zest pilot are already approved) and **Oh My Gwoodness** (song and draft music video exist; Gwood With Words carries the multilingual hooks). The other six stay proposed |
+| Sketch 02 | Rewrite: the stalling becomes everyone's habit in the family group chat, each person in their own language, so no group is the target. *Ahorita* and *oya* stay, used accurately. The rewrite lives in the private source |
+| Other sketches | Approved for drafting with the reviewers named in the flags above |
+
+The naming flag above is closed by the owner's choice. "WORD8 emergency mode"
+in sketch 03 still reads Gwood With Words, and "Lost in Translation" still needs
+a title check before use.
