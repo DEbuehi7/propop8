@@ -32,7 +32,7 @@ Every `export const …VERSION… = "…"` in `lib/`.
 | `API_VERSION` | 2023-06-01 | `lib/b5r/screen/claude.ts` |
 | `SCREEN_VERSION` | aim-b5r-photo-screen-1 | `lib/b5r/screen/report.ts` |
 | `WEATHERING_VERSION` | aim-weathering-0.1.0 | `lib/b5r/weathering/serviceLife.ts` |
-| `CANON_VERSION` | 1.20.0 | `lib/canon/index.ts` |
+| `CANON_VERSION` | 1.21.0 | `lib/canon/index.ts` |
 | `ENGINE_VERSION` | 1.1.0 | `lib/engineVersion.ts` |
 | `PURE_RULES_VERSION` | 1.0.0 | `lib/pure/engine.ts` |
 | `RENT_ROLL_REVIEW_VERSION` | 1.0.0 | `lib/rentRoll/review.ts` |
@@ -156,10 +156,10 @@ Names only, never values (CLAUDE.md rule 2). Where each one is read:
 
 ## Canon
 
-Version 1.20.0: 28 studies, 245 entries.
+Version 1.21.0: 28 studies, 246 entries.
 
-- By status: CONCEPT 10 · LOCKED 164 · OPEN 11 · PROPOSED 15 · RESEARCH 19 · SPEC 26
-- By build state: built 58 · n/a 122 · not_built 34 · partial 25 · unchecked 6
+- By status: CONCEPT 10 · LOCKED 165 · OPEN 11 · PROPOSED 15 · RESEARCH 19 · SPEC 26
+- By build state: built 59 · n/a 122 · not_built 34 · partial 25 · unchecked 6
 
 Locked or specified, but not fully built (what is still missing):
 

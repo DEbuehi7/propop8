@@ -43,6 +43,7 @@ Status words:
 | [aim-b5r/WEATHERING.md](aim-b5r/WEATHERING.md) | Weathering layer: shearing layers, the ISO 15686 factor method, condition grades, when work falls due | Current (canon B5R-55, locked 1.11.0) |
 | [aim-b5r/DESIGN_CONTINUITY.md](aim-b5r/DESIGN_CONTINUITY.md) | Design continuity: every applicable canon rule answered, every change between versions logged | Current (canon GOV-31, locked 1.13.0) |
 | [aim-b5r/AIM_OCULAR.md](aim-b5r/AIM_OCULAR.md) | The AIM-OCULAR boards checked against canon: as drawn (KILL) and reframed (complete) | Current (concept, AIMV-101 and 102) |
+| [aim-b5r/ROBOTICS_CIVIC_BOARDS.md](aim-b5r/ROBOTICS_CIVIC_BOARDS.md) | Robotics and civic boards (Mover, Aero, OVO; Eon Lab; Sky-Slot; Roseline) checked against canon | Current (concept, AIMV-117 to 130) |
 | [aim-b5r/RESEARCH.md](aim-b5r/RESEARCH.md) | The research and development segment | Reference |
 | [aim-b5r/visual-archive/README.md](aim-b5r/visual-archive/README.md) | Concept image archive (never evidence) | Reference |
 | [../aim-b5r-engine/README.md](../aim-b5r-engine/README.md) | Python reference engine and weekly data job | Reference |

@@ -1,8 +1,8 @@
-# AIM canon register (v1.20.0)
+# AIM canon register (v1.21.0)
 
 Generated from `lib/canon/` by `npx tsx scripts/canon/report.ts`. Do not edit by hand; edit the register and regenerate.
 
-245 entries from 28 studies: CONFLICT 0 · OPEN 11 · LOCKED 164 · SPEC 26 · PROPOSED 15 · RESEARCH 19 · CONCEPT 10.
+246 entries from 28 studies: CONFLICT 0 · OPEN 11 · LOCKED 165 · SPEC 26 · PROPOSED 15 · RESEARCH 19 · CONCEPT 10.
 
 ## Coverage by study
 
@@ -25,7 +25,7 @@ Generated from `lib/canon/` by `npx tsx scripts/canon/report.ts`. Do not edit by
 | Sears Los Angeles Adaptive Reuse and Intelligent Building Systems (`sears-la`) | c7843add | 15 | GOV-26, GOV-30, B5R-01, B5R-02, B5R-33, B5R-34, B5R-37, STU-05 |
 | Plate8 Entertainment Suite, Claude Integration & Responsive UI (`plate8-suite`) | dad40a17 | 8 | GOV-14, GOV-17, ST8-02, PL8-01, PL8-02, PL8-03, PL8-04, PL8-05 |
 | California Multifamily Infrastructure, Adaptive Reuse and Phased Development (`ca-infrastructure`) | e1cd2318 | 10 | GOV-26, B5R-55, INF-01, INF-02, INF-03, INF-04, INF-05, INF-06, INF-07, INF-08, LET-07 |
-| Robotic Ecology, Triadic Genome & Systems Integration (`robotic-ecology`) | e1ed3f99 | 17 | P8O-05, TRI-03, TRI-14, ROB-01, ROB-02, ROB-03, ROB-04, ROB-08, ROB-09 |
+| Robotic Ecology, Triadic Genome & Systems Integration (`robotic-ecology`) | e1ed3f99 | 17 | P8O-05, TRI-03, TRI-14, ROB-01, ROB-02, ROB-03, ROB-10, ROB-04, ROB-08, ROB-09 |
 | Triadic Genome & Responsive Architecture: Dance8 + Skate-Dance Fusion (`triadic-dance8`) | f9af927e | 14 | TRI-01, TRI-02, TRI-04, TRI-08, TRI-09, TRI-11, TRI-12, D8-01, D8-03, D8-11, D8-12, D8-16, D8-17, D8-18, D8-19, D8-20, D8-22, D8-24, D8-25 |
 | Kirtled and Dance8 Spatial Music Integration (`kirtled`) | fece7f38 | 6 | D8-06, D8-07, D8-08, D8-09, D8-10, D8-16, D8-17, D8-18, D8-20, D8-21, D8-22, D8-23, D8-24, D8-25 |
 | AIM-B5R Façade Intelligence System Complete Study v1.0 (`facade-fis`) | 6837f7a2 | 13 | GOV-31, B5R-38, B5R-39, B5R-40, B5R-41, B5R-42, B5R-43, B5R-44, B5R-45, B5R-55 |
@@ -166,6 +166,7 @@ Generated from `lib/canon/` by `npx tsx scripts/canon/report.ts`. Do not edit by
 | ROB-01 | ROBOTICS | A robot-ready building ecosystem, not one machine: a shared digital core, specialized bodies, approved mission modules, a habitat profile and a safety case per phenotype. Shared formats do not make motors, batteries or structures interchangeable. | n/a |  | robotic-ecology p2; robotic-ecology p4; rosslyn-eon-lumen p5 |
 | ROB-02 | ROBOTICS | Agreed robot IDs: EDO-M0, EDO-MI, EDO-MO, EDO-X, EDO-DI, EDO-DX and EDO-I. Older names stay as aliases (EDO-M is EDO-MI). | built | lib/canon/vocab.ts#ROBOT_IDS; lib/canon/vocab.ts#ROBOT_ALIASES | five-market-vault p11; five-market-vault p13; robotic-ecology p3 |
 | ROB-03 | ROBOTICS | EDO-I (integrated building robot: rails, gantries, docks) joins the agreed IDs and EDO-M becomes an alias of EDO-MI. EDO-H, EDO-C, EDO-W and EDO-S stay research names. *Decided by the owner 2026-10-18.* | built | lib/canon/vocab.ts#ROBOT_RESEARCH_CLASSES | robotic-ecology p3; rosslyn-eon-lumen p4; five-market-vault p13 |
+| ROB-10 | ROBOTICS | EDO-MV (Mover), EDO-AE (Aero) and EDO-OV (OVO) join the agreed IDs as new phenotypes, not aliases. Each needs its own safety case (ROB-01) and stays under ROB-04, ROB-06 and ROB-08; Aero is exterior only. *Decided by the owner 2026-12-25 ("New id"). Names from the AIM-B5R robotics boards (AIMV-117 to 123).* | built | lib/canon/vocab.ts#ROBOT_IDS; docs/aim-b5r/ROBOTICS_CIVIC_BOARDS.md | robotic-ecology p3 |
 | ROB-04 | ROBOTICS | Robot safety: no cloud- or network-dependent stop; a local watchdog and independent stop; no unapproved door or elevator actuation; no resident testing or recording; no unsupervised lithium charging; signed, tested OTA with rollback; no fleet-wide learned safety behaviour without approval. | n/a |  | five-market-vault p12; five-market-vault p13; robotic-ecology p5; bloomwing p8 |
 | ROB-05 | ROBOTICS | Camera-first is preferred and LiDAR is optional, not prohibited. Extra sensors need an explicit safety justification; lifetime cost decides. | n/a |  | five-market-vault p11; rosslyn-eon-lumen p5 |
 | ROB-06 | ROBOTICS | Robot hardware stays bench-only until a property passes G0, and EDO-M0 bench work needs owner approval (H14). *K1 passed G0 on main (PR #19), so only the H14 approval remains.* | built | docs/aim-b5r/RESEARCH.md#rules; docs/aim-dataset/CONTRACT.md#not-decided-here-owner-only | five-market-vault p13 |

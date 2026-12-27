@@ -1,12 +1,12 @@
 {
  "registry": "AIM_CANON",
- "canon_version": "1.20.0",
- "count": 245,
+ "canon_version": "1.21.0",
+ "count": 246,
  "records": [
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-01",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -28,7 +28,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-02",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -52,7 +52,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-03",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -76,7 +76,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-04",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -101,7 +101,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-05",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -125,7 +125,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-06",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -147,7 +147,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-07",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -176,7 +176,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-08",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -203,7 +203,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-09",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -229,7 +229,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-10",
    "domain": "GOVERNANCE",
    "status": "SPEC",
@@ -257,7 +257,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-11",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -281,7 +281,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-12",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -303,7 +303,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-13",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -327,7 +327,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-14",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -353,7 +353,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-15",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -387,7 +387,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-16",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -419,7 +419,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-17",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -453,7 +453,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-18",
    "domain": "GOVERNANCE",
    "status": "SPEC",
@@ -478,7 +478,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-19",
    "domain": "GOVERNANCE",
    "status": "SPEC",
@@ -508,7 +508,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-20",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -536,7 +536,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-21",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -570,7 +570,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-22",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -596,7 +596,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-23",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -622,7 +622,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-24",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -652,7 +652,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-25",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -677,7 +677,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-26",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -711,7 +711,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-27",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -737,7 +737,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-28",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -763,7 +763,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-29",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -797,7 +797,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-30",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -831,7 +831,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-31",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -870,7 +870,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-32",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -903,7 +903,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-33",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -931,7 +931,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-34",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -957,7 +957,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-35",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -987,7 +987,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-36",
    "domain": "GOVERNANCE",
    "status": "SPEC",
@@ -1020,7 +1020,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-37",
    "domain": "GOVERNANCE",
    "status": "RESEARCH",
@@ -1053,7 +1053,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-38",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -1083,7 +1083,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-39",
    "domain": "GOVERNANCE",
    "status": "SPEC",
@@ -1114,7 +1114,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-40",
    "domain": "GOVERNANCE",
    "status": "LOCKED",
@@ -1144,7 +1144,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "GOV-41",
    "domain": "GOVERNANCE",
    "status": "OPEN",
@@ -1169,7 +1169,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "P8O-01",
    "domain": "PROPOPS8",
    "status": "LOCKED",
@@ -1195,7 +1195,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "P8O-02",
    "domain": "PROPOPS8",
    "status": "SPEC",
@@ -1218,7 +1218,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "P8O-03",
    "domain": "PROPOPS8",
    "status": "SPEC",
@@ -1245,7 +1245,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "P8O-04",
    "domain": "PROPOPS8",
    "status": "SPEC",
@@ -1268,7 +1268,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "P8O-05",
    "domain": "PROPOPS8",
    "status": "PROPOSED",
@@ -1289,7 +1289,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "P8O-06",
    "domain": "PROPOPS8",
    "status": "LOCKED",
@@ -1311,7 +1311,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "P8O-07",
    "domain": "PROPOPS8",
    "status": "CONCEPT",
@@ -1332,7 +1332,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "P8O-08",
    "domain": "PROPOPS8",
    "status": "OPEN",
@@ -1353,7 +1353,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "P8O-09",
    "domain": "PROPOPS8",
    "status": "OPEN",
@@ -1374,7 +1374,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-01",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -1411,7 +1411,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-02",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -1452,7 +1452,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-03",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -1480,7 +1480,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-04",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -1514,7 +1514,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-05",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -1540,7 +1540,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-06",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -1570,7 +1570,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-07",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -1604,7 +1604,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-08",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -1632,7 +1632,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-09",
    "domain": "AIM_B5R",
    "status": "RESEARCH",
@@ -1653,7 +1653,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-10",
    "domain": "AIM_B5R",
    "status": "RESEARCH",
@@ -1674,7 +1674,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-11",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -1696,7 +1696,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-12",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -1720,7 +1720,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-13",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -1748,7 +1748,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-14",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -1777,7 +1777,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-15",
    "domain": "AIM_B5R",
    "status": "RESEARCH",
@@ -1800,7 +1800,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-16",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -1824,7 +1824,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-17",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -1854,7 +1854,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-18",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -1882,7 +1882,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-19",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -1910,7 +1910,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-20",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -1934,7 +1934,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-21",
    "domain": "AIM_B5R",
    "status": "SPEC",
@@ -1959,7 +1959,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-22",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -1985,7 +1985,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-23",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2007,7 +2007,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-24",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2029,7 +2029,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-25",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2055,7 +2055,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-26",
    "domain": "AIM_B5R",
    "status": "SPEC",
@@ -2078,7 +2078,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-27",
    "domain": "AIM_B5R",
    "status": "RESEARCH",
@@ -2105,7 +2105,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-28",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2131,7 +2131,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-29",
    "domain": "AIM_B5R",
    "status": "CONCEPT",
@@ -2152,7 +2152,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-30",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2174,7 +2174,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-31",
    "domain": "AIM_B5R",
    "status": "OPEN",
@@ -2199,7 +2199,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-32",
    "domain": "AIM_B5R",
    "status": "PROPOSED",
@@ -2220,7 +2220,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-33",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2254,7 +2254,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-34",
    "domain": "AIM_B5R",
    "status": "CONCEPT",
@@ -2283,7 +2283,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-35",
    "domain": "AIM_B5R",
    "status": "CONCEPT",
@@ -2308,7 +2308,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-36",
    "domain": "AIM_B5R",
    "status": "CONCEPT",
@@ -2337,7 +2337,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-37",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2363,7 +2363,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-38",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2401,7 +2401,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-39",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2438,7 +2438,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-40",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2471,7 +2471,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-41",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2508,7 +2508,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-42",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2536,7 +2536,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-43",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2561,7 +2561,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-44",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2597,7 +2597,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-45",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2625,7 +2625,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-46",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2655,7 +2655,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-47",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2681,7 +2681,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-48",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2707,7 +2707,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-49",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2729,7 +2729,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-50",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2751,7 +2751,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-51",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2777,7 +2777,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-52",
    "domain": "AIM_B5R",
    "status": "CONCEPT",
@@ -2812,7 +2812,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-53",
    "domain": "AIM_B5R",
    "status": "RESEARCH",
@@ -2836,7 +2836,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-54",
    "domain": "AIM_B5R",
    "status": "RESEARCH",
@@ -2861,7 +2861,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-55",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2906,7 +2906,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-56",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2930,7 +2930,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-57",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -2963,7 +2963,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-58",
    "domain": "AIM_B5R",
    "status": "RESEARCH",
@@ -2994,7 +2994,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-59",
    "domain": "AIM_B5R",
    "status": "LOCKED",
@@ -3030,7 +3030,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-60",
    "domain": "AIM_B5R",
    "status": "RESEARCH",
@@ -3065,7 +3065,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "B5R-61",
    "domain": "AIM_B5R",
    "status": "OPEN",
@@ -3094,7 +3094,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "INF-01",
    "domain": "INFRA",
    "status": "LOCKED",
@@ -3122,7 +3122,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "INF-02",
    "domain": "INFRA",
    "status": "LOCKED",
@@ -3150,7 +3150,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "INF-03",
    "domain": "INFRA",
    "status": "LOCKED",
@@ -3182,7 +3182,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "INF-04",
    "domain": "INFRA",
    "status": "LOCKED",
@@ -3208,7 +3208,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "INF-05",
    "domain": "INFRA",
    "status": "LOCKED",
@@ -3230,7 +3230,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "INF-06",
    "domain": "INFRA",
    "status": "RESEARCH",
@@ -3251,7 +3251,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "INF-07",
    "domain": "INFRA",
    "status": "RESEARCH",
@@ -3272,7 +3272,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "INF-08",
    "domain": "INFRA",
    "status": "LOCKED",
@@ -3294,7 +3294,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "EDO-01",
    "domain": "EDO_PATTERN",
    "status": "LOCKED",
@@ -3328,7 +3328,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "EDO-02",
    "domain": "EDO_PATTERN",
    "status": "LOCKED",
@@ -3356,7 +3356,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "EDO-03",
    "domain": "EDO_PATTERN",
    "status": "LOCKED",
@@ -3380,7 +3380,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "EDO-04",
    "domain": "EDO_PATTERN",
    "status": "LOCKED",
@@ -3404,7 +3404,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "EDO-05",
    "domain": "EDO_PATTERN",
    "status": "LOCKED",
@@ -3436,7 +3436,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "EDO-06",
    "domain": "EDO_PATTERN",
    "status": "LOCKED",
@@ -3460,7 +3460,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "EDO-07",
    "domain": "EDO_PATTERN",
    "status": "LOCKED",
@@ -3488,7 +3488,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "EDO-08",
    "domain": "EDO_PATTERN",
    "status": "LOCKED",
@@ -3510,7 +3510,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "EDO-09",
    "domain": "EDO_PATTERN",
    "status": "LOCKED",
@@ -3538,7 +3538,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "EDO-10",
    "domain": "EDO_PATTERN",
    "status": "SPEC",
@@ -3563,7 +3563,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "EDO-11",
    "domain": "EDO_PATTERN",
    "status": "LOCKED",
@@ -3585,7 +3585,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "EDO-12",
    "domain": "EDO_PATTERN",
    "status": "SPEC",
@@ -3606,7 +3606,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "EDO-13",
    "domain": "EDO_PATTERN",
    "status": "LOCKED",
@@ -3628,7 +3628,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "EDO-14",
    "domain": "EDO_PATTERN",
    "status": "LOCKED",
@@ -3650,7 +3650,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "TRI-01",
    "domain": "TRIADIC",
    "status": "LOCKED",
@@ -3683,7 +3683,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "TRI-02",
    "domain": "TRIADIC",
    "status": "LOCKED",
@@ -3711,7 +3711,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "TRI-03",
    "domain": "TRIADIC",
    "status": "LOCKED",
@@ -3744,7 +3744,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "TRI-04",
    "domain": "TRIADIC",
    "status": "LOCKED",
@@ -3774,7 +3774,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "TRI-05",
    "domain": "TRIADIC",
    "status": "SPEC",
@@ -3803,7 +3803,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "TRI-06",
    "domain": "TRIADIC",
    "status": "LOCKED",
@@ -3827,7 +3827,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "TRI-07",
    "domain": "TRIADIC",
    "status": "LOCKED",
@@ -3851,7 +3851,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "TRI-08",
    "domain": "TRIADIC",
    "status": "RESEARCH",
@@ -3884,7 +3884,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "TRI-09",
    "domain": "TRIADIC",
    "status": "LOCKED",
@@ -3906,7 +3906,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "TRI-10",
    "domain": "TRIADIC",
    "status": "RESEARCH",
@@ -3927,7 +3927,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "TRI-11",
    "domain": "TRIADIC",
    "status": "RESEARCH",
@@ -3952,7 +3952,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "TRI-12",
    "domain": "TRIADIC",
    "status": "SPEC",
@@ -3973,7 +3973,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "TRI-13",
    "domain": "TRIADIC",
    "status": "LOCKED",
@@ -3999,7 +3999,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "TRI-14",
    "domain": "TRIADIC",
    "status": "LOCKED",
@@ -4036,7 +4036,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "ROB-01",
    "domain": "ROBOTICS",
    "status": "LOCKED",
@@ -4066,7 +4066,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "ROB-02",
    "domain": "ROBOTICS",
    "status": "LOCKED",
@@ -4099,7 +4099,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "ROB-03",
    "domain": "ROBOTICS",
    "status": "LOCKED",
@@ -4131,7 +4131,32 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
+   "id": "ROB-10",
+   "domain": "ROBOTICS",
+   "status": "LOCKED",
+   "impl": "built",
+   "statement": "EDO-MV (Mover), EDO-AE (Aero) and EDO-OV (OVO) join the agreed IDs as new phenotypes, not aliases. Each needs its own safety case (ROB-01) and stays under ROB-04, ROB-06 and ROB-08; Aero is exterior only.",
+   "sources": [
+    {
+     "study": "robotic-ecology",
+     "page": 3
+    }
+   ],
+   "where": [
+    "lib/canon/vocab.ts#ROBOT_IDS",
+    "docs/aim-b5r/ROBOTICS_CIVIC_BOARDS.md"
+   ],
+   "changes_require": [
+    "explicit_owner_approval",
+    "version_increment",
+    "regression_tests"
+   ]
+  },
+  {
+   "registry": "AIM_CANON",
+   "schema_version": "1.0",
+   "canon_version": "1.21.0",
    "id": "ROB-04",
    "domain": "ROBOTICS",
    "status": "LOCKED",
@@ -4165,7 +4190,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "ROB-05",
    "domain": "ROBOTICS",
    "status": "LOCKED",
@@ -4191,7 +4216,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "ROB-06",
    "domain": "ROBOTICS",
    "status": "LOCKED",
@@ -4216,7 +4241,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "ROB-07",
    "domain": "ROBOTICS",
    "status": "RESEARCH",
@@ -4237,7 +4262,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "ROB-08",
    "domain": "ROBOTICS",
    "status": "LOCKED",
@@ -4259,7 +4284,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "ROB-09",
    "domain": "ROBOTICS",
    "status": "SPEC",
@@ -4280,7 +4305,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "MOB-01",
    "domain": "MOBILITY",
    "status": "RESEARCH",
@@ -4305,7 +4330,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "MOB-02",
    "domain": "MOBILITY",
    "status": "LOCKED",
@@ -4331,7 +4356,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "MOB-03",
    "domain": "MOBILITY",
    "status": "LOCKED",
@@ -4353,7 +4378,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "MOB-04",
    "domain": "MOBILITY",
    "status": "LOCKED",
@@ -4375,7 +4400,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "MOB-05",
    "domain": "MOBILITY",
    "status": "LOCKED",
@@ -4405,7 +4430,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "MOB-06",
    "domain": "MOBILITY",
    "status": "RESEARCH",
@@ -4430,7 +4455,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "MOB-07",
    "domain": "MOBILITY",
    "status": "SPEC",
@@ -4459,7 +4484,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "MOB-08",
    "domain": "MOBILITY",
    "status": "LOCKED",
@@ -4481,7 +4506,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "LET-01",
    "domain": "LET",
    "status": "LOCKED",
@@ -4510,7 +4535,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "LET-02",
    "domain": "LET",
    "status": "LOCKED",
@@ -4538,7 +4563,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "LET-03",
    "domain": "LET",
    "status": "LOCKED",
@@ -4564,7 +4589,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "LET-04",
    "domain": "LET",
    "status": "LOCKED",
@@ -4594,7 +4619,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "LET-05",
    "domain": "LET",
    "status": "PROPOSED",
@@ -4615,7 +4640,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "LET-06",
    "domain": "LET",
    "status": "PROPOSED",
@@ -4636,7 +4661,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "LET-07",
    "domain": "LET",
    "status": "SPEC",
@@ -4665,7 +4690,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-01",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -4699,7 +4724,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-02",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -4727,7 +4752,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-03",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -4751,7 +4776,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-04",
    "domain": "DANCE8",
    "status": "PROPOSED",
@@ -4778,7 +4803,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-05",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -4802,7 +4827,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-06",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -4835,7 +4860,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-07",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -4864,7 +4889,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-08",
    "domain": "DANCE8",
    "status": "SPEC",
@@ -4891,7 +4916,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-09",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -4920,7 +4945,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-10",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -4942,7 +4967,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-11",
    "domain": "DANCE8",
    "status": "CONCEPT",
@@ -4975,7 +5000,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-12",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -4997,7 +5022,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-13",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -5019,7 +5044,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-14",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -5045,7 +5070,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-16",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -5082,7 +5107,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-17",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -5119,7 +5144,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-18",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -5156,7 +5181,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-19",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -5186,7 +5211,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-20",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -5231,7 +5256,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-21",
    "domain": "DANCE8",
    "status": "SPEC",
@@ -5268,7 +5293,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-22",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -5300,7 +5325,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-23",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -5322,7 +5347,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-24",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -5355,7 +5380,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-25",
    "domain": "DANCE8",
    "status": "SPEC",
@@ -5391,7 +5416,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-26",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -5425,7 +5450,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-27",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -5454,7 +5479,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-28",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -5480,7 +5505,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-29",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -5504,7 +5529,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-30",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -5532,7 +5557,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-31",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -5561,7 +5586,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-32",
    "domain": "DANCE8",
    "status": "LOCKED",
@@ -5585,7 +5610,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-33",
    "domain": "DANCE8",
    "status": "PROPOSED",
@@ -5620,7 +5645,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-34",
    "domain": "DANCE8",
    "status": "OPEN",
@@ -5651,7 +5676,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-35",
    "domain": "DANCE8",
    "status": "RESEARCH",
@@ -5694,7 +5719,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-36",
    "domain": "DANCE8",
    "status": "CONCEPT",
@@ -5717,7 +5742,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "D8-15",
    "domain": "DANCE8",
    "status": "PROPOSED",
@@ -5742,7 +5767,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "STU-01",
    "domain": "STUTTR",
    "status": "LOCKED",
@@ -5771,7 +5796,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "STU-02",
    "domain": "STUTTR",
    "status": "LOCKED",
@@ -5797,7 +5822,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "STU-03",
    "domain": "STUTTR",
    "status": "PROPOSED",
@@ -5818,7 +5843,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "STU-04",
    "domain": "STUTTR",
    "status": "OPEN",
@@ -5839,7 +5864,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "STU-05",
    "domain": "STUTTR",
    "status": "LOCKED",
@@ -5869,7 +5894,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "ST8-01",
    "domain": "STATE8",
    "status": "PROPOSED",
@@ -5892,7 +5917,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "ST8-02",
    "domain": "STATE8",
    "status": "SPEC",
@@ -5917,7 +5942,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "PL8-01",
    "domain": "PLATE8",
    "status": "SPEC",
@@ -5948,7 +5973,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "PL8-02",
    "domain": "PLATE8",
    "status": "SPEC",
@@ -5971,7 +5996,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "PL8-03",
    "domain": "PLATE8",
    "status": "SPEC",
@@ -5996,7 +6021,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "PL8-04",
    "domain": "PLATE8",
    "status": "LOCKED",
@@ -6018,7 +6043,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "PL8-05",
    "domain": "PLATE8",
    "status": "SPEC",
@@ -6043,7 +6068,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "PL8-06",
    "domain": "PLATE8",
    "status": "LOCKED",
@@ -6069,7 +6094,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "PL8-08",
    "domain": "PLATE8",
    "status": "LOCKED",
@@ -6094,7 +6119,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "PL8-07",
    "domain": "PLATE8",
    "status": "OPEN",
@@ -6115,7 +6140,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "PL8-09",
    "domain": "PLATE8",
    "status": "LOCKED",
@@ -6146,7 +6171,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "VIS-01",
    "domain": "VISUAL",
    "status": "LOCKED",
@@ -6172,7 +6197,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "VIS-02",
    "domain": "VISUAL",
    "status": "LOCKED",
@@ -6200,7 +6225,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "VIS-03",
    "domain": "VISUAL",
    "status": "OPEN",
@@ -6225,7 +6250,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "VIS-04",
    "domain": "VISUAL",
    "status": "LOCKED",
@@ -6249,7 +6274,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "VIS-05",
    "domain": "VISUAL",
    "status": "LOCKED",
@@ -6271,7 +6296,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "VIS-06",
    "domain": "VISUAL",
    "status": "LOCKED",
@@ -6295,7 +6320,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "VIS-07",
    "domain": "VISUAL",
    "status": "SPEC",
@@ -6316,7 +6341,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "VIS-08",
    "domain": "VISUAL",
    "status": "LOCKED",
@@ -6341,7 +6366,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "VIS-09",
    "domain": "VISUAL",
    "status": "OPEN",
@@ -6362,7 +6387,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "VIS-10",
    "domain": "VISUAL",
    "status": "PROPOSED",
@@ -6383,7 +6408,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "VIS-11",
    "domain": "VISUAL",
    "status": "LOCKED",
@@ -6409,7 +6434,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "PUR-01",
    "domain": "PURE",
    "status": "LOCKED",
@@ -6431,7 +6456,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "PUR-02",
    "domain": "PURE",
    "status": "OPEN",
@@ -6452,7 +6477,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "PUR-03",
    "domain": "PURE",
    "status": "PROPOSED",
@@ -6473,7 +6498,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "PUR-04",
    "domain": "PURE",
    "status": "PROPOSED",
@@ -6494,7 +6519,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "PUR-05",
    "domain": "PURE",
    "status": "PROPOSED",
@@ -6515,7 +6540,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "WAR-01",
    "domain": "WARDROBE",
    "status": "RESEARCH",
@@ -6540,7 +6565,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "WAR-02",
    "domain": "WARDROBE",
    "status": "PROPOSED",
@@ -6565,7 +6590,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "WAR-03",
    "domain": "WARDROBE",
    "status": "PROPOSED",
@@ -6586,7 +6611,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "WLD-01",
    "domain": "WORLD",
    "status": "CONCEPT",
@@ -6607,7 +6632,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "WLD-02",
    "domain": "WORLD",
    "status": "LOCKED",
@@ -6629,7 +6654,7 @@
   {
    "registry": "AIM_CANON",
    "schema_version": "1.0",
-   "canon_version": "1.20.0",
+   "canon_version": "1.21.0",
    "id": "WLD-03",
    "domain": "WORLD",
    "status": "CONCEPT",
