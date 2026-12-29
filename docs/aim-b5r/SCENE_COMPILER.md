@@ -105,7 +105,7 @@ prompt starts with these rules, and a render that breaks one is rejected:
 - G.A.T.E.S. keeps its one expansion (TRI-13); stages and scales use the canon labels above.
 - Orientation comes from a georeferenced base map, never from a photo or phone screenshot.
 
-## Maguire Gardens R0 charter (proposed, pending owner approval)
+## Maguire Gardens R0 charter (approved by the owner, 29 Dec 2026)
 
 | Field | Proposal |
 |---|---|
@@ -117,13 +117,12 @@ prompt starts with these rules, and a render that breaks one is rejected:
 | Kill | Unresolvable heritage, accessibility, structural, tree or maintenance conflict |
 | Advancement | R1 only after evidence-based site screening and owner approval |
 
-**Reference asset (proposed):** the corrected landscape-first rendering of
-29 Dec 2026 is the study's R0 reference, held in the private design canvas, not
+**Reference asset (approved by the owner, 29 Dec 2026):** the corrected
+landscape-first rendering of 29 Dec 2026 is the study's R0 reference, held in the private design canvas, not
 in this repo. It still needs a likeness and geometry review before any outside
 use.
 
 ## Open items for the owner
 
 1. Approve the Scene Compiler and deliverable modes as working prompts.
-2. Approve or change the Maguire Gardens charter (question, four-hour $0 cap, kill criteria).
-3. Approve the corrected rendering as the R0 reference asset.
+2. Advance Maguire Gardens to R1 only after evidence-based site screening (measured base plan, georeferenced orientation, root survey, utility locate, shade study).
