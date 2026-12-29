@@ -41,10 +41,11 @@ rules. They are tracked in their own folders, outside AIM-B5R decisions.
 |---|---|---|---|---|
 | Sky-Slot (vertical civic commons over a daylit street; AIMV-125, 128, 130) | DES, BLD | R0 Idea | Owner to set | 25 Dec 2026, owner ("join") |
 | Roseline (reversible linear grandstand, Colorado Boulevard; AIMV-126, 127, 129) | DES, BLD | R0 Idea | Owner to set | 25 Dec 2026, owner ("join") |
+| Maguire Gardens intelligent civic garden (LA Central Library courtyard; `SCENE_COMPILER.md`) | DES, BLD | R0 Idea | Owner to set | 29 Dec 2026, owner ("join") |
 
-Both are concept studies: presentation only, never evidence (DES lane rule), and
+All three are concept studies: presentation only, never evidence (DES lane rule), and
 each needs a written question, kill criteria and a cap before leaving R0. The
-canon checks are in `ROBOTICS_CIVIC_BOARDS.md`.
+canon checks are in `ROBOTICS_CIVIC_BOARDS.md` and `SCENE_COMPILER.md`.
 
 ## Stages
 

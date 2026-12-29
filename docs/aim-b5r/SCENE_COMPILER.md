@@ -1,6 +1,6 @@
 # AIM Scene Compiler v2.0 and deliverable protocol (proposed, 29 Dec 2026)
 
-Status: **proposal, not canon.** Recorded from the owner's ChatGPT handoff of
+Status: **proposal, not canon** (label mapping and the Maguire Gardens study decided by the owner, 29 Dec 2026). Recorded from the owner's ChatGPT handoff of
 29 Dec 2026: the Scene Compiler v2.0 master prompt ("Resilient Urban
 Intelligence Engine") and the deliverable protocol that replaces its sections 20
 and 24. It is a prompt for image and document work on real sites. Nothing here
@@ -49,10 +49,31 @@ answers the design question. Each approved output is the reference for the next
 | AERO "controlled deliveries" and logistics | EDO-AE is an exterior inspection drone, exterior only | Inspection and sensing only; no deliveries |
 | MOVER carries delivery containers | EDO-MV moves only unoccupied modules on authorized routes | Unoccupied modules and cargo bins only |
 | OCULAR sensing | GOV-27 sensors first; GOV-29 no sensing of people | Environment and assets only; no biometrics or tracking |
-| Maturity M0–M6, scale S0–S7 | Research levels R0–R6 exist; EDO-M0 is a robot ID; Dance8 uses S01–S05 | Prefix them (SM0–SM6, SS0–SS7) or map to R-levels; owner to decide |
+| Maturity M0–M6, scale S0–S7 | Research stages R0–R4 and the EDO scales S0–S4 already exist; EDO-M0 is a robot ID | **Mapped onto canon** (owner, 29 Dec 2026): tables below |
 | Historic buildings | B5R-37 historic review; B5R-39 historic façades never get screens | Preserve; reversible additions only |
 
-## First use: Maguire Gardens (concept)
+## Label mapping (decided 29 Dec 2026)
+
+The prompt's own labels are not used in AIM files. Maturity maps onto the
+research stages, and scale onto the canon EDO scales (vocab `EDO_SCALES`).
+
+| Prompt maturity | Canon stage |
+|---|---|
+| M0 Concept | R0 Idea |
+| M1 Supported, M2 Site-screened | R1 Sourced |
+| M3 Engineered | R2 Tested (plus licensed professional review) |
+| M4 Permitted, M5 Commissioned, M6 Measured | R3 Piloted |
+| (none) | R4 Adopted needs owner approval and a versioned change |
+
+| Prompt scale | Canon EDO scale |
+|---|---|
+| S0 Component | S1 Component |
+| S1 Unit | S2 Room |
+| S2 Building, S3 Site | S3 Building (facade, circulation, courtyard) |
+| S4 Campus or block, S5 District | S4 Urban (parcel, block, district) |
+| S6 City, S7 Region | Outside the EDO scales: write "city" or "region" in words |
+
+## First use: Maguire Gardens (R0 study)
 
 A D2 triptych of the LA Central Library's Maguire Gardens as an intelligent
 civic garden: free seating in EDO courtyard rings, the existing trees and water
@@ -62,9 +83,13 @@ the library, MOVER on a service lane, and AERO as a concept needing FAA
 authorization. It lives as a private design canvas, not in this repo. It is
 schematic, drawn without a survey, and every placement is PROPOSED or UNKNOWN
 until a measured base plan, root survey, utility locate and shade study exist.
+It joined the research segment at R0 (owner, 29 Dec 2026); see `RESEARCH.md`.
+
+Source photographs of the courtyard show identifiable members of the public.
+Renders made from them must replace real people with generic figures before
+any outside use (GOV-29 spirit: no reading or showing of people).
 
 ## Open items for the owner
 
 1. Approve the Scene Compiler and deliverable modes as working prompts.
-2. Choose the maturity and scale labels (conflict above).
-3. Decide whether Maguire Gardens joins the research segment at R0.
+2. Set a written question, kill criteria and cap for the Maguire Gardens study before it leaves R0.
