@@ -54,7 +54,9 @@ answers the design question. Each approved output is the reference for the next
 
 ## Label mapping (decided 29 Dec 2026)
 
-The prompt's own labels are not used in AIM files. Maturity maps onto the
+The prompt's own labels are not used as stages or scales in AIM files; its finer
+evidence states (M2, M4, M5 and so on) may be kept as metadata beside the canon
+stage. Maturity maps onto the
 research stages, and scale onto the canon EDO scales (vocab `EDO_SCALES`).
 
 | Prompt maturity | Canon stage |
@@ -63,7 +65,7 @@ research stages, and scale onto the canon EDO scales (vocab `EDO_SCALES`).
 | M1 Supported, M2 Site-screened | R1 Sourced |
 | M3 Engineered | R2 Tested (plus licensed professional review) |
 | M4 Permitted, M5 Commissioned, M6 Measured | R3 Piloted |
-| (none) | R4 Adopted needs owner approval and a versioned change |
+| (none) | R4 Adopted: not used for this study until the owner defines its purpose and advancement criteria |
 
 | Prompt scale | Canon EDO scale |
 |---|---|
@@ -89,7 +91,38 @@ Source photographs of the courtyard show identifiable members of the public.
 Renders made from them must replace real people with generic figures before
 any outside use (GOV-29 spirit: no reading or showing of people).
 
+## Canon preamble for every rendering prompt
+
+Generative suggestions never override repository canon. Every Scene Compiler
+prompt starts with these rules, and a render that breaks one is rejected:
+
+- Preserve historic façades, rooflines and significant elements (B5R-37, B5R-39); no planting or additions on historic façades.
+- Protect mature trees and their root zones; keep planter geometry unless a change is reversible and named.
+- Keep accessible and emergency circulation clear; robots never block it.
+- MOVER (EDO-MV) only on designated service routes, never in pedestrian space; AERO (EDO-AE) only for authorized exterior inspection, never over people.
+- No sensing or showing of identifiable people (GOV-27, GOV-29): synthetic, non-identifiable occupants in every render.
+- QR-type textures are conceptual unless generated, linked to an asset record and tested.
+- G.A.T.E.S. keeps its one expansion (TRI-13); stages and scales use the canon labels above.
+- Orientation comes from a georeferenced base map, never from a photo or phone screenshot.
+
+## Maguire Gardens R0 charter (approved by the owner, 29 Dec 2026)
+
+| Field | Proposal |
+|---|---|
+| Question | Can reversible, climate-responsive interventions improve public health, accessibility, democratic gathering space, environmental performance and resilience while preserving Maguire Gardens and the historic Central Library? |
+| Cap | Four hours, $0 spend; no procurement, construction or deployment authority |
+| Deliverable | D2: corrected primary rendering, sectional perspective, integrated diagram |
+| Study constraints | The canon preamble above, plus no skybridge in this study (any skybridge idea goes to Sky-Slot) |
+| Success | Clear design logic, historic character kept, accessible circulation, credible environmental benefit |
+| Kill | Unresolvable heritage, accessibility, structural, tree or maintenance conflict |
+| Advancement | R1 only after evidence-based site screening and owner approval |
+
+**Reference asset (approved by the owner, 29 Dec 2026):** the corrected
+landscape-first rendering of 29 Dec 2026 is the study's R0 reference, held in the private design canvas, not
+in this repo. It still needs a likeness and geometry review before any outside
+use.
+
 ## Open items for the owner
 
 1. Approve the Scene Compiler and deliverable modes as working prompts.
-2. Set a written question, kill criteria and cap for the Maguire Gardens study before it leaves R0.
+2. Advance Maguire Gardens to R1 only after evidence-based site screening (measured base plan, georeferenced orientation, root survey, utility locate, shade study).
