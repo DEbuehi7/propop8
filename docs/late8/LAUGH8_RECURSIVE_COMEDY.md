@@ -914,3 +914,21 @@ series in their approved designs (NO VISUAL DRIFT).
 The naming flag above is closed by the owner's choice. "WORD8 emergency mode"
 in sketch 03 still reads Gwood With Words, and "Lost in Translation" still needs
 a title check before use.
+
+---
+
+# Laugh8 canon v1.0.0 (owner approved, 31 Dec 2026)
+
+The owner designated seven scenes, the twenty-location atlas, D.A.S.H., the
+existing character identities and the NO VISUAL DRIFT rule as canonical. This
+replaces "proposed" for those items only. Scripts, series plans, voices and
+publishing keep the approval gates above.
+
+- Manifest: [`canon/laugh8/manifest.json`](../../canon/laugh8/manifest.json)
+  holds ids, names, image hashes, rules and open decisions. The images and the
+  detailed findings stay private.
+- Face rig: [`lib/laugh8/rig.ts`](../../lib/laugh8/rig.ts), pure geometry and
+  timing, locked by `tests/laugh8Rig.test.ts`. No page or route uses it yet.
+- Names: ARCHIE-8 and FLORA FLUX stay in force (decisions of 22 Dec 2026).
+- D.A.S.H. is a character. The KIRTLED word DASH (freeze) is unchanged and the
+  character carries no instrument meaning.

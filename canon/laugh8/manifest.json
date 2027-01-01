@@ -1,0 +1,409 @@
+{
+  "schema": "laugh8-canon",
+  "version": "1.0.0",
+  "approved": "2026-12-31",
+  "approvedBy": "owner",
+  "changeRule": "No canonical change without the owner's explicit approval and a new version.",
+  "provenance": "Rebuilt from the approval notice, the architectural atlas text and nine supplied images. The original manifest file was not supplied, so this copy has not been compared with it.",
+  "sheets": [
+    {
+      "id": "DASH-MODEL",
+      "title": "D.A.S.H. model sheet",
+      "sha256": "a0e6cdbadc77fdd556c48785814565aa3934fa13bb178b9c9bb3b2a5731f3045",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "DASH-RIG",
+      "title": "D.A.S.H. mouth and eye sheet",
+      "sha256": "ab1a6269279e7081b157816017d2771cde5a5ca7f8557312dfa9b109995d2403",
+      "width": 1290,
+      "height": 1467
+    }
+  ],
+  "characters": [
+    {
+      "id": "archie-8",
+      "name": "ARCHIE-8",
+      "master": null
+    },
+    {
+      "id": "vera-volt",
+      "name": "VERA VOLT",
+      "master": null
+    },
+    {
+      "id": "klik",
+      "name": "KLIK",
+      "master": null
+    },
+    {
+      "id": "auntie-k",
+      "name": "AUNTIE K",
+      "master": null
+    },
+    {
+      "id": "flora-flux",
+      "name": "FLORA FLUX",
+      "master": null
+    },
+    {
+      "id": "mr-form",
+      "name": "MR. FORM",
+      "master": null
+    },
+    {
+      "id": "pip",
+      "name": "PIP",
+      "master": null
+    },
+    {
+      "id": "zest",
+      "name": "ZEST",
+      "master": null
+    },
+    {
+      "id": "ovo",
+      "name": "OVO",
+      "master": null
+    },
+    {
+      "id": "aura8",
+      "name": "AURA8",
+      "master": null
+    },
+    {
+      "id": "aim-nunchaku-sentinel",
+      "name": "AIM NUNCHAKU SENTINEL",
+      "master": null
+    },
+    {
+      "id": "grandmaster-edo",
+      "name": "GRANDMASTER EDO, THE AXIS",
+      "master": null
+    },
+    {
+      "id": "kirtled",
+      "name": "KIRTLED",
+      "master": null
+    },
+    {
+      "id": "pure-ai",
+      "name": "PURE AI",
+      "master": null
+    },
+    {
+      "id": "update",
+      "name": "UPDATE",
+      "master": null
+    },
+    {
+      "id": "sontheran-trio",
+      "name": "SONTHERAN TRIO",
+      "master": null
+    },
+    {
+      "id": "curb",
+      "name": "CURB",
+      "master": null
+    },
+    {
+      "id": "dash",
+      "name": "D.A.S.H.",
+      "master": null
+    }
+  ],
+  "scenes": [
+    {
+      "id": "SC-01",
+      "title": "Terrace overlooking modular construction",
+      "sha256": "26994db43e07332879ee8a3fa65a2b63727bd552ddb1697fe5d329cbd5de5708",
+      "width": 1672,
+      "height": 941,
+      "characters": [
+        "archie-8",
+        "vera-volt"
+      ]
+    },
+    {
+      "id": "SC-02",
+      "title": "Listening lounge trio",
+      "sha256": "cf57a08494fb9f809c9417584dd44c5867db88eed567570b109b469f6c51b4da",
+      "width": 1672,
+      "height": 941,
+      "characters": [
+        "sontheran-trio"
+      ]
+    },
+    {
+      "id": "SC-03",
+      "title": "Smart bedroom couch",
+      "sha256": "edc89f97bcbf991e6e64984a567d70c9799d0dded4e0975b83797161f5ab2f52",
+      "width": 1672,
+      "height": 941,
+      "characters": [
+        "auntie-k",
+        "archie-8",
+        "klik"
+      ]
+    },
+    {
+      "id": "SC-04",
+      "title": "Desert courtyard deployable canopy",
+      "sha256": "841106914eba0acba5fd14539a405a8a74e69ba5f3d86819d365bcacfca917a8",
+      "width": 1672,
+      "height": 941,
+      "characters": [
+        "archie-8",
+        "mr-form",
+        "klik"
+      ]
+    },
+    {
+      "id": "SC-05",
+      "title": "Street food counter",
+      "sha256": "f9c03eef07fbb1f64f171648278c404947d459dbd43b71b1a6574a08b5577ba1",
+      "width": 1672,
+      "height": 941,
+      "characters": [
+        "curb",
+        "auntie-k",
+        "vera-volt"
+      ]
+    },
+    {
+      "id": "SC-06",
+      "title": "Sonthera concert",
+      "sha256": "0300a2fb6056cb39223b2c6d0844112c324798f44236ec8a1898ffdf1d0e8bef",
+      "width": 1672,
+      "height": 941,
+      "characters": [
+        "zest",
+        "pip"
+      ]
+    },
+    {
+      "id": "SC-07",
+      "title": "The Democratic Bench",
+      "sha256": "1124b4ed672629bcfcd4fe529a94ee7aa24a5a43a920ece09c2242be30eccf7a",
+      "width": 1672,
+      "height": 941,
+      "characters": [
+        "archie-8",
+        "vera-volt",
+        "auntie-k",
+        "mr-form",
+        "flora-flux",
+        "curb",
+        "pip",
+        "zest"
+      ]
+    }
+  ],
+  "locations": [
+    {
+      "id": "L8-01",
+      "name": "Ocean-view rooftop deck",
+      "family": "sanctuary",
+      "seasonOne": true,
+      "master": null
+    },
+    {
+      "id": "L8-02",
+      "name": "Sheltered entry patio",
+      "family": "sanctuary",
+      "seasonOne": false,
+      "master": null
+    },
+    {
+      "id": "L8-03",
+      "name": "Kitchen island",
+      "family": "sanctuary",
+      "seasonOne": true,
+      "master": null
+    },
+    {
+      "id": "L8-04",
+      "name": "King bedroom with conversation couch",
+      "family": "sanctuary",
+      "seasonOne": false,
+      "master": null
+    },
+    {
+      "id": "L8-05",
+      "name": "Apartment stairwell landing",
+      "family": "encounter",
+      "seasonOne": true,
+      "master": null
+    },
+    {
+      "id": "L8-06",
+      "name": "Elevator waiting alcove",
+      "family": "encounter",
+      "seasonOne": false,
+      "master": null
+    },
+    {
+      "id": "L8-07",
+      "name": "Neighborhood laundromat",
+      "family": "encounter",
+      "seasonOne": false,
+      "master": null
+    },
+    {
+      "id": "L8-08",
+      "name": "Covered apartment breezeway",
+      "family": "encounter",
+      "seasonOne": false,
+      "master": null
+    },
+    {
+      "id": "L8-09",
+      "name": "Sunken park plaza",
+      "family": "commons",
+      "seasonOne": true,
+      "master": null
+    },
+    {
+      "id": "L8-10",
+      "name": "Quiet library alcove",
+      "family": "commons",
+      "seasonOne": true,
+      "master": null
+    },
+    {
+      "id": "L8-11",
+      "name": "Shaded urban bus shelter",
+      "family": "commons",
+      "seasonOne": false,
+      "master": null
+    },
+    {
+      "id": "L8-12",
+      "name": "Pocket-park chess table",
+      "family": "commons",
+      "seasonOne": false,
+      "master": null
+    },
+    {
+      "id": "L8-13",
+      "name": "Intimate jazz listening lounge",
+      "family": "social lounge",
+      "seasonOne": true,
+      "master": null
+    },
+    {
+      "id": "L8-14",
+      "name": "Coffee shop window banquette",
+      "family": "social lounge",
+      "seasonOne": false,
+      "master": null
+    },
+    {
+      "id": "L8-15",
+      "name": "Neighborhood barbershop",
+      "family": "social lounge",
+      "seasonOne": false,
+      "master": null
+    },
+    {
+      "id": "L8-16",
+      "name": "Night-market food counter",
+      "family": "social lounge",
+      "seasonOne": false,
+      "master": null
+    },
+    {
+      "id": "L8-17",
+      "name": "Pacific Ocean bluff overlook",
+      "family": "retreat",
+      "seasonOne": false,
+      "master": null
+    },
+    {
+      "id": "L8-18",
+      "name": "Private courtyard tea garden",
+      "family": "retreat",
+      "seasonOne": false,
+      "master": null
+    },
+    {
+      "id": "L8-19",
+      "name": "Creative maker-studio workbench",
+      "family": "retreat",
+      "seasonOne": false,
+      "master": null
+    },
+    {
+      "id": "L8-20",
+      "name": "Twentynine Palms desert courtyard",
+      "family": "retreat",
+      "seasonOne": false,
+      "master": null
+    }
+  ],
+  "rules": [
+    "NO VISUAL DRIFT: identity, costume, material and palette do not change between shots.",
+    "Every location has a conversation node, an interruption vector, a sensory atmosphere, fixed furniture and a shot plan.",
+    "Scenes are illustrations, never evidence of a built project or a working product."
+  ],
+  "rig": {
+    "module": "lib/laugh8/rig.ts",
+    "version": "1.0.0",
+    "mouthTiles": 6,
+    "dashesAtRest": 3,
+    "visemes": {
+      "REST": "rest, m, b, p",
+      "AI": "a, i",
+      "EH": "e, h",
+      "O": "o",
+      "U": "u, oo",
+      "ST": "s, t"
+    },
+    "looks": [
+      "left",
+      "right",
+      "up"
+    ],
+    "blink": true
+  },
+  "openDecisions": [
+    {
+      "id": "OD-01",
+      "decision": "Name one master scene for him."
+    },
+    {
+      "id": "OD-02",
+      "decision": "Name one master."
+    },
+    {
+      "id": "OD-03",
+      "decision": "Confirm two or four."
+    },
+    {
+      "id": "OD-04",
+      "decision": "Name one master."
+    },
+    {
+      "id": "OD-05",
+      "decision": "Recolor one bird or confirm they are extras."
+    },
+    {
+      "id": "OD-06",
+      "decision": "The rig sheet is used for animation until decided."
+    },
+    {
+      "id": "OD-07",
+      "decision": "Approve or correct the derived letters."
+    },
+    {
+      "id": "OD-08",
+      "decision": "Confirm the name; the character gets no instrument meaning."
+    },
+    {
+      "id": "OD-09",
+      "decision": "Supply the boards."
+    }
+  ],
+  "assets": "Images, scripts and full findings are private and are not stored in this repository."
+}

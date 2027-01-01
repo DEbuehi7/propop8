@@ -34,6 +34,7 @@ Every `export const …VERSION… = "…"` in `lib/`.
 | `WEATHERING_VERSION` | aim-weathering-0.1.0 | `lib/b5r/weathering/serviceLife.ts` |
 | `CANON_VERSION` | 1.21.0 | `lib/canon/index.ts` |
 | `ENGINE_VERSION` | 1.1.0 | `lib/engineVersion.ts` |
+| `RIG_VERSION` | 1.0.0 | `lib/laugh8/rig.ts` |
 | `PURE_RULES_VERSION` | 1.0.0 | `lib/pure/engine.ts` |
 | `RENT_ROLL_REVIEW_VERSION` | 1.0.0 | `lib/rentRoll/review.ts` |
 
