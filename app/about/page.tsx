@@ -47,11 +47,11 @@ import { CALCULATOR, AUDIT, INGEST } from '@/lib/products';
 export const metadata: Metadata = {
   title: 'Who runs this — PropOps8',
   description:
-    'PropOps8 is run by a working property manager. Skid Row SRO turnarounds, permanent supportive housing, and fifteen years designing buildings before that.',
+    'PropOps8 is run by a former property manager. Skid Row SRO turnarounds, permanent supportive housing, and fifteen years designing buildings before that.',
   openGraph: {
     title: 'Who runs PropOps8',
     description:
-      'A working property manager, not a software company. Three of seventeen vacant units rentable, brought to fifteen.',
+      'Built by a former property manager. Three of seventeen vacant units rentable, brought to fifteen.',
     images: [{ url: '/og/audit.png', width: 1200, height: 630 }],
   },
 };
@@ -160,9 +160,9 @@ export default function AboutPage() {
                 margin: '16px 0 0',
               }}
             >
-              I manage a 114-unit permanent supportive housing property in downtown Los Angeles.
-              Before that, a 58-unit SRO in Skid Row. Before that, fifteen years designing
-              buildings.
+              I run PropOps8 full-time. Before this I managed a 114-unit permanent supportive housing
+              property in downtown Los Angeles, and a 58-unit SRO in Skid Row before that. I spent
+              the fifteen years before property work designing buildings.
             </p>
           </div>
         </div>
@@ -215,7 +215,7 @@ export default function AboutPage() {
 
         <p style={{ fontSize: 16, lineHeight: 1.7, color: hexA('#ffffff', 0.7), margin: '16px 0 0', maxWidth: '62ch' }}>
           Eight years in Southern California property operations, most of it in subsidised and
-          permanent supportive housing. Right now that means compliance inspections from four
+          permanent supportive housing. Most recently that meant compliance inspections from four
           separate agencies, abatement tracking, work orders through a maintenance team shared
           across buildings, and vacant-unit turns held to housing-authority standards.
         </p>
