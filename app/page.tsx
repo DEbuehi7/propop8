@@ -8,7 +8,7 @@
  *
  * 1. The ladder reads from lib/products.ts instead of a local array. It said
  *    "$39 — Maintenance Leak Workbook", a product that does not exist under
- *    that name; the real one is "$49 — Property Operations Automation Kit".
+ *    that name; the real one is "$59 — Property Operations Automation Kit".
  *    A price on the page that differs from the price at checkout is the kind
  *    of thing a careful buyer treats as a warning sign.
  *

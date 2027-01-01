@@ -161,8 +161,7 @@ After a check of the EDO Fusion "six cinematic worlds" sheets and four crew card
 
 P8O-08 recert price, P8O-09 L.E.T. page content, B5R-31
 revenue threshold, data sources and binding thresholds, STU-04 Stuttr storage
-and rights, PL8-07 Plate8 public or
-admin-only, PUR-02 Pure permissions, VIS-03 amber and green hex values, VIS-09
+and rights, PUR-02 Pure permissions, VIS-03 amber and green hex values, VIS-09
 vector logos (AIM's design is chosen; the files are not made).
 
 Also worth knowing: the contract and engine use `edo` / `edo_call` for the
@@ -198,3 +197,4 @@ condition for robotics hardware; EDO-M0 still waits on the H14 approval.
 - 1.19.0, 2026-12-11: the AI-drift study made canon by the owner as the 25th source (`docs/canon/AI_DRIFT.md`): GOV-32 to GOV-35 locked, GOV-36 (AIM-DIB v0.1, proposed name) as SPEC, GOV-37 as research. `DRIFT_TYPES`, `ANTI_DRIFT_PROTECTIONS`, `PROMOTION_STEPS` and `DIB_LAYERS` added to the vocabulary; `promotionDecision` and `checkGatesExpansion` added to the rules. ROB-04 and GOV-14 unchanged; the replay harness is not built.
 - 1.20.0, 2026-12-11: three studies made canon by the owner ("Canon approved"): Programmable Habitat, Structural Genome and Adaptive Furniture, and the Hanwa founding strategy (28 studies). Locked: GOV-38 (Hanwa and AIM stay separate), GOV-40 (Hanwa restraint), B5R-56 (rehabilitation spending order), B5R-57 (habitat safeguards), B5R-59 (structural and furniture doctrine). SPEC: GOV-39 (HIS-01 to HIS-08, unwritten). Research: B5R-58, B5R-60. Open: GOV-41 (Hanwa legal form), B5R-61 (naming conflicts). `HIS_DOCUMENTS`, `REHAB_PRIORITIES` and `SURFACE_PRIORITY` added to the vocabulary. Nothing built; no incorporation, spending or software authorized. The new locked rules are listed as non-design inputs in the continuity map until the owner decides how they apply to design scopes.
 - 1.21.0, 2026-12-25: ROB-10 locked by the owner ("New id"): EDO-MV (Mover), EDO-AE (Aero) and EDO-OV (OVO) added to `ROBOT_IDS` as new agreed IDs, each with its own safety case under ROB-01, ROB-04, ROB-06 and ROB-08. ROB-02 and ROB-03 unchanged; no hardware authorized.
+- 1.22.0, 2026-12-31: PL8-07 locked by the owner ("Open"): Plate8 has a public route, `/plate`; admin pages and APIs stay behind sign-in. No other rule changed.
