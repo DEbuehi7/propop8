@@ -459,19 +459,15 @@
     },
     {
       "id": "OD-10",
-      "decision": "UPDATE has no supplied master. Supply its card or retire the character."
+      "decision": "UPDATE has a master in the owner's library (an anxious smartphone showing a critical update). Supply the file so it can be registered."
     },
     {
       "id": "OD-12",
       "decision": "The original manifest calls SC-02 only a mask trio. Confirm who they are."
     },
     {
-      "id": "OD-13",
-      "decision": "AURA8 and KIRTLED cards were matched to names by the order of the owner's cast list, not by a label. Confirm both."
-    },
-    {
       "id": "OD-14",
-      "decision": "AURA8 is also the name of a separate adult product. Consider renaming the character before publishing."
+      "decision": "AURA8 is also the name of a separate adult product. The name stays unless the owner approves a change."
     }
   ],
   "assets": "Images, scripts and full findings are private and are not stored in this repository.",

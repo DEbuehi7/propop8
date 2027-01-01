@@ -942,8 +942,9 @@ Reconciled with the owner's original v1.0.0 manifest, seven character cards and
 five location boards.
 
 - OVO, AURA8, AIM NUNCHAKU SENTINEL, GRANDMASTER EDO, KIRTLED, PURE AI and FLORA
-  FLUX now have masters. UPDATE has none. AURA8 and KIRTLED were matched by the
-  order of the cast list and need the owner's confirmation.
+  FLUX now have masters. UPDATE's master exists in the owner's library but
+  is not registered yet. AURA8 is the TV-headed singer and KIRTLED the gold and
+  magenta performer, per the correction the owner sent on 31 Dec 2026.
 - All twenty locations have a master: the approved scene where one exists,
   otherwise the board.
 - Character cards are no longer "retired": they govern only what the scenes and
