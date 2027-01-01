@@ -205,7 +205,7 @@ export const LEGAL_DOCS: Record<LegalDoc['slug'], LegalDoc> = {
         ],
       },
       {
-        heading: 'The $49 and $99 digital kits',
+        heading: 'The $59 and $99 digital kits',
         body: [
           'The Property Operations Automation Kit and the Vendor Ledger & NOI Audit Kit are sold through Gumroad, not through this policy. Refunds for those follow Gumroad\u2019s own policy and process, since Gumroad is the seller of record for digital downloads.',
         ],

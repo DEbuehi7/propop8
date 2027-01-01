@@ -1,8 +1,8 @@
-# AIM canon register (v1.21.0)
+# AIM canon register (v1.22.0)
 
 Generated from `lib/canon/` by `npx tsx scripts/canon/report.ts`. Do not edit by hand; edit the register and regenerate.
 
-246 entries from 28 studies: CONFLICT 0 · OPEN 11 · LOCKED 165 · SPEC 26 · PROPOSED 15 · RESEARCH 19 · CONCEPT 10.
+246 entries from 28 studies: CONFLICT 0 · OPEN 10 · LOCKED 166 · SPEC 26 · PROPOSED 15 · RESEARCH 19 · CONCEPT 10.
 
 ## Coverage by study
 
@@ -48,7 +48,6 @@ Generated from `lib/canon/` by `npx tsx scripts/canon/report.ts`. Do not edit by
 | B5R-61 | AIM_B5R | Naming conflicts to settle before any use: the habitat surface families and modes against canon surface tiers 0 to 4 and room modes (B5R-27); the structural validation gates G0 to G8 against the existing G0 to G6 (docs/aim-dataset/CONTRACT.md); the structural engine codes S01 to S08 against the habitat surface-family codes S01 to S08. Proposed renames: SG-0 to SG-8, SE-01 to SE-08, SF-01 to SF-08. | n/a |  | programmable-habitat p4; structural-genome p11; structural-genome p12 |
 | D8-34 | DANCE8 | Pad interface of a physical Kirtled instrument: what one triangle triggers, its dimensions and positions, trigger force and travel, safe impact speed, electrical interface, simultaneous contacts, and whether the surface carries a person. No actuator is chosen before these are set. | n/a | docs/dance8/CYBERNETIC_PLAYER.md | kirtled-player p2; kirtled-player p16; kirtled-player p17 |
 | STU-04 | STUTTR | Where Stuttr assets are stored, and the track-by-track rights and provenance chain. | n/a |  | propops8-reliability p9 |
-| PL8-07 | PLATE8 | Whether Plate8 stays admin-only or gets a public route. | n/a |  | propops8-reliability p9 |
 | VIS-03 | VISUAL | Amber (maintenance) and green (verified/complete) have no canonical hex value yet. | n/a |  | propops8-reliability p6; system-architecture p9 |
 | VIS-09 | VISUAL | Authoritative vector logos and palettes for AIM, Eon, Lumen, Transect, PropOps8 and AIM-B5R; rendered logos are approximations until then. *AIM's design was chosen by the owner 2026-11-01 (VIS-11). Its vector master, and the other five marks, are still to make.* | n/a |  | let-homes-threads p12 |
 | PUR-02 | PURE | Which Pure actions are read-only, propose-only, or write with explicit approval. | n/a |  | system-architecture p10 |
@@ -212,6 +211,7 @@ Generated from `lib/canon/` by `npx tsx scripts/canon/report.ts`. Do not edit by
 | PL8-04 | PLATE8 | Motion is semantic: waveforms move because audio changed, highlights because the position changed, trajectories because the vehicle moved. No decorative motion. | n/a |  | plate8-suite p6 |
 | PL8-06 | PLATE8 | Plate's accent never uses a semantic state colour; magenta (#F96DF2) is retired for Plate. Any future Plate colour also avoids yellow and brown (Plate8 rule) and the other five instruments' accents. *Decided by the owner 2026-10-18. Late's cyan and Mate's green also sit on semantic colours, and State's pink is close to magenta; not changed by this decision.* | built | public/plate/index.html; docs/PLATE8_SPEC.md (section 8b); scripts/plate8/regress3.cjs | propops8-reliability p6 |
 | PL8-08 | PLATE8 | Plate's accent is platinum white #E8ECF5 (tint #FFFFFF, ink #141821, deep #8A93A6, pressed #22252E): the plate's own colour, with no state meaning. *Chosen by the owner 2026-10-18 from three options (platinum, vermilion, lime).* | built | public/plate/index.html; docs/PLATE8_SPEC.md (section 8b) | propops8-reliability p6 |
+| PL8-07 | PLATE8 | Plate8 has a public route, /plate. Admin pages and APIs stay behind the admin sign-in, and the public page carries no private data. *Decided by the owner 2026-12-31 ('Open').* | built | app/plate/page.tsx; public/plate/index.html | propops8-reliability p9 |
 | PL8-09 | PLATE8 | The Stuttr Spies audiobook plays on Late8. Its audio and manifest live in Cloudflare R2, never in git; only chapters marked approved with cleared rights are published (STU-02), and the read-along follows the narration's own timing, never a model's. *Decided by the owner 2026-11-02 on the lowest-cost recommendation in ST8-01's note. Listen and read-along are built; Mission Lens (spoiler-safe visuals) is not.* | built | lib/late8/audiobook.ts; lib/stuttr/audiobookCommands.ts; components/plate8/late8/AudiobookPlayer.tsx; app/api/late8/audiobook/route.ts | chronolayer p10; suno-stems p3 |
 | VIS-01 | VISUAL | Operational palette: navy #1B243D ground, slate #5C6478 neutral, cool gray #E9EBEF labels, cyan #3DDCE8 on-plan, magenta #E92AD6 exposure/loss, magenta light #C21FB0 risk on light grounds. Gold appears only as a material or named reference, never as a status. | built | lib/canon/vocab.ts#CANON_COLORS; docs/aim-b5r/visual-archive/README.md; components/admin/LetNode.module.css | chronolayer p7 |
 | VIS-02 | VISUAL | Semantic state colours stay distinct from identity colours. Colour never stands alone: every status needs a readable label, a stable icon, accessible contrast, a reduced-motion option and a persistent event record. | partial | lib/canon/vocab.ts#SEMANTIC_STATES | propops8-reliability p6; system-architecture p9 |

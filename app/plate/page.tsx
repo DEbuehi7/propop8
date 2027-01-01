@@ -2,8 +2,7 @@ import type { Metadata, Viewport } from 'next';
 
 export const metadata: Metadata = {
   title: 'Plate8',
-  description: 'PropOps8 internal entertainment rig.',
-  robots: { index: false, follow: false },
+  description: 'Six interactive instruments: sound, chess, racing, words, video and news.',
   // Added to the iPhone home screen, /plate launches with no Safari chrome.
   appleWebApp: {
     capable: true,

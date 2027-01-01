@@ -68,7 +68,7 @@ export const PROPOPS8_LADDER: Product[] = [
   {
     slug: 'PropOps8',
     name: 'Property Operations Automation Kit',
-    price: '$49',
+    price: '$59',
     body: 'The self-audit framework: what to export, what to measure, and the thresholds that separate a bad month from a bad process.',
     cta: 'Get the kit',
     href: gumroad('PropOps8'),
