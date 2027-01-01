@@ -1,10 +1,10 @@
 {
   "schema": "laugh8-canon",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "approved": "2026-12-31",
   "approvedBy": "owner",
   "changeRule": "No canonical change without the owner's explicit approval and a new version.",
-  "provenance": "Rebuilt from the approval notice, the architectural atlas text and nine supplied images. The original manifest file was not supplied, so this copy has not been compared with it.",
+  "provenance": "Reconciled on 31 December 2026 with the owner's original v1.0.0 manifest (sourceManifest), seven character cards and five location boards he supplied.",
   "sheets": [
     {
       "id": "DASH-MODEL",
@@ -45,7 +45,7 @@
     {
       "id": "flora-flux",
       "name": "FLORA FLUX",
-      "master": "SC-07"
+      "master": "CARD-FLORA"
     },
     {
       "id": "mr-form",
@@ -65,32 +65,32 @@
     {
       "id": "ovo",
       "name": "OVO",
-      "master": null
+      "master": "CARD-OVO"
     },
     {
       "id": "aura8",
       "name": "AURA8",
-      "master": null
+      "master": "CARD-AURA8"
     },
     {
       "id": "aim-nunchaku-sentinel",
       "name": "AIM NUNCHAKU SENTINEL",
-      "master": null
+      "master": "CARD-SENTINEL"
     },
     {
       "id": "grandmaster-edo",
       "name": "GRANDMASTER EDO, THE AXIS",
-      "master": null
+      "master": "CARD-EDO"
     },
     {
       "id": "kirtled",
       "name": "KIRTLED",
-      "master": null
+      "master": "CARD-KIRTLED"
     },
     {
       "id": "pure-ai",
       "name": "PURE AI",
-      "master": null
+      "master": "CARD-PURE-AI"
     },
     {
       "id": "update",
@@ -110,7 +110,10 @@
     {
       "id": "dash",
       "name": "D.A.S.H.",
-      "master": "DASH-MODEL"
+      "master": "DASH-MODEL",
+      "key": "LAUGH8-DASH",
+      "expansion": "Digitally Agitated Smart Hardware",
+      "namespace": "Laugh8 only; distinct from KIRTLED DASH/FREEZE movement"
     }
   ],
   "scenes": [
@@ -123,7 +126,9 @@
       "characters": [
         "archie-8",
         "vera-volt"
-      ]
+      ],
+      "key": "L8-SYNAPTIC-ROOF",
+      "lock": "Golden-hour urban rooftop terrace, timber pergola, paired lounge chairs, round table, secure railing, recognizable modular buildings and cranes in background; architect and woman with coffee. Separate from ocean-view rooftop concept."
     },
     {
       "id": "SC-02",
@@ -131,7 +136,10 @@
       "sha256": "cf57a08494fb9f809c9417584dd44c5867db88eed567570b109b469f6c51b4da",
       "width": 1672,
       "height": 941,
-      "characters": []
+      "characters": [],
+      "key": "L8-TRIO-LOUNGE",
+      "lock": "Teal left, magenta center, gold right; exact masks, hollow dark eye openings, fringed textiles, triangle and bell; carved acoustic timber slats, seats, coffee table, records and warm lighting.",
+      "atlas": "L8-13"
     },
     {
       "id": "SC-03",
@@ -143,7 +151,10 @@
         "auntie-k",
         "archie-8",
         "klik"
-      ]
+      ],
+      "key": "L8-KING-SUITE",
+      "lock": "King bed behind lounge sofa, patterned headboard, dark wardrobe left, windows and city view right, warm lighting and restrained glitch display; architect, older woman and yellow one-eyed repair bot.",
+      "atlas": "L8-04"
     },
     {
       "id": "SC-04",
@@ -155,7 +166,10 @@
         "archie-8",
         "mr-form",
         "klik"
-      ]
+      ],
+      "key": "L8-DESERT-COURT",
+      "lock": "Foldable triangulated timber shade system, warm courtyard, low seating, desert planting and sunset mountains; architect, inspector, yellow repair robot.",
+      "atlas": "L8-20"
     },
     {
       "id": "SC-05",
@@ -167,7 +181,10 @@
         "curb",
         "auntie-k",
         "vera-volt"
-      ]
+      ],
+      "key": "L8-FOOD-COUNTER",
+      "lock": "Tree-lined dusk street, timber counter, stools, table, warm lanterns, tile; original yellow-black wheeled delivery bot, older woman with fan, purple-suited woman with coffee.",
+      "atlas": "L8-16"
     },
     {
       "id": "SC-06",
@@ -179,7 +196,9 @@
         "zest",
         "pip",
         "sontheran-trio"
-      ]
+      ],
+      "key": "L8-JAZZ-PAVILION",
+      "lock": "Woven timber canopy, circular tiered stage, curved seating, yellow bird at mic, white bird at clear piano, skeletal ensemble and three colored audience characters."
     },
     {
       "id": "SC-07",
@@ -196,7 +215,10 @@
         "curb",
         "pip",
         "zest"
-      ]
+      ],
+      "key": "L8-PARK-BENCH",
+      "lock": "Carved benches, stepped plaza, shade tree, solar timber pavilion, earth walls and tiled portal; architect, purple-suited woman, teal-headwrapped older woman and inspector.",
+      "atlas": "L8-09"
     }
   ],
   "locations": [
@@ -205,140 +227,140 @@
       "name": "Ocean-view rooftop deck",
       "family": "sanctuary",
       "seasonOne": true,
-      "master": null
+      "master": "BOARD-1"
     },
     {
       "id": "L8-02",
       "name": "Sheltered entry patio",
       "family": "sanctuary",
       "seasonOne": false,
-      "master": null
+      "master": "BOARD-1"
     },
     {
       "id": "L8-03",
       "name": "Kitchen island",
       "family": "sanctuary",
       "seasonOne": true,
-      "master": null
+      "master": "BOARD-1"
     },
     {
       "id": "L8-04",
-      "name": "King bedroom with conversation couch",
+      "name": "King bedroom conversation couch",
       "family": "sanctuary",
       "seasonOne": false,
-      "master": null
+      "master": "SC-03"
     },
     {
       "id": "L8-05",
-      "name": "Apartment stairwell landing",
+      "name": "Apartment staircase landing",
       "family": "encounter",
       "seasonOne": true,
-      "master": null
+      "master": "BOARD-2"
     },
     {
       "id": "L8-06",
       "name": "Elevator waiting alcove",
       "family": "encounter",
       "seasonOne": false,
-      "master": null
+      "master": "BOARD-2"
     },
     {
       "id": "L8-07",
       "name": "Neighborhood laundromat",
       "family": "encounter",
       "seasonOne": false,
-      "master": null
+      "master": "BOARD-2"
     },
     {
       "id": "L8-08",
       "name": "Covered apartment breezeway",
       "family": "encounter",
       "seasonOne": false,
-      "master": null
+      "master": "BOARD-2"
     },
     {
       "id": "L8-09",
       "name": "Sunken park plaza",
       "family": "commons",
       "seasonOne": true,
-      "master": null
+      "master": "SC-07"
     },
     {
       "id": "L8-10",
       "name": "Quiet library alcove",
       "family": "commons",
       "seasonOne": true,
-      "master": null
+      "master": "BOARD-3"
     },
     {
       "id": "L8-11",
       "name": "Shaded urban bus shelter",
       "family": "commons",
       "seasonOne": false,
-      "master": null
+      "master": "BOARD-3"
     },
     {
       "id": "L8-12",
       "name": "Pocket-park chess table",
       "family": "commons",
       "seasonOne": false,
-      "master": null
+      "master": "BOARD-3"
     },
     {
       "id": "L8-13",
       "name": "Intimate jazz listening lounge",
       "family": "social lounge",
       "seasonOne": true,
-      "master": null
+      "master": "SC-02"
     },
     {
       "id": "L8-14",
       "name": "Coffee shop window banquette",
       "family": "social lounge",
       "seasonOne": false,
-      "master": null
+      "master": "BOARD-4"
     },
     {
       "id": "L8-15",
       "name": "Neighborhood barbershop",
       "family": "social lounge",
       "seasonOne": false,
-      "master": null
+      "master": "BOARD-4"
     },
     {
       "id": "L8-16",
       "name": "Night-market food counter",
       "family": "social lounge",
       "seasonOne": false,
-      "master": null
+      "master": "SC-05"
     },
     {
       "id": "L8-17",
       "name": "Pacific Ocean bluff overlook",
       "family": "retreat",
       "seasonOne": false,
-      "master": null
+      "master": "BOARD-5"
     },
     {
       "id": "L8-18",
       "name": "Private courtyard tea garden",
       "family": "retreat",
       "seasonOne": false,
-      "master": null
+      "master": "BOARD-5"
     },
     {
       "id": "L8-19",
       "name": "Creative maker-studio workbench",
       "family": "retreat",
       "seasonOne": false,
-      "master": null
+      "master": "BOARD-5"
     },
     {
       "id": "L8-20",
       "name": "Twentynine Palms desert courtyard",
       "family": "retreat",
       "seasonOne": false,
-      "master": null
+      "master": "SC-04"
     }
   ],
   "rules": [
@@ -364,9 +386,33 @@
       "right",
       "up"
     ],
-    "blink": true
+    "blink": true,
+    "sourceStates": {
+      "REST": "REST",
+      "MBP": "REST",
+      "AI": "AI",
+      "EH": "EH",
+      "O": "O",
+      "UW": "U",
+      "ST": "ST",
+      "FV": null,
+      "L": null,
+      "WQ": null
+    },
+    "prohibited": [
+      "human lips",
+      "human tongue",
+      "human teeth",
+      "round eyes",
+      "round pupils",
+      "extra status squares",
+      "extra mouth tiles",
+      "additional head or torso",
+      "costume redesign"
+    ],
+    "speechRule": "Real speech uses recorded dialogue with timestamped cues. Generative video never redraws the face."
   },
-  "masterRule": "The seven scenes and the D.A.S.H. model sheet are the master set; earlier character cards are retired. Where two scenes disagree, the named master scene wins.",
+  "masterRule": "The seven scenes and the D.A.S.H. model sheet come first. A character card governs only characters or features those do not show. Where two scenes disagree, the named master wins.",
   "continuityExceptions": [
     {
       "scene": "SC-03",
@@ -399,33 +445,208 @@
       "version": "1.1.0",
       "date": "2026-12-31",
       "change": "Owner set the new design set as master and kept the names ARCHIE-8 and FLORA FLUX."
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-12-31",
+      "change": "Reconciled with the owner's original manifest; seven character cards and five location boards registered."
     }
   ],
   "openDecisions": [
     {
       "id": "OD-07",
-      "decision": "Approve or correct the derived letters."
-    },
-    {
-      "id": "OD-08",
-      "decision": "Confirm the name; the character gets no instrument meaning."
-    },
-    {
-      "id": "OD-09",
-      "decision": "Supply the boards."
+      "decision": "The original manifest lists mouth states FV, L and WQ, but the approved sheet draws no shape for them. Supply or approve three shapes; until then those letters use the nearest approved shape."
     },
     {
       "id": "OD-10",
-      "decision": "Supply a master image for each, or keep them unused."
-    },
-    {
-      "id": "OD-11",
-      "decision": "Supply a full-size design before close shots."
+      "decision": "UPDATE has no supplied master. Supply its card or retire the character."
     },
     {
       "id": "OD-12",
-      "decision": "Confirm the masked trio is the KIRTLED trio as guests."
+      "decision": "The original manifest calls SC-02 only a mask trio. Confirm who they are."
+    },
+    {
+      "id": "OD-13",
+      "decision": "AURA8 and KIRTLED cards were matched to names by the order of the owner's cast list, not by a label. Confirm both."
+    },
+    {
+      "id": "OD-14",
+      "decision": "AURA8 is also the name of a separate adult product. Consider renaming the character before publishing."
     }
   ],
-  "assets": "Images, scripts and full findings are private and are not stored in this repository."
+  "assets": "Images, scripts and full findings are private and are not stored in this repository.",
+  "sourceManifest": {
+    "version": "1.0.0",
+    "sha256": "9e37b3235314d1db53f387ac76e9c19727ddb3c1cc21369768894c479c09ea03"
+  },
+  "cards": [
+    {
+      "id": "CARD-OVO",
+      "title": "OVO character card",
+      "sha256": "16d5e1e2efe1474fac4cc735c5db33e8f99061a52bde7ceb24396094f07fcedb",
+      "width": 1024,
+      "height": 1536,
+      "characters": [
+        "ovo"
+      ]
+    },
+    {
+      "id": "CARD-AURA8",
+      "title": "AURA8 character card",
+      "sha256": "89b216b81f1b1954ad554b285a71ebaf40141e85905b0314fee079c56a46af70",
+      "width": 1024,
+      "height": 1536,
+      "characters": [
+        "aura8"
+      ]
+    },
+    {
+      "id": "CARD-SENTINEL",
+      "title": "AIM NUNCHAKU SENTINEL character card",
+      "sha256": "784f251c58d67f8999ae211140f05bbcfd909e9ed341dda71a8c6a6996af8524",
+      "width": 1024,
+      "height": 1536,
+      "characters": [
+        "aim-nunchaku-sentinel"
+      ]
+    },
+    {
+      "id": "CARD-EDO",
+      "title": "GRANDMASTER EDO, THE AXIS character card",
+      "sha256": "9affc266384247784dbd5ffeb81d01028edd831f1ced175a61546e5de90ca565",
+      "width": 1024,
+      "height": 1536,
+      "characters": [
+        "grandmaster-edo"
+      ]
+    },
+    {
+      "id": "CARD-KIRTLED",
+      "title": "KIRTLED character card",
+      "sha256": "ff492aae21a092337212fa8dfaa5937a5522dd122cc766ee73633a19850eb187",
+      "width": 1024,
+      "height": 1536,
+      "characters": [
+        "kirtled"
+      ]
+    },
+    {
+      "id": "CARD-PURE-AI",
+      "title": "PURE AI character card",
+      "sha256": "41db80675311b7901ff3e533a85cd7f71c7022d004adb308ed357b7992785a5d",
+      "width": 1024,
+      "height": 1536,
+      "characters": [
+        "pure-ai"
+      ]
+    },
+    {
+      "id": "CARD-FLORA",
+      "title": "FLORA FLUX character card",
+      "sha256": "94509daab4475a12b8a57a14bfd2be0ba9b4f8dd1ed02182308d98f6b0f92ea2",
+      "width": 1024,
+      "height": 1536,
+      "characters": [
+        "flora-flux"
+      ]
+    }
+  ],
+  "boards": [
+    {
+      "id": "BOARD-1",
+      "sha256": "21384b1c4788c2415562d5ea10baf66b01632a01b86f6f3d99b3391026e44aaa",
+      "width": 1672,
+      "height": 941,
+      "readingOrder": [
+        "L8-01",
+        "L8-02",
+        "L8-03",
+        "L8-04"
+      ]
+    },
+    {
+      "id": "BOARD-2",
+      "sha256": "27715b02776c04505169a6bef3a209e15867829130cfb08b14da7c7fd629298b",
+      "width": 1672,
+      "height": 941,
+      "readingOrder": [
+        "L8-05",
+        "L8-06",
+        "L8-07",
+        "L8-08"
+      ]
+    },
+    {
+      "id": "BOARD-3",
+      "sha256": "920427adeb1888d82aa92d12f51a0d903369b358ecf4fc5c3110ceae081eb24c",
+      "width": 1672,
+      "height": 941,
+      "readingOrder": [
+        "L8-09",
+        "L8-10",
+        "L8-11",
+        "L8-12"
+      ]
+    },
+    {
+      "id": "BOARD-4",
+      "sha256": "a0d1400279afe2cf3fb6e93252fe5554320d0a46d383d436d7ba5c7c05914046",
+      "width": 1672,
+      "height": 941,
+      "readingOrder": [
+        "L8-13",
+        "L8-14",
+        "L8-15",
+        "L8-16"
+      ]
+    },
+    {
+      "id": "BOARD-5",
+      "sha256": "082663f4c009c51319fc5e24f4ee00171192113e04a82a079d09291f7da81cb5",
+      "width": 1672,
+      "height": 941,
+      "readingOrder": [
+        "L8-17",
+        "L8-18",
+        "L8-19",
+        "L8-20"
+      ]
+    }
+  ],
+  "locationRule": "Where a location has an approved scene, the scene is the master and the board is reference only. The rooftop scene SC-01 is separate from the ocean-view deck L8-01.",
+  "characterLock": [
+    "faces",
+    "hair",
+    "skin tones",
+    "body proportions",
+    "signature wardrobe",
+    "accessories",
+    "masks",
+    "instrument geometry",
+    "palette"
+  ],
+  "architectureLock": [
+    "geometry",
+    "floor levels",
+    "seating",
+    "furniture",
+    "materials",
+    "landscape",
+    "window and door placement",
+    "lighting fixtures"
+  ],
+  "allowedChanges": [
+    "camera position without geometry drift",
+    "time-of-day variation respecting the same site",
+    "dialogue",
+    "character poses and gestures",
+    "facial expression subject to character constraints",
+    "approved props and scene-specific effects"
+  ],
+  "formats": [
+    "16:9 cinematic master",
+    "9:16 shot reframing",
+    "consistent reverse-angle coverage",
+    "comic panels"
+  ]
 }

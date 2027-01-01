@@ -62,20 +62,28 @@ test("eyes are square, pupils stay inside, a blink hides them", () => {
 
 test("manifest: ids are unique, hashes are real, open conflicts are listed", () => {
   const m = JSON.parse(readFileSync("canon/laugh8/manifest.json", "utf8"));
-  assert.equal(m.version, "1.1.0");
+  assert.equal(m.version, "1.2.0");
   assert.equal(m.characters.length, 18);
   assert.equal(m.locations.length, 20);
   assert.equal(m.scenes.length, 7);
   for (const list of [m.characters, m.locations, m.scenes]) assert.equal(new Set(list.map((x: { id: string }) => x.id)).size, list.length);
-  for (const s of [...m.scenes, ...m.sheets]) assert.match(s.sha256, /^[0-9a-f]{64}$/);
+  for (const s of [...m.scenes, ...m.sheets, ...m.cards, ...m.boards, m.sourceManifest]) assert.match(s.sha256, /^[0-9a-f]{64}$/);
   const ids = new Set(m.characters.map((c: { id: string }) => c.id));
   for (const s of m.scenes) for (const c of s.characters) assert.ok(ids.has(c), c);
-  const sources = new Set([...m.scenes, ...m.sheets].map((x: { id: string }) => x.id));
+  const sources = new Set([...m.scenes, ...m.sheets, ...m.cards].map((x: { id: string }) => x.id));
   for (const c of m.characters) {
     assert.ok(c.master === null || sources.has(c.master), c.id);
-    const scene = m.scenes.find((s: { id: string }) => s.id === c.master);
+    const scene = [...m.scenes, ...m.cards].find((s: { id: string }) => s.id === c.master);
     if (scene) assert.ok(scene.characters.includes(c.id), `${c.id} is not in its own master scene`);
   }
   for (const x of m.continuityExceptions) assert.notEqual(m.characters.find((c: { id: string }) => c.id === x.character).master, x.scene);
+  assert.deepEqual(m.characters.filter((c: { master: string | null }) => c.master === null).map((c: { id: string }) => c.id), ["update"]);
+  assert.deepEqual(m.boards.flatMap((b: { readingOrder: string[] }) => b.readingOrder), m.locations.map((l: { id: string }) => l.id));
+  for (const l of m.locations) {
+    const scene = m.scenes.find((s: { atlas?: string }) => s.atlas === l.id);
+    const board = m.boards.find((b: { readingOrder: string[] }) => b.readingOrder.includes(l.id));
+    assert.equal(l.master, scene ? scene.id : board.id, l.id);
+  }
+  for (const [state, shape] of Object.entries(m.rig.sourceStates)) assert.ok(shape === null || (shape as string) in VISEMES, state);
   assert.ok(m.openDecisions.length > 0);
 });
