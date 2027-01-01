@@ -87,9 +87,9 @@ export default function FounderStrip() {
             }}
           >
             The rest were boarded up &mdash; not mid-turn, sealed. Twelve units of contract rent
-            behind plywood, while the vacancy report called it a leasing problem. I now manage a
-            114-unit permanent supportive housing property downtown, and I built this out of the
-            problems that kept recurring in both.
+            behind plywood, while the vacancy report called it a leasing problem. I went on to
+            manage a 114-unit permanent supportive housing property downtown, and I built this out
+            of the problems that kept recurring in both. Today I run PropOps8 full-time.
           </p>
 
           <a
