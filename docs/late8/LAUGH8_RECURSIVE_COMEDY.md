@@ -935,3 +935,19 @@ publishing keep the approval gates above.
   character and lists the shots that differ from it.
 - D.A.S.H. is a character. The KIRTLED word DASH (freeze) is unchanged and the
   character carries no instrument meaning.
+
+## Canon v1.2.0 (31 Dec 2026)
+
+Reconciled with the owner's original v1.0.0 manifest, seven character cards and
+five location boards.
+
+- OVO, AURA8, AIM NUNCHAKU SENTINEL, GRANDMASTER EDO, KIRTLED, PURE AI and FLORA
+  FLUX now have masters. UPDATE's master exists in the owner's library but
+  is not registered yet. AURA8 is the TV-headed singer and KIRTLED the gold and
+  magenta performer, per the correction the owner sent on 31 Dec 2026.
+- All twenty locations have a master: the approved scene where one exists,
+  otherwise the board.
+- Character cards are no longer "retired": they govern only what the scenes and
+  the D.A.S.H. sheet do not show, as the original manifest says.
+- D.A.S.H. means Digitally Agitated Smart Hardware, in Laugh8 only.
+- Mouth states FV, L and WQ still need approved shapes.

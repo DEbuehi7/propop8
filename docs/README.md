@@ -118,7 +118,7 @@ Status words:
 | [LATE8_AUDIOBOOK.md](LATE8_AUDIOBOOK.md) | Publishing the audiobook to R2 and Late8 | Current |
 | [late8/NARRATIVE_INTELLIGENCE.md](late8/NARRATIVE_INTELLIGENCE.md) | Text-first story workflow, rubric and series slate (proposed, P2) | Proposed |
 | [late8/LAUGH8_RECURSIVE_COMEDY.md](late8/LAUGH8_RECURSIVE_COMEDY.md) | Laugh8 recursive comedy techniques, Volume 01, the Nostalgia series, the City That Roasts You comic universe, Gwood With Words, Dead Serious, the modular comedy genome and the CULTURE8 cross-cultural layer (proposed, P2) | Proposed |
-| [../canon/laugh8/manifest.json](../canon/laugh8/manifest.json) | Laugh8 canon v1.1.0: ids, image hashes, rules, open decisions; the D.A.S.H. face rig is `lib/laugh8/rig.ts` | Current |
+| [../canon/laugh8/manifest.json](../canon/laugh8/manifest.json) | Laugh8 canon v1.2.0: ids, image hashes, rules, open decisions; the D.A.S.H. face rig is `lib/laugh8/rig.ts` | Current |
 
 ## Archive
 
