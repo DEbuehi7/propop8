@@ -1,6 +1,6 @@
 {
   "schema": "laugh8-canon",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "approved": "2026-12-31",
   "approvedBy": "owner",
   "changeRule": "No canonical change without the owner's explicit approval and a new version.",
@@ -25,42 +25,42 @@
     {
       "id": "archie-8",
       "name": "ARCHIE-8",
-      "master": null
+      "master": "SC-01"
     },
     {
       "id": "vera-volt",
       "name": "VERA VOLT",
-      "master": null
+      "master": "SC-05"
     },
     {
       "id": "klik",
       "name": "KLIK",
-      "master": null
+      "master": "SC-04"
     },
     {
       "id": "auntie-k",
       "name": "AUNTIE K",
-      "master": null
+      "master": "SC-05"
     },
     {
       "id": "flora-flux",
       "name": "FLORA FLUX",
-      "master": null
+      "master": "SC-07"
     },
     {
       "id": "mr-form",
       "name": "MR. FORM",
-      "master": null
+      "master": "SC-04"
     },
     {
       "id": "pip",
       "name": "PIP",
-      "master": null
+      "master": "SC-06"
     },
     {
       "id": "zest",
       "name": "ZEST",
-      "master": null
+      "master": "SC-06"
     },
     {
       "id": "ovo",
@@ -100,17 +100,17 @@
     {
       "id": "sontheran-trio",
       "name": "SONTHERAN TRIO",
-      "master": null
+      "master": "SC-06"
     },
     {
       "id": "curb",
       "name": "CURB",
-      "master": null
+      "master": "SC-05"
     },
     {
       "id": "dash",
       "name": "D.A.S.H.",
-      "master": null
+      "master": "DASH-MODEL"
     }
   ],
   "scenes": [
@@ -131,9 +131,7 @@
       "sha256": "cf57a08494fb9f809c9417584dd44c5867db88eed567570b109b469f6c51b4da",
       "width": 1672,
       "height": 941,
-      "characters": [
-        "sontheran-trio"
-      ]
+      "characters": []
     },
     {
       "id": "SC-03",
@@ -179,7 +177,8 @@
       "height": 941,
       "characters": [
         "zest",
-        "pip"
+        "pip",
+        "sontheran-trio"
       ]
     },
     {
@@ -367,31 +366,42 @@
     ],
     "blink": true
   },
+  "masterRule": "The seven scenes and the D.A.S.H. model sheet are the master set; earlier character cards are retired. Where two scenes disagree, the named master scene wins.",
+  "continuityExceptions": [
+    {
+      "scene": "SC-03",
+      "character": "archie-8"
+    },
+    {
+      "scene": "SC-07",
+      "character": "archie-8"
+    },
+    {
+      "scene": "SC-07",
+      "character": "vera-volt"
+    },
+    {
+      "scene": "SC-07",
+      "character": "curb"
+    },
+    {
+      "scene": "SC-07",
+      "character": "pip"
+    }
+  ],
+  "history": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "change": "First canon."
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-12-31",
+      "change": "Owner set the new design set as master and kept the names ARCHIE-8 and FLORA FLUX."
+    }
+  ],
   "openDecisions": [
-    {
-      "id": "OD-01",
-      "decision": "Name one master scene for him."
-    },
-    {
-      "id": "OD-02",
-      "decision": "Name one master."
-    },
-    {
-      "id": "OD-03",
-      "decision": "Confirm two or four."
-    },
-    {
-      "id": "OD-04",
-      "decision": "Name one master."
-    },
-    {
-      "id": "OD-05",
-      "decision": "Recolor one bird or confirm they are extras."
-    },
-    {
-      "id": "OD-06",
-      "decision": "The rig sheet is used for animation until decided."
-    },
     {
       "id": "OD-07",
       "decision": "Approve or correct the derived letters."
@@ -403,6 +413,18 @@
     {
       "id": "OD-09",
       "decision": "Supply the boards."
+    },
+    {
+      "id": "OD-10",
+      "decision": "Supply a master image for each, or keep them unused."
+    },
+    {
+      "id": "OD-11",
+      "decision": "Supply a full-size design before close shots."
+    },
+    {
+      "id": "OD-12",
+      "decision": "Confirm the masked trio is the KIRTLED trio as guests."
     }
   ],
   "assets": "Images, scripts and full findings are private and are not stored in this repository."

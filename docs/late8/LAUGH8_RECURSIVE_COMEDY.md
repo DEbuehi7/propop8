@@ -917,7 +917,7 @@ a title check before use.
 
 ---
 
-# Laugh8 canon v1.0.0 (owner approved, 31 Dec 2026)
+# Laugh8 canon v1.1.0 (owner approved, 31 Dec 2026)
 
 The owner designated seven scenes, the twenty-location atlas, D.A.S.H., the
 existing character identities and the NO VISUAL DRIFT rule as canonical. This
@@ -929,6 +929,9 @@ publishing keep the approval gates above.
   detailed findings stay private.
 - Face rig: [`lib/laugh8/rig.ts`](../../lib/laugh8/rig.ts), pure geometry and
   timing, locked by `tests/laugh8Rig.test.ts`. No page or route uses it yet.
-- Names: ARCHIE-8 and FLORA FLUX stay in force (decisions of 22 Dec 2026).
+- Names: ARCHIE-8 and FLORA FLUX, confirmed again by the owner on 31 Dec 2026.
+- Masters: the new design set (seven scenes and the D.A.S.H. model sheet)
+  replaces the earlier character cards. The manifest names one master per
+  character and lists the shots that differ from it.
 - D.A.S.H. is a character. The KIRTLED word DASH (freeze) is unchanged and the
   character carries no instrument meaning.
